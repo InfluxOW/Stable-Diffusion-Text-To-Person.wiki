@@ -11,3 +11,7 @@ In the end, our task boils down to several subtasks:
 ### CONTENT
 
 Due to the huge number of images I have splitted the guide into different pages so read it in the specified order.
+
+1. [Examples](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Examples)
+
+2. [Dataset Preparation](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Dataset-Preparation)
