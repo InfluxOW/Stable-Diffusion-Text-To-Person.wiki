@@ -15,3 +15,7 @@ Due to the huge number of images I have splitted the guide into different pages 
 1. [Examples](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Examples)
 
 2. [Dataset Preparation](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Dataset-Preparation)
+
+3. [Model Training ‐ Introduction](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Model-Training--%E2%80%90--Introduction)
+
+4. [Model Training ‐ Basics](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Model-Training--%E2%80%90--Basics)
