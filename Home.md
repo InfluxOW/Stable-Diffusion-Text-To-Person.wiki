@@ -1,1 +1,13 @@
-Welcome to the Stable-Diffusion-Text-To-Person wiki!
+![Introduction.jpg](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Introduction.jpg)
+
+Many of you might heard of `Stable Diffusion` and its ability to generate various high-quality images. However, not everyone is interested in creating random pictures of cute catgirls, even if they are beautiful, and everything else. Don't you think it would be much more interesting if we could train the neural network to create images... of ourselves? Or our favorite actors and musicians? Or our deceased relatives? Specific individuals, in general, rather than some abstract images based on what the neural network was trained on. This is what we will be doing, attempting to determine the most optimal workflow and automate it as much as possible.
+
+In the end, our task boils down to several subtasks:
+
+- preparing a dataset for training the model;
+- searching for the most optimal and versatile parameters for training, as well as directly training the model;
+- generating images using the trained model and automating this process.
+
+### CONTENT
+
+Due to the huge number of images I have splitted the guide into different pages so read it in the specified order.
