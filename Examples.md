@@ -1,5 +1,3 @@
-### EXAMPLES
-
 Before we go any further, it makes sense to demonstrate what results can generally be achieved.
 
 ---

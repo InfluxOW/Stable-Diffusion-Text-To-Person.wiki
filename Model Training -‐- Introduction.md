@@ -1,5 +1,3 @@
-### MODEL TRAINING
-
 So, we will train the `LoRA` model. The essence of `LoRA` comes down to the fact that during image generation it inserts additional layers between the neural network layers. 
 
 We can generate an image of a random person. It is the base image. If we add a `LoRA` to the generation then base image will "shift" in a new direction, such as updating image style or changing person's appearance to the one that `LoRA` has been trained on.

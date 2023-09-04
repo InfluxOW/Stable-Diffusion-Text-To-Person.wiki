@@ -1,8 +1,6 @@
-### BASICS
-
 For training we will use [Kohya's GUI](https://github.com/bmaltais/kohya_ss), which is a GUI for [Kohya SS](https://github.com/kohya-ss/sd-scripts) scripts. [Installation](https://github.com/bmaltais/kohya_ss#installation) is pretty straightforward, I'm sure you can handle it by yourself!
 
-Now let's go through the most fundamental settings.
+Now let's go through the most basic settings.
 
 ##### Source model
 
