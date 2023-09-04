@@ -4,10 +4,10 @@ We can generate an image of a random person. It is the base image. If we add a `
 
 ---
 
-<sub>Here is the image with and without Lana Del Rey `Lora`.</sub>
+<sub>Here is the base image and the same image with Lana Del Rey `LoRA`.</sub>
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Model%20Training/LoRA%20Example.jpg)
 
 ---
 
-An important advantage we will greatly benefit from is that we can train `LoRA` on any checkpoint and then apply it to all the checkpoints based on the same neural network. I.e. `LoRA` trained on any checkpoint based on `SD1.5` can be applied to all other checkpoints based on `SD1.5`. It may not perform well everywhere, but technically it will work. We will discuss this aspect separately in a further comparison.
+An important advantage we will greatly benefit from is that we can train `LoRA` on any checkpoint and then apply it to all the checkpoints based on the same neural network. I.e. `LoRA` trained on any `SD1.5` based checkpoint can be applied to any `SD1.5` based checkpoint. It may not perform well everywhere, but technically it will work. We will discuss this aspect separately in a further comparison.
