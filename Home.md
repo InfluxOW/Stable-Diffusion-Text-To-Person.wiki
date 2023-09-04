@@ -12,10 +12,9 @@ In the end, our task boils down to several subtasks:
 
 Due to the huge number of images I have splitted the guide into different pages so read it in the specified order.
 
-1. [Examples](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Examples)
-
-2. [Dataset Preparation](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Dataset-Preparation)
-
-3. [Model Training ‐ Introduction](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Model-Training--%E2%80%90--Introduction)
-
-4. [Model Training ‐ Basics](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Model-Training--%E2%80%90--Basics)
+* [**Introduction**](./Home)
+* [**Examples**](./Examples)
+* [**Dataset Preparation**](./Dataset-Preparation)
+* [**Model Training** ‐ Introduction](./Model-Training--‐--Introduction)
+* [**Model Training** ‐ Basics](./Model-Training--‐--Basics)
+* [**Model Training** ‐ Comparison - Introduction](./Model-Training--‐--Comparison---‐--Introduction)
