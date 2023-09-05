@@ -77,6 +77,8 @@ Images with a `Random Seed` are necessary for a fairer comparison because it's p
 
 `Random Prompts` will help us to analyze how model reacts in completely random context. Additionally, for `Random Prompts`, I won't specify the prompts themselves, as we are primarily interested in the quality of the results relative to the base model.
 
+Images with fixed seeds can be downloaded [here](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Images/References). You can import them to Stable Duffusion's `PNG Info` tab to view all the settings to reproduce them by yourself.
+
 ---
 
 You can download both base models [here](https://disk.yandex.ru/d/rUzOvcQnFE0d2g). Due to cloud space limit I will mostly upload only the models saved at 100% of the training.
