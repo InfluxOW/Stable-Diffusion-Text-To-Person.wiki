@@ -8,19 +8,19 @@ Let's take a look at samples from the datasets used to generate the images from 
 
 <sub>Danila Poperechnij | [More](https://disk.yandex.ru/d/MxxeQtzP_w5cug/Danila%20Poperechnij)</sub>
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Danila%20Poperechnij.jpg)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Danila%20Poperechnij.jpg?raw=true)
 
 <sub>Karina Istomina | [More](https://disk.yandex.ru/d/MxxeQtzP_w5cug/Karina%20Istomina)</sub>
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Karina%20Istomina.jpg)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Karina%20Istomina.jpg?raw=true)
 
 <sub>Lana Del Rey | [More](https://disk.yandex.ru/d/MxxeQtzP_w5cug/Lana%20Del%20Rey)</sub>
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Lana%20Del%20Rey.jpg)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Lana%20Del%20Rey.jpg?raw=true)
 
 <sub>Skryptonite | [More](https://disk.yandex.ru/d/MxxeQtzP_w5cug/Skryptonite)</sub>
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Skryptonite.jpg)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Skryptonite.jpg?raw=true)
 
 ---
 
@@ -30,7 +30,7 @@ And let's also take a look at our today's main character the ideal model of whic
 
 <sub>Billie Eilish| [More](https://disk.yandex.ru/d/MxxeQtzP_w5cug/Billie%20Eilish)</sub>
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Billie%20Eilish.jpg)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Billie%20Eilish.jpg?raw=true)
 
 ---
 

@@ -6,7 +6,7 @@ We can generate an image of a random person. It is the base image. If we add a `
 
 <sub>Here is the base image and the same image with Lana Del Rey `LoRA`.</sub>
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Model%20Training/LoRA%20Example.jpg)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Model%20Training/LoRA%20Example.jpg?raw=true)
 
 ---
 
