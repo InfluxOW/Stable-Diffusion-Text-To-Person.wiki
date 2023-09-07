@@ -16,7 +16,7 @@ The last optimizer parameter in the comparison.
 
 > `U-Net` performs iterative transformation of noise into the resulting image.
 
-
+<br>
 
 Compared values:
 
@@ -32,7 +32,7 @@ Similarly to the previous parameter, it's not entirely clear where this one came
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Decouple/graphs/GR%201.02/DLR.png?raw=true)
 
-
+<br>
 
 <sub>`Loss(epoch)`</sub>
 

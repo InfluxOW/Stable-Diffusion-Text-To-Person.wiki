@@ -4,6 +4,8 @@
 
 And we will begin with a parameter that gave me the most difficulty, forcing me to train a bunch of additional models - `Growth Rate` (`GR`). This is an optimizer parameter that needs to be set in the `Optimizer extra arguments` field. It determines how much the `DLR` can grow in one training step. 
 
+<br>
+
 Compared values:
 
 - **1.02** - `B`,
@@ -22,7 +24,7 @@ Compared values:
 
 From this graph, we can observe that as `GR` increases, `DLR` starts to grow more rapidly, and the training process begins earlier. There doesn't seem to be a significant difference between `1.06`, `1.10`, and `∞`, which we will further confirm.
 
-
+<br>
 
 <sub>`Loss(epoch)`</sub>
 

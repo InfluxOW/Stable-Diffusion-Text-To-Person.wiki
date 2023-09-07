@@ -10,6 +10,8 @@ Since we've started with optimizer parameters, let's continue exploring them. Th
 
 > **Beta2**: This tool helps you decide how much to consider the changes in slope (gradients) as you move. If you set it higher, you pay more attention to how the slopes are changing over time. If you set it lower, you focus more on the general trend and might ignore small, sudden changes.
 
+<br>
+
 Compared values:
 
 - **(0.9, 0.99)** - `B`,
@@ -29,6 +31,8 @@ Additionally, we will see how `GR` affects this parameter. Almost all the furthe
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Betas/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
 It's evident that increasing `beta2` unlocks the growth of `DLR`. And when `GR` is unlocked, an even stronger increase in `DLR` begins.
+
+<br>
 
 <sub>`Loss(epoch)`</sub>
 

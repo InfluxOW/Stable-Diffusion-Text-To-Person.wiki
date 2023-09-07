@@ -6,6 +6,8 @@ Let's continue examining the optimizer parameters.
 
 `Weight Decay` (`WD`) is a regularization technique that helps to prevent model overfitting, ensuring that the model performs well not only on training data but also on unseen data.
 
+<br>
+
 Compared values:
 
 - **0.00** - `D`,
@@ -18,13 +20,11 @@ Compared values:
 
 - **1.00**.
 
-
-
 **ChatGPT**:
 
 > When applying weight decay, the optimization process adjusts the model's weights with the following modification to the parameter update step:
 > 
-> weight = weight - learning\_rate * (gradient + weight\_decay * weight)
+> `weight = weight - learning_rate * (gradient + weight_decay * weight)`
 > 
 > Here, `weight` represents the model's weight for a specific parameter, `gradient` is the gradient of the loss with respect to that weight, `learning_rate` is the step size of the optimization, and `weight_decay` is the regularization strength.
 > 
@@ -48,7 +48,7 @@ Compared values:
 
 It's evident that, overall, `WD` doesn't have a significant impact on `DLR`.
 
-
+<br>
 
 <sub>`Loss(epoch)`</sub>
 
@@ -94,4 +94,4 @@ As seen from the graphs, `WD` doesn't have any significant impact on the results
 
 ##### CONCLUSION
 
-When `GR` is low, it seems most logical to forget about `WD` and use the **standard value**. However, with an unlocked `GR`, based on the graphs, grids, and information from ChatGPT, it appears that you can use any value within the range of **0.01 - 0.60**.
+When `GR` is low, it seems most logical to forget about `WD` and use the **default value**. However, with an unlocked `GR`, based on the graphs, grids, and information from ChatGPT, it appears that you can use any value within the range of **0.01 - 0.60**.

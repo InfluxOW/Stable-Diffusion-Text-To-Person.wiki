@@ -10,6 +10,8 @@ The penultimate optimizer parameter in the comparison.
 > 
 > At the beginning of training, these moving averages might start with some incorrect values, which can lead to a slow start or problems in training. The `bias_correction` setting helps fix this issue by adjusting these moving averages in a special way, making sure they start and progress correctly. It's like making a small correction to the calculations so that the optimizer works more smoothly and trains your model better.
 
+<br>
+
 Compared values:
 
 - **true** - `B`,
@@ -24,7 +26,7 @@ I have a separate story related to this parameter. I found two guides where almo
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Bias%20Correction/graphs/GR%201.02/DLR.png?raw=true)
 
-
+<br>
 
 <sub>`Loss(epoch)`</sub>
 
