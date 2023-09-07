@@ -4,3 +4,6 @@
 * [**Model Training** ‐ Introduction](./Model-Training--‐--Introduction)
 * [**Model Training** ‐ Basics](./Model-Training--‐--Basics)
 * [**Model Training** ‐ Comparison - Introduction](./Model-Training--‐--Comparison---‐--Introduction)
+* [**Model Training** ‐ Comparison - [Growth Rate]](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Model-Training--%E2%80%90--Comparison---%E2%80%90--%5BGrowth-Rate%5D)
+* [**Model Training** ‐ Comparison - [Betas]](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Model-Training--%E2%80%90--Comparison---%E2%80%90--%5BBetas%5D)
+* [**Model Training** ‐ Comparison - [Weight Decay]](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/wiki/Model-Training--%E2%80%90--Comparison---%E2%80%90--%5BWeight-Decay%5D)
