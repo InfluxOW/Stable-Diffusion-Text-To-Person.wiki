@@ -8,7 +8,7 @@ So, in this case, we will examine how the image aspect ration in the dataset aff
 
 Compared values:
 
-- cropped images with a `1:1` aspect ratio.
+- cropped images with a `1:1` aspect ratio - `B`,
 - original images with random resolutions and aspect ratios.
 
 ---
