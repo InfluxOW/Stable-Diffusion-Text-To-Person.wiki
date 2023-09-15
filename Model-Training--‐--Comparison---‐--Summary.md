@@ -68,6 +68,14 @@ It's better to keep everything else at default. So, our arguments will be `decou
 
 Optimizer suggests us to use `1` for all of them. I won't complain.
 
+##### LR warmup
+
+Despite documentation says this parameter only affects `constant_with_warmup` scheduler, it's not. If you set it to N%, then `Learning Rate` will grow from `0` to `1` during N% of the training. With 10% it will look like this.
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/LR%20Warmup.png?raw=true)
+
+We have smart optimizer so we want to keep `Learning Rate` at `1` from the start. Set this parameter to `0`.
+
 ##### Resolution
 
 `768,768` is the best choice. If you are running out of VRAM, you can try `512,512`, but it's definitely worse in terms of quality. You can use `1024,1024` out of interest. Could work.
