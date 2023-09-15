@@ -1,3 +1,5 @@
+You can read about all the parameters [here](https://github.com/bmaltais/kohya_ss/blob/master/docs/LoRA/options.md). I will only explore the most important and useful for me.
+
 #### LoRA Network Weights
 
 You can use an existing model as a starting point for a new training. It might be useful if your training stopped for some reason or if your model turned out undertrained.
