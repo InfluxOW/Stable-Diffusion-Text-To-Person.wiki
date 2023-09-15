@@ -58,7 +58,11 @@ Turn on.
 
 `Weight Decay` should be in range `0.01-0.60`. It doesn't affect results too much so I'll use intermediate value.
 
-It's better to keep everything else at default. So, our arguments will be `decoupe=True weight_decay=0.20`. You can also add `growth_rate=1.02` if you aren't going to use regularisation images. But there's still a high chance that you'll get same quality results as with default value.
+If you have wierd artefacts in your results then try `use_bias_correction=True` argument.
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/Artefacts.png?raw=true)
+
+It's better to keep everything else at default. So, our arguments will be `decoupe=True weight_decay=0.20 use_bias_correction=True`. You can also add `growth_rate=1.02` if you aren't going to use regularisation images. But there's still a high chance that you'll get same quality results as with default value.
 
 ##### Learning rate | Text Encoder learning rate | Unet learning rate
 
