@@ -78,8 +78,8 @@ So far, the main advantage of `GR = 1.02` is that we can train the model extensi
 
 In general, we have two approaches to training:
 
-1. train for a small number of total steps (`1500-3000`) and fine-tune if the model is underfitted;
+1. train for a small number of total steps (`1500-3000`) and make additional training if the model is undertrained;
 
-2. train for a large number of total steps (`6000-12000`) and select the most successful epochs before overfitting.
+2. train for a large number of total steps (`6000-12000`) and select the most successful epochs before model becomes overtrained.
 
 Personally, I prefer the second approach.
