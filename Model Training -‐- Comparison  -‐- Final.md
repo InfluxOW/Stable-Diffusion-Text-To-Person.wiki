@@ -1,0 +1,125 @@
+<sub>[Models](https://disk.yandex.ru/d/rUzOvcQnFE0d2g/Summary) | [Logs](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/logs) | [Graphs](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs) | [Configs](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/configs)</sub>
+
+---
+
+Ok, now we'll make final comparison for different settings:
+
+- `Base Settings` (aka `Base Settings 1`),
+
+- `Base Settings` + `Growth Rate = ∞` (aka `Base Settings 2`, aka model from growth rate comparison),
+
+- `Base Settings 2` + `Regularisation with Unsplash Photos at Max Resolution using RV20 model` (aka `Intermediate Settings 1`, aka model from regularisation comparison),
+
+- `Base Settings 2` + `Regularisation with Unsplash Photos at Max Resolution using 28D28 model` (aka `Intermediate Settings 2`, aka model from regularisation comparison),
+
+- `Final Settings` + `Regularisation with Unsplash Photos at Max Resolution using RV20 model` (aka `Final Settings 1`),
+
+- `Final Settings` + `Regularisation with Unsplash Photos at Max Resolution using 28D28 model` (aka `Final Settings 2`).
+
+---
+
+## Billie Eilish
+
+<sub>`Loss(epoch)`</sub>
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/Loss.png?raw=true)
+
+<sub>`DLR(step)`</sub>
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/DLR.png?raw=true)
+
+---
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (1).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (2).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (3).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (4).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (5).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (6).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (7).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (8).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (9).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (10).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (11).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (12).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (13).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (14).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (15).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (16).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (17).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (18).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (19).jpg?raw=true)
+
+---
+
+## Karina Istomina
+
+<sub>`Loss(epoch)`</sub>
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/Loss.png?raw=true)
+
+<sub>`DLR(step)`</sub>
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/DLR.png?raw=true)
+
+---
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (1).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (2).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (3).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (4).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (5).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (6).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (7).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (8).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (9).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (10).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (11).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (12).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (13).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (14).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (15).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (16).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (17).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (18).jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (19).jpg?raw=true)
+
+---
+
+So, for both characters we achieved pretty good results with both intermediate and final settings. It still quite depends on a checkpoint you're using for generation, but anyway. It means that the major and crucial thing that drasticly improves similarity and quality is regularisation. Everything else is minor. You could change almost everything within reasonable limits and smart optimizer will try his best to not allow you to spoil the results. But as you could see it's still possible to achieve good results even without regularisation however it requires a lot more tries.
