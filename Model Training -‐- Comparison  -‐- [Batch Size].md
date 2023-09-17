@@ -79,3 +79,7 @@ So, personally, once again, I cannot choose a clear winner in terms of quality; 
 ##### CONCLUSION
 
 Our smart optimizer handles all the issues, so it makes sense to choose based on training speed and VRAM consumption. Also, keep in mind that the number of images in your dataset/image group should ideally be a multiple of your `BS`. In most cases, there's probably no need to go beyond the range of `2-5`.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Network Rank]](./Model-Training--‐--Comparison---‐--%5BNetwork-Rank%5D)

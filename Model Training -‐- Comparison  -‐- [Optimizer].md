@@ -95,3 +95,7 @@ Ok, nothing actually changed. Results are pretty similar.
 ##### CONCLUSION
 
 I don't see enough difference to change the optimizer. It's easier to stick with known `DAdaptAdam` optimizer for now.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Other Important and Useful Parameters]](./Model-Training--‐--Comparison---‐--%5BOther-Important-and-Useful-Parameters%5D)

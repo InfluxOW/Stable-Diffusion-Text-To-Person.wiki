@@ -93,3 +93,7 @@ Once again, there doesn't seem to be an explosive increase in quality. Models wi
 ##### CONCLUSION
 
 The range of optimal values seems to be between `128` and `256`. Going higher doesn't make sense because the increase in VRAM usage isn't compensated by a corresponding improvement in quality. Going lower makes sense only if you are constrained by VRAM limitations, but it may result in a decrease in similarity to the character.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Network Alpha]](./Model-Training--‐--Comparison---‐--%5BNetwork-Alpha%5D)

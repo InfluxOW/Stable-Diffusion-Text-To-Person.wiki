@@ -29,3 +29,7 @@ Epoch Steps = Image Count * Repeats / Batch Size
 Having regularisation images will multiply epoch steps by 2. `Batch Size` is the number of images processed in parallel during one epoch.
 
 `Prepare training data` button will copy training images and regularisation images to the `Destination training directory`. It will also create `log` folder in there. `Copy info to Folders Tab` button will copy the paths to these folders to the `Folders` tab where we initially started. If you now open the `img` folder at the specified path, you will see a subfolder inside it with a name like `<repeats>_<instance prompt> <class prompt>`. In the `reg` folder you will see a subfolder with a name like `<repeats>_<class prompt>`.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - Introduction](./Model-Training--‐--Comparison---‐--Introduction)

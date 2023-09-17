@@ -95,3 +95,7 @@ As seen from the graphs, `WD` doesn't have any significant impact on the results
 ##### CONCLUSION
 
 When `GR` is low, it seems most logical to forget about `WD` and use the **default value**. However, with an unlocked `GR`, based on the graphs, grids, and information from ChatGPT, it appears that you can use any value within the range of **0.01 - 0.60**.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Bias Correction]](./Model-Training--‐--Comparison---‐--%5BBias-Correction%5D)

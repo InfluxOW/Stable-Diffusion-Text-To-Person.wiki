@@ -75,3 +75,7 @@ Despite `DLR` growth, the `loss` has hardly changed. It can be said with some st
 ##### CONCLUSION
 
 Increasing `beta2` has almost no impact on the quality or accuracy of the results. It seems that, once again, sticking with the **default value** is a simpler choice.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Weight Decay]](./Model-Training--‐--Comparison---‐--%5BWeight-Decay%5D)

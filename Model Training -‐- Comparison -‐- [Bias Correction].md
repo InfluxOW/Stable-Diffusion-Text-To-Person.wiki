@@ -51,3 +51,7 @@ Again, **default value** is a simpler choice.
 It happened again at later trainings. Maybe bug came back with another update. Or it is triggered by random. Or it is triggered by another parameter. Anyway, if you result looks like this, use `use_bias_correction=True` optimizer argument.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/Artefacts.png?raw=true)
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Decouple]](./Model-Training--‐--Comparison---‐--%5BDecouple%5D)

@@ -51,3 +51,7 @@ Despite the fact that with `decouple = false`, the `DLR` graph shows a sharp inc
 ##### CONCLUSION
 
 `decouple = true` is a must have optimizer parameter.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Epochs x Repeats]](./Model-Training--‐--Comparison---‐--%5BEpochs-x-Repeats%5D)

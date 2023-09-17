@@ -11,3 +11,7 @@ We can generate an image of a random person. It is the base image. If we add a `
 ---
 
 An important advantage we will greatly benefit from is that we can train `LoRA` on any checkpoint and then apply it to all the checkpoints based on the same neural network. I.e. `LoRA` trained on any `SD1.5` based checkpoint can be applied to any `SD1.5` based checkpoint. It may not perform well everywhere, but technically it will work. We will discuss this aspect separately in a further comparison.
+
+---
+
+> Next - [**Model Training** ‐ Basics](./Model-Training--‐--Basics)

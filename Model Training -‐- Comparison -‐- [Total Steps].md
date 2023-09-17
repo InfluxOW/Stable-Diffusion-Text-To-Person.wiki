@@ -83,3 +83,7 @@ In general, we have two approaches to training:
 2. train for a large number of total steps (`6000-12000`) and select the most successful epochs before model becomes overtrained.
 
 Personally, I prefer the second approach.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Scheduler]](./Model-Training--‐--Comparison---‐--%5BScheduler%5D)

@@ -73,3 +73,7 @@ It seems like the smart optimizer is handling everything for us, preventing any 
 ##### CONCLUSION
 
 You can use any value within the range of `1` to `NR`, but it's easiest to leave it at the default value of `1` and not pay much attention to it.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Total Steps]](./Model-Training--‐--Comparison---‐--%5BTotal-Steps%5D)

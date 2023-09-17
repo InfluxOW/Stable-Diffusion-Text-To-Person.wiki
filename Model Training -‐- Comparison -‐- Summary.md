@@ -123,3 +123,7 @@ Sample prompt should be something that doesn't exist in the training dataset. Yo
 Regularisation images actually help and make the result better. But you have to use high quality photos of real things. Not the generated ones. You need `Image Count * Repeats` count of regularisation images.
 
 You can start with [`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) model and try [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version) model if `RV2.0` model results didn't satisfied you.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Final]](./Model-Training--‐--Comparison---‐--%5BFinal%5D)

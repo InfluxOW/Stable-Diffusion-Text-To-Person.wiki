@@ -47,3 +47,7 @@ Even from the graphs it was clear that the parameter most likely did not affect 
 ##### CONCLUSION
 
 The parameter does not affect the result. It is easier to leave **default value**.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Checkpoint]](./Model-Training--‐--Comparison---‐--%5BCheckpoint%5D)

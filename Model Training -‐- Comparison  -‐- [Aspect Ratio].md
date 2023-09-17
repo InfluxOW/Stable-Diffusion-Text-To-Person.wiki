@@ -72,3 +72,7 @@ Once, I tried to train a model on over 300 photos, and the training was not prog
 ##### CONCLUSION
 
 On small datasets, it seems like you can use uncropped images, but on larger ones, it's advisable to bring them to a consistent aspect ratio by cropping. In general, you can always do this to avoid any issues.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Batch Size]](./Model-Training--‐--Comparison---‐--%5BBatch-Size%5D)

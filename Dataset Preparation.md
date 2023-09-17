@@ -35,3 +35,7 @@ And let's also take a look at our today's main character the ideal model of whic
 ---
 
 As you could see, in half of these datasets I deviated from some of the described rules, but the results turned out at least decent. We'll find out how it turns out with Billie as we go further.
+
+---
+
+> Next - [**Model Training** ‐ Introduction](./Model-Training--‐--Introduction)

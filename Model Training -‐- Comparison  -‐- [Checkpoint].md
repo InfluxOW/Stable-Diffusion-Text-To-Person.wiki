@@ -107,3 +107,7 @@ Everything else is, once again, worse than `RV2.0`.
 ##### CONCLUSION
 
 Good results still requires a good prompt and a good amount of random. But I think it's much way easier to get closer to a good and similar to the character result using models trained on `Realistic Vision 2.0` checkpoint. `Stable Diffusion 1.5` gives the most quality results but doesn't match the character appearance. You can try it for training if you are a lucky person and has been praying for gods.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Regularisation]](./Model-Training--‐--Comparison---‐--%5BRegularisation%5D)

@@ -63,3 +63,7 @@ As of now, **default value** with no restriction on `GR` seems like the most log
 - there's no need to monitor another parameter;
 
 - since training starts earlier and occurs faster, you can use fewer training steps to save time and expedite the entire process.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Betas]](./Model-Training--‐--Comparison---‐--%5BBetas%5D)

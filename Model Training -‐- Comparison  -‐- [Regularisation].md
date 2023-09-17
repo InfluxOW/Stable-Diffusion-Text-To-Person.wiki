@@ -207,3 +207,7 @@ This time `28D28` isn't such a clear winner. But both models with regularisation
 Regularisation images actually help and make the result better. But you have to use real high quality photos. You can start with `RV2.0` model and try `28D28` model if first model results didn't satisfied you.
 
 I trained a lot of models without regularisation images and made a lot of good images using them. But most of the time I had to make 100 images to find 3 good ones. Best case scenario was like 10% of good outputs but average case scenario was 3%. It seems that with regularisation images you can increase this chance to 10-20%.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Optimizer]](./Model-Training--‐--Comparison---‐--%5BOptimizer%5D)

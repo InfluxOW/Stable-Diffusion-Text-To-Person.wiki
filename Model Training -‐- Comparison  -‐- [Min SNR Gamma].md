@@ -71,3 +71,7 @@ The scary `loss(epoch)` graphs showed that the results in the case of `SNR = 0` 
 ##### CONCLUSION
 
 Although all the results seem very similar and with approximately the same level of quality, I will still trust the graphs and documentation, choosing recommended value `5`.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Clip Skip]](./Model-Training--‐--Comparison---‐--%5BClip-Skip%5D)

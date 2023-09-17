@@ -73,3 +73,7 @@ While many results may look different, the quality appears to be nearly identica
 ##### CONCLUSION
 
 There is one nuance that is influenced by the ratio of the number of epochs to the number of repeats, which we will discuss a bit later, but for now, there seems to be **no difference**, and the quality of the result is more influenced by randomness. The only advantage of having more epochs is that, if desired, we can choose from a larger number of models.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Resolution]](./Model-Training--‐--Comparison---‐--%5BResolution%5D)

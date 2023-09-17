@@ -82,3 +82,7 @@ Images with fixed seeds can be downloaded [here](https://github.com/InfluxOW/Sta
 ---
 
 You can download both base models [here](https://disk.yandex.ru/d/rUzOvcQnFE0d2g). Due to cloud space limit I will mostly upload only the models saved at 100% of the training.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Growth Rate]](./Model-Training--‐--Comparison---‐--%5BGrowth-Rate%5D)

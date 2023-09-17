@@ -73,3 +73,7 @@ It's evident that the image periodically becomes more vivid and contrasted, but 
 ##### CONCLUSION
 
 I would say it's safer to use the default value of `0.00`, but for the sake of experimentation, you can try `0.05`. Beyond that, various issues start to arise.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Min SNR Gamma]](./Model-Training--‐--Comparison---‐--%5BMin-SNR-Gamma%5D)

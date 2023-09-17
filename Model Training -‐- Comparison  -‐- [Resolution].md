@@ -143,3 +143,7 @@ Here's a summary:
 3. `1024x1024` may improve results on some checkpoints while increasing the chance of deformations but is not critical. You can train models at this resolution in addition to `768x768`, but it's unlikely to replace it.
 
 4. `1280x1280` significantly increases the deformation rate without substantial improvements in results. Given the vastly increased training time and VRAM consumption, there's no practical reason to train models at this resolution.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Aspect Ratio]](./Model-Training--‐--Comparison---‐--%5BAspect-Ratio%5D)

@@ -57,3 +57,7 @@ You can generate sample images during training with checkpoint you're training o
 You can generate samples every N epochs or steps. I suggest you to sample every 5% or 10% of the training.
 
 Sample prompt should be something that doesn't exist in the training dataset. You can use my prompt `masterpiece, best quality, (<instance prompt> <class prompt>:1.2), green t-shirt, beach, ocean, upper body, looking at viewer --n low quality, worst quality, bad anatomy, bad composition, poor, low effort --w 768 --h 768 --l 3.5 --s 50 --d 1`.  Don't forget to replace placeholders. All the prompt parameters are well described in the UI.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Summary]](./Model-Training--‐--Comparison---‐--%5BSummary%5D)

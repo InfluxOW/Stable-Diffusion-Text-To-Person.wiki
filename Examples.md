@@ -31,3 +31,7 @@ These are the results obtained using the base `SDXL` checkpoint and the `LoRA` m
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/SD1.5.jpg?raw=true)
 
 It's frightening to imagine what will come next, considering that less than a year has passed between `SD1.5` and `SDXL`. However, it's worth noting that training models on `SDXL` is fundamentally no different from training models on `SD1.5`, so everything we will discuss further is applicable to both.
+
+---
+
+> Next - [**Dataset Preparation**](./Dataset-Preparation)

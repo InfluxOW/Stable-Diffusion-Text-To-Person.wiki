@@ -83,3 +83,7 @@ The results in all cases are almost identical. As you can see, `fp32` is absolut
 ##### CONCLUSION
 
 The bottom line is simple: if your GPU supports `bf16` (RTX GPUs), then use it; if not, then `fp16` is no worse. You can turn on `Full bf16 Training` if you have VRAM bottleneck. And if have enough VRAM, then it will be safer to leave it turned off, although in this case it had almost no effect on the results.
+
+---
+
+> Next - [**Model Training** ‐ Comparison - [Number of CPU Threads per Core]](./Model-Training--‐--Comparison---‐--%5BNumber-of-CPU-Threads-per-Core%5D)

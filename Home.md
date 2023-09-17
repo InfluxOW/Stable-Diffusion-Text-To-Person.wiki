@@ -29,10 +29,20 @@ Due to the huge number of images the guide is divided into many pages. Please, r
 * [**Model Training** ‐ Comparison - [Batch Size]](./Model-Training--‐--Comparison---‐--%5BBatch-Size%5D)
 * [**Model Training** ‐ Comparison - [Network Rank]](./Model-Training--‐--Comparison---‐--%5BNetwork-Rank%5D)
 * [**Model Training** ‐ Comparison - [Network Alpha]](./Model-Training--‐--Comparison---‐--%5BNetwork-Alpha%5D)
-* [**Model Training** ‐ Comparison - [Total Steps]](./Model-Training--‐--Comparison---‐--%5BAspect-Ratio%5D)
+* [**Model Training** ‐ Comparison - [Total Steps]](./Model-Training--‐--Comparison---‐--%5BTotal-Steps%5D)
 * [**Model Training** ‐ Comparison - [Scheduler]](./Model-Training--‐--Comparison---‐--%5BScheduler%5D)
 * [**Model Training** ‐ Comparison - [Noise Offset]](./Model-Training--‐--Comparison---‐--%5BNoise-Offset%5D)
 * [**Model Training** ‐ Comparison - [Min SNR Gamma]](./Model-Training--‐--Comparison---‐--%5BMin-SNR-Gamma%5D)
 * [**Model Training** ‐ Comparison - [Clip Skip]](./Model-Training--‐--Comparison---‐--%5BClip-Skip%5D)
 * [**Model Training** ‐ Comparison - [Precision]](./Model-Training--‐--Comparison---‐--%5BPrecision%5D)
 * [**Model Training** ‐ Comparison - [Number of CPU Threads per Core]](./Model-Training--‐--Comparison---‐--%5BNumber-of-CPU-Threads-per-Core%5D)
+* [**Model Training** ‐ Comparison - [Checkpoint]](./Model-Training--‐--Comparison---‐--%5BCheckpoint%5D)
+* [**Model Training** ‐ Comparison - [Regularisation]](./Model-Training--‐--Comparison---‐--%5BRegularisation%5D)
+* [**Model Training** ‐ Comparison - [Optimizer]](./Model-Training--‐--Comparison---‐--%5BOptimizer%5D)
+* [**Model Training** ‐ Comparison - Other Important and Useful Parameters](./Model-Training--‐--Comparison---‐--%5BOther-Important-and-Useful-Parameters%5D)
+* [**Model Training** ‐ Comparison - Summary](./Model-Training--‐--Comparison---‐--%5BSummary%5D)
+* [**Model Training** ‐ Comparison - Final](./Model-Training--‐--Comparison---‐--%5BFinal%5D)
+
+---
+
+> Next - [**Examples**](./Examples)
