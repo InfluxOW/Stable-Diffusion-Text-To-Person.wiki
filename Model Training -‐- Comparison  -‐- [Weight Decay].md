@@ -46,7 +46,7 @@ Compared values:
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
-It's evident that, overall, `WD` doesn't have a significant impact on `DLR`.
+Overall, `WD` doesn't have a significant impact on `DLR`.
 
 <br>
 
@@ -88,7 +88,7 @@ With `GR = ∞`, the impact on the model's loss is more evident. However, there 
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/DS%20-%20Random%20Prompt.jpg?raw=true)
 
-As seen from the graphs, `WD` doesn't have any significant impact on the results with `GR = 1.02`. With `GR = ∞`, the difference between `WD = 0.00` and `WD = 0.01` is minimal in most cases, and `WD = 1.00` occasionally produces unstable results.
+With `GR = 1.02` `WD` doesn't have any significant impact on the results. With `GR = ∞` the difference between `WD = 0.00` and `WD = 0.01` is minimal in most cases, and `WD = 1.00` occasionally produces unstable results.
 
 ---
 

@@ -24,7 +24,7 @@ Compared values:
 
 - **false** - `D`.
 
-Similarly to the previous parameter, it's not entirely clear where this one came from because if you look at the [optimizer parameters](https://pytorch-optimizers.readthedocs.io/en/latest/optimizer_api.html#dadaptadam), you won't find either this parameter or the previous one. Strange.
+Similarly to the previous parameter, it's not entirely clear where this one came from. If you look at the [optimizer parameters](https://pytorch-optimizers.readthedocs.io/en/latest/optimizer_api.html#dadaptadam), you won't find either this parameter or the previous one. Strange.
 
 ---
 
@@ -44,7 +44,7 @@ Similarly to the previous parameter, it's not entirely clear where this one came
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Decouple/graphs/GR%201.02/DS%20-%20Simple%20Prompt.jpg?raw=true)
 
-Despite the fact that with `decouple = false`, the `DLR` graph shows a sharp increase, and `loss` is the same as in other models, in fact, the model at any stage of training does not have any effect on the result.
+Despite the fact that with `decouple = false`, the `DLR` graph shows a sharp increase, and `loss` is the same as in other models, the model at any stage of training does not have any effect on the result.
 
 ---
 

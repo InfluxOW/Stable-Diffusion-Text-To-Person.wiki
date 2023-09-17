@@ -42,7 +42,7 @@ The principle of how they work is well described in the [Kohya GUI documentation
 
 Regardless of the chosen resolution, all larger images are downscaled to it, while smaller images are either upscaled to it (if the corresponding setting is enabled) or, when cropped, fall into the group of images with lower resolution according to the step size.
 
-Now, let's break it down with our example. All images in the dataset are initially cropped to a `1:1` aspect ratio, and the `Batch Size` is set to `3`. The minimum image resolution in the dataset is `862x862`. Essentially, this is the maximum model resolution we can choose to ensure all images fall into one group. So, when we select `512x512` and `768x768` resolutions, the number of epochs remains unchanged because all images fit into one corresponding larger group. However, when we choose a resolution larger than the resolution of the smallest image in the dataset, such as `1024x1024` and `1280x1280` in our case, all images with resolutions smaller than the selected one start to split into groups. In general, the more of these groups there are, the worse the training becomes.
+Now, let's break it down with our example. All images in the dataset are initially cropped to a `1:1` aspect ratio, and the `Batch Size` is set to `3`. The minimum image resolution in the dataset is `862x862`. Essentially, this is the maximum model resolution we can choose to ensure all images fall into one group. So, when we select `512x512` and `768x768` resolutions, the number of epochs remains unchanged because all images fit into one corresponding larger group. However, when we choose a resolution larger than the resolution of the smallest image in the dataset, such as `1024x1024` and `1280x1280` in our case, all the images with resolutions smaller than the selected one start to split into groups. In general, the more of these groups there are, the worse the training becomes.
 
 And this is how `Batch Size` affects:
 
@@ -50,7 +50,7 @@ And this is how `Batch Size` affects:
 
 > Since all the images read at the same time for each batch must be the same size, if the sizes of the training images are different, the number of images that are processed simultaneously may be less than the specified number of batches.
 
-So, if the number of images in a group is not a multiple of `Batch Size`, then `Batch Size` is reduced. However, it's not entirely clear whether it is reduced for a specific `Bucket` or overall. In any case, this reduction in `Batch Size` leads to a decrease in the number of epochs, even though the total number of steps remains the same, and a large number of image groups introduces instability into the training process. More details on `Batch Size` as well as the `Aspect Ratio` of images in the dataset will be discussed a bit later.
+So, if the number of images in a group is not a multiple of `Batch Size`, then `Batch Size` is somehow reduced. This reduction leads to a decrease in the number of epochs, even though the total number of steps remains the same. Large number of image groups introduces instability into the training process. More details on `Batch Size` as well as the `Aspect Ratio` of images in the dataset will be discussed a bit further.
 
 ---
 
@@ -60,7 +60,7 @@ So, if the number of images in a group is not a multiple of `Batch Size`, then `
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Resolution/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
-With `GR = 1.02`, as the resolution increases, `DLR` also slightly increases, but with `GR = ∞`, the logic changes, and for `1280x1280`, `DLR` is lower than for `1024x1024`, which is unusual. Perhaps in this case, the `Buckets` and `Batch Size` played a role.
+With `GR = 1.02`, as the resolution increases, `DLR` also slightly increases. However, with `GR = ∞` the logic changes, and for `1280x1280`, `DLR` is lower than for `1024x1024`, which is unusual. Perhaps in this case, the `Buckets` and `Batch Size` played a role.
 
 <br>
 
@@ -106,7 +106,7 @@ Additionally, resolution is the first among the parameters we've discussed that 
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Resolution/graphs/GR%20%E2%88%9E/DS%20-%20Random%20Prompt.jpg?raw=true)
 
-The grids clearly show that the checkpoint has a significant impact on the results. On `EpicRealism`, results on models with higher resolutions are much less stable and of lower quality compared to `DreamShaper`. This aligns with the observation that [checkpoints indeed have a substantial influence](https://youtu.be/Wk88rK9Zh1Y?t=663). Some results on `DS` in `1024x1024` and `1280x1280` resolutions are notably better than those at lower resolutions. However, with `ER`, the difference is not as clear. It's also evident that there are often deformations in the results for the `1280x1280` model, and the `512x512` results appear less detailed and of lower quality.
+The grids clearly show that the checkpoint has a significant impact on the results. On `EpicRealism`, results on models with higher resolutions are much less stable and of lower quality compared to `DreamShaper`. This aligns with the observation that [checkpoints indeed have a substantial influence](https://youtu.be/Wk88rK9Zh1Y?t=663). Some results on `DS` in `1024x1024` and `1280x1280` resolutions are notably better than those at lower resolutions. However, with `ER` the difference is not as clear. There are often deformations in the results for the `1280x1280` model, and the `512x512` results appear less detailed and of lower quality.
 
 ---
 
@@ -128,7 +128,7 @@ The question arises: "If we trained the models at a higher resolution, should we
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Resolution/graphs/GR%20%E2%88%9E/DS%20-%20Random%20Prompt%20-%201024x1024.jpg?raw=true)
 
-So, it's evident that even models trained at a higher resolution don't guarantee that results at this higher resolution will be of good quality. In the case of `DS`, you can still notice some improvement in quality, and the percentage of deformations is not very high. However, with `ER`, it's as if all images at high resolution immediately become worse. In other words, we introduce even more randomness into the result, depending on the specific checkpoint.
+So, even models trained at a higher resolution don't guarantee that results at higher resolution will be of good quality. In the case of `DS`, you can still notice some improvement in quality, and the percentage of deformations is not very high. However, with `ER` all images at high resolution immediately become worse. In other words, we introduce even more randomness into the result, depending on the specific checkpoint.
 
 ---
 
@@ -140,7 +140,7 @@ Here's a summary:
 
 2. `768x768` produces the most stable and high-quality results, both at `768x768` and `1024x1024`.
 
-3. `1024x1024` may improve results on some checkpoints while increasing the chance of deformations but is not critical. You can train models at this resolution in addition to `768x768`, but it's unlikely to replace it.
+3. `1024x1024` may improve results on some checkpoints while increasing the chance of deformations but not too high. You can train models at this resolution in addition to `768x768`, but it's unlikely to replace it.
 
 4. `1280x1280` significantly increases the deformation rate without substantial improvements in results. Given the vastly increased training time and VRAM consumption, there's no practical reason to train models at this resolution.
 

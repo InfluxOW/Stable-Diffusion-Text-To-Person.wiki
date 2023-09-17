@@ -2,7 +2,7 @@ So, I've spent countless hours training models and generating images. However, u
 
 During the comparison process, we will:
 
-- understand the meaning of each of the discussed parameters, how it affects the results, the training time, and the system resource consumption;
+- understand the meaning of each of the discussed parameters, how they affect the results, the training time and the system resource consumption;
 
 - see how the base model performs and try to improve its quality by identifying the most optimal and versatile parameters.
 
@@ -20,7 +20,7 @@ The next important parameter that requires its own configuration and directly im
 
 ---
 
-It's worth noting separately that all models trained in this guide have the same `Seed` to ensure that the results can be reproduced, but there's one nuance.
+All the models trained in this guide have the same `Seed` to ensure that the results can be reproduced, but there's one nuance.
 
 I trained two models using these base parameters. You might wonder why two? Initially, I trained one model. However, the training process for all the subsequent models with modified parameters extended for another week. At one point, their characteristics started to deviate significantly from the base model. I trained the second model with the base parameters, and my suspicions were confirmed - it produced slightly different results and had somewhat different characteristics. This is partly due to the nature of adaptive optimizers (they can yield different results even with the same seed). It just seemed strange to me that this divergence occurred so suddenly: as if for several days, the model remains consistent, and then it starts to deviate significantly from more recent ones. In any case, to somewhat mitigate the difference between the two models with identical parameters, we will look at both of them side by side on most of the graphs and grids in the following comparisons.
 
@@ -44,6 +44,8 @@ As it turns out, despite the absence of the need to manually set the `LR`, adapt
 
 So, this graph will demonstrate how learning strength changes through the model training.
 
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
+
 ###### Loss(epoch)
 
 `Loss` is the measure of inaccuracy in reproducing the training images.
@@ -52,17 +54,18 @@ So, this graph will demonstrate how learning strength changes through the model 
 
 This graph doesn't make sense without a context since loss changing doesn't necessarily have a direct positive or negative impact on the result. So, we will consider it making final comparison conclusion looking at all the graphs and grids.
 
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/Loss.png?raw=true)
+
 #### GRIDS
 
 For the grids, we will generate images using [Dreamshaper 8](https://civitai.com/models/4384/dreamshaper) (`DS`) and [Epic Realism - Pure Evolution V1](https://civitai.com/models/25694?modelVersionId=94744) (`ER`). `DS` is responsible for graphic images meanwhile `ER` is responsible for photorealistic images.
 
-You can save model every N epochs or every M steps during training. I will use this feature to save model every 10% of the training. It will allow us to see how fast and how well the model learns.
+You can save model every N epochs or steps during training. I will use this feature to save model every 10% of the training. It will allow us to see how fast and how well the model learns.
 
 So, on both `DS` and `ER` checkpoints we will generate these 3 grids most of the time:
 
-1) fixed seed, simple prompt - 1 image for models saved every 10% of the training;
+1. fixed seed, simple prompt - 1 image for models saved every 10% of the training;
 2. fixed seed, complex prompt - 1 image for models saved every 10% of the training;
-
 3. random seed, random prompt - 9 images for models saved at 100% of the training.
 
 Every grid will also have base model results highlighted with red frame.
@@ -73,15 +76,25 @@ Images with a `Random Seed` are necessary for a fairer comparison because it's p
 
 `Simple Prompt` is just `(masterpiece:1.3), portrait, closeup`. Mostly, it will try to simply reproduce our character. It is the same for both checkpoints.
 
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/ER%20-%20Simple%20Prompt.jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/DS%20-%20Simple%20Prompt.jpg?raw=true)
+
 `Complex Prompt` is `(masterpiece:1.3), portrait, closeup, lavander field, sunrise, pink shirt` for `ER` and `(masterpiece:1.3), portrait, closeup, green mountains background, japan street, black hoodie` for `DS`. It will help us to analyze how model reacts to the prompt and how it reproduces the character in a context that doesn't exist in the training dataset.
 
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/DS%20-%20Complex%20Prompt.jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/ER%20-%20Complex%20Prompt.jpg?raw=true)
+
 `Random Prompts` will help us to analyze how model reacts in completely random context. Additionally, for `Random Prompts`, I won't specify the prompts themselves, as we are primarily interested in the quality of the results relative to the base model.
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/ER%20-%20Random%20Prompt.jpg?raw=true)
 
 Images with fixed seeds can be downloaded [here](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Images/References). You can import them to Stable Duffusion's `PNG Info` tab to view all the settings to reproduce them by yourself.
 
 ---
 
-You can download both base models [here](https://disk.yandex.ru/d/rUzOvcQnFE0d2g). Due to cloud space limit I will mostly upload only the models saved at 100% of the training.
+You can download both base models [here](https://disk.yandex.ru/d/rUzOvcQnFE0d2g). Due to cloud space limit I will upload only the models saved at 100% of the training.
 
 ---
 

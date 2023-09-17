@@ -12,15 +12,15 @@ Here you can open and save a `JSON` configuration file for your model. In the `M
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Model%20Training/Interface/LoRA%20-%20Training%20-%20Folders.png?raw=true)
 
-`Output folder` is the path to the folder where the model files will be saved. `Logging folder` is the path to the folder where training logs will be saved. **These logs are genuinely useful**. You can view them by clicking `Start tensorboard` button. It will open a window with graphs of various parameters of your model. `Model output name` is the name of the model file that you will use during generation. 
+`Output folder` is the path to the folder where the model files will be saved. `Logging folder` is the path to the folder where training logs will be saved. **These logs are genuinely useful**. You can view them by clicking `Start tensorboard` button. It will open a window with graphs of various parameters of your model. `Model output name` is the name of the model file that you will use to generate images. 
 
-`Image folder` is the path to the folder containing subfolders with training images. `Regularisation folder` is the path to the folder containing subfolders with regularisation images. Don't worry about meaning of the regularisation images for now. These last two folders are not as simple as they may seem. We'll use built-in tools for preparing them. Later you can do it manually.
+`Image folder` is the path to the folder containing subfolders with training images. `Regularisation folder` is the path to the folder containing subfolders with regularisation images. Don't worry about meaning of the regularisation images for now. These last two folders are not as simple as they may seem. We'll use built-in tool for preparing them. Later you can do it manually.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Model%20Training/Interface/LoRa%20-%20Training%20-%20Dataset%20Preparation.png?raw=true)
 
 `Class prompt` is a type of the training entity (`man`, `woman`, `cat`). Meanwhile `Instance prompt` is a unique token for the model. Token must be a combination of characters that doesn't make sense in the English language. Otherwise, instead of training the neural network on something new, you'll likely be attempting to overwrite its understanding of the specified word, which will probably lead to unexpected results. I use different combinations of 3-4 letters for each model, but you can also use numbers. Many people use the same combination `ohwx` for every model.
 
-`Training images` is the path to the folder containing images for training the model. Similarly for `Regularisation images`. `Repeats` is the number of times one image will be repeated during one training epoch. During one training epoch, all images are repeated `Repeats` times. The mathematics here is straightforward.
+`Training images` is the path to the folder containing images for training the model. Similarly for `Regularisation images`. `Repeats` is the number of times one image will be repeated during one training epoch. During one training epoch, all the images are repeated `Repeats` times. The mathematics here is straightforward.
 
 ```
 Epoch Steps = Image Count * Repeats / Batch Size

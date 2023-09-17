@@ -30,7 +30,7 @@ Additionally, we will see how `GR` affects this parameter. Almost all the furthe
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Betas/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
-It's evident that increasing `beta2` unlocks the growth of `DLR`. And when `GR` is unlocked, an even stronger increase in `DLR` begins.
+Increasing `beta2` unlocks the growth of `DLR`. And when `GR` is unlocked, an even stronger increase in `DLR` begins.
 
 <br>
 

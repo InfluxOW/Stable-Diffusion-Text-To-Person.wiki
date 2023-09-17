@@ -38,7 +38,7 @@ I have a separate story related to this parameter. I found two guides where almo
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Bias%20Correction/graphs/GR%201.02/DS%20-%20Simple%20Prompt.jpg?raw=true)
 
-...However, if we look at the graphs and grids now, we won't see any difference in the results. Perhaps at the time of my experiment in the GUI or the scripts themselves, there was some bug that resulted in incorrect results, but now everything is fine.
+...However, if we look at the graphs and grids now, we won't see any difference in the results. Perhaps at the time of my experiment there was some bug that resulted in incorrect results, but now everything is fine.
 
 ---
 
@@ -48,7 +48,7 @@ Again, **default value** is a simpler choice.
 
 ### UPDATE
 
-It happened again at later trainings. Maybe bug came back with another update. Or it is triggered by random. Or it is triggered by another parameter. Anyway, if you result looks like this, use `use_bias_correction=True` optimizer argument.
+It happened again at later trainings. Maybe bug came back with another update. Or it is triggered by random. Or it is triggered by another parameter. Anyway, if your results looks like this, use `use_bias_correction=True` optimizer argument.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/Artefacts.png?raw=true)
 

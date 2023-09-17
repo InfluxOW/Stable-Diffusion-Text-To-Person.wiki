@@ -24,7 +24,7 @@ Compared values:
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Min%20SNR%20Gamma/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
-The change in `SNR` is minor but affects `DLR`.
+The change in `SNR` has minor effect on `DLR`.
 
 <br>
 

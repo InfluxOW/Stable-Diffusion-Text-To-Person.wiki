@@ -2,7 +2,7 @@
 
 ---
 
-Now, we will see how the total number of training steps affects the result. We can influence it in two ways: either increase the number of epochs or increase the number of repeats per image. I have chosen the first path.
+We will see how the total number of training steps affects the result. We can influence it in two ways: either increase the number of epochs or increase the number of repeats per image. I prefer the first path.
 
 <br>
 
@@ -24,7 +24,7 @@ I should note that this is the number of training steps without taking into acco
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Total%20Steps/graphs/GR%201.02/DLR.png?raw=true)
 
-Again, it's evident that due to the small number of steps and the limited `GR`, the model with 1650 steps will be undertrained.
+We can predict that due to the small number of steps and the limited `GR`, the model with 1650 steps will be undertrained.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Total%20Steps/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
@@ -68,7 +68,7 @@ Due to the different number of epochs and steps, it's challenging to compare the
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Total%20Steps/graphs/GR%20%E2%88%9E/DS%20-%20Random%20Prompt.jpg?raw=true)
 
-As predicted, with `GR = 1.02` and `1650` steps, the model remained underfit and lacked similarity to the character, while for the same number of steps and `GR = ∞`, the result was much better. However, with `GR = ∞` and `13200` steps, the model ended up overfitting towards the later epochs. This is reflected in a decrease in similarity, clear artifacts, simplification of the background, and, in rare cases, a decrease in the model's "mobility", meaning it responds less effectively to prompts. But around the 70-80% epoch mark with `13200` steps, the results should be better.
+As predicted, with `GR = 1.02` and `1650` steps, the model remained undertrained and lacked similarity to the character, while for the same number of steps and `GR = ∞`, the result was much better. However, with `GR = ∞` and `13200` steps, the model ended up overtraining towards the later epochs. This is reflected in a decrease in similarity, clear artifacts, simplification of the background, and, in rare cases, a decrease in the model's "mobility", meaning it responds less effectively to prompts. But around the 70-80% of the training the results should be better in that case.
 
 ---
 
@@ -78,11 +78,9 @@ So far, the main advantage of `GR = 1.02` is that we can train the model extensi
 
 In general, we have two approaches to training:
 
-1. train for a small number of total steps (`1500-3000`) and make additional training if the model is undertrained;
+1. train for a small number of total steps (`1500-6000`) and make an additional training if the model is undertrained;
 
-2. train for a large number of total steps (`6000-12000`) and select the most successful epochs before model becomes overtrained.
-
-Personally, I prefer the second approach.
+2. train for a large number of total steps (`6000-12000`) and select the most successful epochs with no signs of overtraining.
 
 ---
 

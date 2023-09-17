@@ -2,13 +2,14 @@
 
 ---
 
-So, in this case, we will examine how the image aspect ration in the dataset affects the results.
+We will examine how the dataset aspect ratio affects the results.
 
 <br>
 
 Compared values:
 
 - cropped images with a `1:1` aspect ratio - `B`,
+
 - original images with random resolutions and aspect ratios.
 
 ---
@@ -65,13 +66,13 @@ However, the `loss`, on the contrary, is lower, which is strange because previou
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Aspect%20Ratio/graphs/GR%20%E2%88%9E/DS%20-%20Random%20Prompt.jpg?raw=true)
 
-So, it can be seen that the quality of the results definitely did not worsen and may have even improved. Despite this, I would still like to warn you about possible issues because a large number of image groups with different resolutions and aspect ratios can negatively impact training.
+So, the quality of the results definitely did not worsen and may have even improved. Despite this, I would still like to warn you about possible issues because a large number of image groups with different resolutions and aspect ratios can negatively impact training.
 
 Once, I tried to train a model on over 300 photos, and the training was not progressing at all, even though I obtained excellent results on a dataset of 50 photos from the same dataset. I couldn't understand what the problem was until, out of curiosity, I decided to crop all these photos to a 1:1 aspect ratio, which surprisingly solved the problem. Perhaps this issue is not as critical on small datasets, but it's still something to keep in mind.
 
 ##### CONCLUSION
 
-On small datasets, it seems like you can use uncropped images, but on larger ones, it's advisable to bring them to a consistent aspect ratio by cropping. In general, you can always do this to avoid any issues.
+On small datasets, it seems like you can use uncropped images. However, on larger ones, it's advisable to bring them to a square aspect ratio by cropping. In general, you can always do this to avoid any issues.
 
 ---
 

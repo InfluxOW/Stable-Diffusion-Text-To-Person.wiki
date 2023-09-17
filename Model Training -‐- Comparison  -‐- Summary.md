@@ -10,7 +10,7 @@ It should be a multiple of number of images in your dataset. Increase it by 1 an
 
 ##### Epochs | Total Steps
 
-Optimal total steps count is in range of `3000-4000`. `10` epochs is a nice number. So, `300-400` steps in one epoch should be fine. Depending on these parameters, set repeats count.
+Optimal total steps count to start with is in range from `3000` to `6000`. `10` epochs is a nice number. So, `300-600` steps in one epoch should be fine. Depending on these parameters, set repeats count.
 
 Some Examples:
 
@@ -56,7 +56,7 @@ Turn on.
 
 `decouple=True` is must have argument.
 
-`Weight Decay` should be in range `0.01-0.60`. It doesn't affect results too much so I'll use intermediate value.
+`Weight Decay` should be in range from `0.01` to `0.60`. It doesn't affect results too much so I'll use intermediate value.
 
 If you have wierd artefacts in your results then try `use_bias_correction=True` argument.
 
@@ -70,23 +70,19 @@ Optimizer suggests us to use `1` for all of them. I won't complain.
 
 ##### LR warmup
 
-Despite documentation says this parameter only affects `constant_with_warmup` scheduler, it's not. If you set it to N%, then `Learning Rate` will grow from `0` to `1` during N% of the training. With 10% it will look like this.
-
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/LR%20Warmup.png?raw=true)
-
 We have smart optimizer so we want to keep `Learning Rate` at `1` from the start. Set this parameter to `0`.
 
 ##### Resolution
 
-`768,768` is the best choice. If you are running out of VRAM, you can try `512,512`, but it's definitely worse in terms of quality. You can use `1024,1024` out of interest. Could work.
+`768,768` is the best choice. If you are running out of VRAM, you can try lower resolutions, but it's definitely worse in terms of quality. You can use `1024,1024` if you have enough VRAM and you are eager to experiments. It might work. It might not.
 
 ##### Network Rank
 
-The range of optimal values seems to be between `128` and `256`. Going higher doesn't make sense because the increase in VRAM usage isn't compensated by a corresponding improvement in quality. Going lower makes sense only if you are constrained by VRAM limitations, but it may result in a decrease in similarity to the character.
+The range of optimal values seems to be between `128` and `256`. Going higher doesn't make sense because the increase in VRAM usage isn't compensated by a corresponding improvement in quality. Going lower makes sense only if you are constrained by VRAM limitations, but it may decrease overall quality and similarity to the character.
 
 ##### Network Alpha
 
-You can use any value within the range of `1` to `Network Rank`, but it's easiest to leave it at the default value of `1` and not pay much attention to it.
+You can use any value within the range from `1` to `Network Rank`, but it's easiest to leave it at the default value of `1` and not pay much attention to it.
 
 ##### Clip Skip
 
@@ -102,11 +98,11 @@ Compare `SDPA` and `xFormers` and choose the best working option.
 
 ##### Min SNR gamma
 
- `5` is the recommended value.
+`5` is the recommended value.
 
 ##### Noise Offset
 
-Default value is fine. `0.05` showed a little better but a little unstable results. `SDXL` has been trained with `0.0357`. I guess, it could be good option.
+Default value is fine. `0.05` showed a little better but a little unstable results. `SDXL` has been trained with `0.0357`. I guess, it could be good option too.
 
 ##### Samples
 
@@ -116,11 +112,11 @@ Sample prompt should be something that doesn't exist in the training dataset. Yo
 
 ##### Checkpoint
 
-[`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) is the best and most versatile option.
+[`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) is the best and most versatile option by default.
 
 ##### Regularisation
 
-Regularisation images actually help and make the result better. But you have to use high quality photos of real things. Not the generated ones. You need `Image Count * Repeats` count of regularisation images.
+Regularisation images actually help and make the result better. But you have to use high quality photos of real things. Not the generated ones. You need `Image Count * Repeats` count of regularisation images. For woman, you can use [my regularisation images](https://disk.yandex.ru/d/w2vNeRiu4teLjA/Unsplash/Original%20Cropped).
 
 You can start with [`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) model and try [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version) model if `RV2.0` model results didn't satisfied you.
 

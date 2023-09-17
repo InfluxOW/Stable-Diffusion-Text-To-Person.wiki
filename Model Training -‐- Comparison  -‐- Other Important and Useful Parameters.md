@@ -26,6 +26,12 @@ With this option turned on, compressed images will be saved to disk. If you have
 
 As we've discussed, manually setting `LR` is required for non-adaptive optimizers. Because we're using adaptive optimizer, it's fine to set all these `LR` to `1`, as mentioned in the documentation.
 
+### LR warmup
+
+Despite documentation says this parameter only affects `constant_with_warmup` scheduler, it's not. If you set it to N%, then `Learning Rate` will grow from `0` to `1` during N% of the training. With 10% it will look like this.
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/LR%20Warmup.png?raw=true)
+
 #### Gradient Checkpointing
 
 By default, the whole checkpoint is being loaded into VRAM during training. With this parameter turned on, checkpoint loads into VRAM gradually and is being used piece by piece. It actually saves **A LOT OF VRAM**. And it doesn't affect result quality. I don't understand why it is disabled by default.
@@ -34,9 +40,9 @@ By default, the whole checkpoint is being loaded into VRAM during training. With
 
 Here we can set optimization algorithms.
 
-[xFormers](https://github.com/facebookresearch/xformers) is a transformer developed by the Meta AI team. It speeds up training and reduces memory usage by implementing [memory-efficient attention](https://arxiv.org/abs/2112.05682) and [Flash Attention](https://arxiv.org/abs/2205.14135). `SDPA` is [`Scaled Dot Product Attention`](https://pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html) optimization. It's native PyTorch implementation of the same algorithms.
+[xFormers](https://github.com/facebookresearch/xformers) is a library developed by the Meta AI team. It speeds up training and reduces memory usage by implementing [memory-efficient attention](https://arxiv.org/abs/2112.05682) and [Flash Attention](https://arxiv.org/abs/2205.14135). `SDPA` is [`Scaled Dot Product Attention`](https://pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html) optimization. It's native PyTorch implementation of the same algorithms.
 
-Here's how these optimizations impacts my RTX 4080 PC during training with 7 Gb model [`28D28`](https://civitai.com/models/77446/28d-stable-best-version):
+Here's how these optimizations impacts my RTX 4080 PC during training with 7 Gb model [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version):
 
 - `xFormers` + `Gradient Checkpointing` - `8.3 Gb` VRAM | `15 min` training,
 

@@ -4,7 +4,7 @@
 
 So, we can train models on different checkpoints.
 
-You may think that checkpoint on which model has been trained on will give the best results but this is not how it works, sadly. Ok, you may also think that training on the most basic checkpoint (`Stable Diffusion 1.5`) will give the best results but it doesn't work this way too. However, we'll try to find the best checkpoint.
+We can train model on one checkpoint and generate images on another checkpoint. So, you may think that if we use the same checkpoint for training and generation then it will lead to the most quaility results but this is not how it works, sadly. Ok, you may also think that training on the most basic checkpoint (`Stable Diffusion 1.5`) will give the best results but it doesn't work this way too. Anyway, we'll try to find the best checkpoint.
 
 <br>
 
@@ -64,7 +64,7 @@ And graphs won't help us this time.
 
 Instead of generating progression grids and grids with random prompts, I took 3 prompts and made grids for different models and checkpoints. These prompts matches appearance that is presented in the dataset so it's easier for the checkpoint to produce a good result.
 
-Pink frame means that checkpoint on which model has been trained on matches checkpoint used for image generation.
+Pink frame means that training checkpoint matches generation checkpoint.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Checkpoint/graphs/GR%201.02/1.jpg?raw=true)
 
@@ -100,7 +100,7 @@ To avoid comparing a million of results for `GR = ∞` I took only the most prom
 
 `Stable Diffusion 1.5` models, once again, shows the most colorful and vivid results and is the most compatible with all the checkpoints. But it doesn't match the character.
 
-Everything else is, once again, worse than `RV2.0`.
+Everything else is, once again, worse than `RV2.0`. But `28D28` model is quite promising.
 
 ---
 

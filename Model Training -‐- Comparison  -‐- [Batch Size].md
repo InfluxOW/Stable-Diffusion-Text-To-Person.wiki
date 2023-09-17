@@ -4,7 +4,7 @@
 
 `Batch Size` (`BS`) determines the number of images processed in parallel, thereby reducing the overall training time. This parameter also affects the total number of training steps, reducing them by a factor of `BS`.
 
-As I mentioned before when explaining the concept of `Buckets`, the number of images in a single group should be a multiple of `BS`. If we have only one group, then the number of images in that group should also be a multiple of `BS`. In my dataset, I have 33 images, so compared values are:
+As I mentioned before when explaining the concept of `Buckets`, the number of images in a single group should be a multiple of `BS`. If we have only one group, then the number of images in that group should also be a multiple of `BS`. I have 33 in my dataset images, so compared values are:
 
 - `1` - `D`,
 
@@ -52,7 +52,7 @@ With each increment of `BS` by 1, approximately `0.5 GB` of VRAM is consumed. It
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Batch%20Size/graphs/GR%20%E2%88%9E/ER%20-%20Complex%20Prompt.jpg?raw=true)
 
-As seen from the `DLR(epoch)` graph, when `BS = 11` and `GR = 1.02`, the model doesn't learn effectively. Therefore, we will exclude it from further comparisons.
+With `BS = 11` and `GR = 1.02` the model doesn't learn effectively, so we will exclude it from further comparisons.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Batch%20Size/graphs/GR%201.02/DS%20-%20Simple%20Prompt.jpg?raw=true)
 

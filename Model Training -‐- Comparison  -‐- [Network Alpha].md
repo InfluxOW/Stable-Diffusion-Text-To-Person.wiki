@@ -26,7 +26,7 @@ Compared values:
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Network%20Alpha/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
-According to the `DLR(step)` graphs, increasing `NA` results in a lower `DLR`, meaning that the worse the model's memorization ability, the harder it learns.
+Increasing `NA` leads to a lower `DLR`, meaning that the worse the model's memorization ability, the harder it learns.
 
 <br>
 
@@ -36,7 +36,7 @@ According to the `DLR(step)` graphs, increasing `NA` results in a lower `DLR`, m
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Network%20Alpha/graphs/GR%20%E2%88%9E/Loss.png?raw=true)
 
-Which, in turn, leads to almost identical `loss(epoch)` graphs for all cases.
+Which, in turn, leads to almost identical `loss(epoch)` graphs for all the cases.
 
 ---
 

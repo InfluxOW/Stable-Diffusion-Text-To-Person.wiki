@@ -76,13 +76,13 @@ Since in the case of `fp16 + full fp16` the model was not trained, I excluded it
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Precision/graphs/GR%201.02/DS%20-%20Random%20Prompt.jpg?raw=true)
 
-The results in all cases are almost identical. As you can see, `fp32` is absolutely no different from `fp16`, while significantly increasing VRAM consumption and training time.
+The results in all the cases are almost identical. As you can see, `fp32` is absolutely no different from `fp16`, while significantly increasing VRAM consumption and training time.
 
 ---
 
 ##### CONCLUSION
 
-The bottom line is simple: if your GPU supports `bf16` (RTX GPUs), then use it; if not, then `fp16` is no worse. You can turn on `Full bf16 Training` if you have VRAM bottleneck. And if have enough VRAM, then it will be safer to leave it turned off, although in this case it had almost no effect on the results.
+If your GPU supports `bf16` (RTX GPUs), then use it; if not, then `fp16` is no worse. You can turn on `Full bf16 Training` if you have VRAM bottleneck. However, If you have enough VRAM, then it will be safer to leave it turned off, although in this case it had almost no effect on the results.
 
 ---
 

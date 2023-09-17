@@ -42,7 +42,7 @@ At `GR = ∞`, things work differently, and for some reason, the `DLR` is higher
 
 However, the `loss(epoch)` graphs do not show any significant deviations, and in all cases, the graphs are nearly identical.
 
-It's also evident that changing `NR` has a slight impact on training time, but it has a much stronger effect on VRAM consumption and the model file size:
+Also changing `NR` has a slight impact on training time, but it has a much stronger effect on VRAM consumption and the model file size:
 
 - 32 - `7.7 Gb` | `37 Mb`,
 

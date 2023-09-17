@@ -4,7 +4,7 @@
 
 You can use regularisation images to make the model produce better results. I couldn't find a simple and clear description of how it works ANYWHERE. Anyway, if you are training a `woman` model, you may use different images of `women` as your regularisation images and so on.
 
-Regularisation images are processing with your training images. If you have `N` training images with `M` repeats then you need `N * M` regularisation images. That's why it doesn't make sense to use regularisation images with small number of repeats. So, you have to reduce the number of epochs and increase the number of repeats as we did in `Epochs x Repeats` comparison. I will use 10 epochs with 10 repeats and 33 training images and 330 regularisation images (`10 * 33`).
+Regularisation images are processing with your training images. If you have `N` training images with `M` repeats then you need `N * M` regularisation images. That's why it doesn't make sense to use regularisation images with small number of repeats. So, you have to reduce the number of epochs and increase the number of repeats as we did in `Epochs x Repeats` comparison. I will use 10 epochs with 10 repeats and 33 training images which leads to requirement of 330 regularisation images (`10 * 33`).
 
 Some articles suggest you to use images out from `Stable Diffusion` itself. Fewer articles suggest you to use real photos. We'll try both. I will use [Unsplash](https://unsplash.com/) as a source for real photos due to free license. I will also crop them all to `1:1` aspect ratio.
 
@@ -70,7 +70,7 @@ With `GR = 1.02` model isn't training enough so I excluded it from further compa
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Regularisation/graphs/GR%20%E2%88%9E/2.jpg?raw=true)
 
-To find the intermediate winner we'll divide images by groups. First group is images from `RV2.0` based models. At first I thought that `Unsplash 768x768` is a winner. Using these regularisation images, I trained a second group of 2 models (`Epic Realism 5` and `Realistic Vision 5.1`), but it showed poor results. Later I changed my mind about first group winner to `Unsplash Original Cropped`. Using these regularisation images, I trained a third group of 2 models. `SD1.5` model, once again, turned out controversial. `28D28` model was my second favorite in `Checkpoint Comparison` and with regularisation images it outperformed itself, somehow.
+To find the intermediate winner we'll again divide images by groups. First group is images from `RV2.0` based models. At first I thought that `Unsplash 768x768` is a winner. Using these regularisation images, I trained a second group of 2 models (`Epic Realism 5` and `Realistic Vision 5.1`), but it showed poor results. Later I changed my mind about first group winner to `Unsplash Original Cropped`. Using these regularisation images, I trained a third group of 2 models. `SD1.5` model, once again, turned out controversial. `28D28` model was my second favorite in `Checkpoint Comparison` and with regularisation images it outperformed itself, somehow.
 
 ---
 
@@ -204,7 +204,7 @@ This time `28D28` isn't such a clear winner. But both models with regularisation
 
 ##### CONCLUSION
 
-Regularisation images actually help and make the result better. But you have to use real high quality photos. You can start with `RV2.0` model and try `28D28` model if first model results didn't satisfied you.
+Regularisation images actually help and make the result better. But you have to use high quality photos of real things. Not the generated ones. You can start with `RV2.0` model and try `28D28` model if first model results didn't satisfied you.
 
 I trained a lot of models without regularisation images and made a lot of good images using them. But most of the time I had to make 100 images to find 3 good ones. Best case scenario was like 10% of good outputs but average case scenario was 3%. It seems that with regularisation images you can increase this chance to 10-20%.
 

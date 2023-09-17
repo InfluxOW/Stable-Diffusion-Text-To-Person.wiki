@@ -14,15 +14,13 @@ Compared values:
 
 - `Prodigy`.
 
-
-
 But we won't just compare them face to face as we did before. We'll also add regularisation to our comparison. So, we'll how it performs in these cases:
 
 - `GR = 1.02`,
 
 - `GR = ∞`,
 
-- `Regularisation with Unsplash Photos at Max Resolution using RV20 model`,
+- `Regularisation with Unsplash Photos at Max Resolution using RV2.0 model`,
 
 - `Regularisation with Unsplash Photos at Max Resolution using 28D28 model`.
 
@@ -48,11 +46,7 @@ But it doesn't affect `loss` as I see.
 
 ---
 
-I guess, we all are a little tired of the grids. So, lets compare models with base settings and our most successful settings, but only 
-
-
-
-change the optimizer.
+I guess, we all are a little tired of the grids. So, lets compare models with the base settings and models with our most successful settings, but only change the optimizer in both cases.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Optimizer/graphs/Common/1%20(1).jpg?raw=true)
 
