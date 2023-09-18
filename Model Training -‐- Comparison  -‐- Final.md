@@ -30,43 +30,43 @@ Ok, now we'll make final comparison:
 
 ---
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (1).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(1).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (2).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(2).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (3).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(3).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (4).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(4).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (5).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(5).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (6).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(6).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (7).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(7).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (8).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(8).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (9).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(9).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (10).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(10).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (11).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(11).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (12).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(12).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (13).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(13).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (14).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(14).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (15).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(15).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (16).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(16).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (17).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(17).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (18).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(18).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1 (19).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Billie/1%20(19).jpg?raw=true)
 
 ---
 
@@ -82,43 +82,43 @@ Ok, now we'll make final comparison:
 
 ---
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (1).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(1).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (2).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(2).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (3).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(3).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (4).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(4).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (5).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(5).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (6).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(6).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (7).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(7).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (8).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(8).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (9).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(9).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (10).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(10).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (11).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(11).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (12).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(12).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (13).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(13).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (14).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(14).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (15).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(15).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (16).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(16).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (17).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(17).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (18).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(18).jpg?raw=true)
 
-![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1 (19).jpg?raw=true)
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Summary/graphs/Karina/1%20(19).jpg?raw=true)
 
 ---
 
