@@ -171,3 +171,7 @@ It's very important to set `Batch Size` to a value greater than 1 (I recommend 3
 Now all that's left is to right-click on the `Generate` button, select `Generate forever` to enable infinite generation, and wait until you've had enough :) That's it, we've automated the process as best we could.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Stable%20Diffusion/Interface/Final.png?raw=true)
+
+---
+
+> Next - [**Useful Links**](./Useful-Links)
