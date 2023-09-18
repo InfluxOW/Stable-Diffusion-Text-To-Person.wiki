@@ -24,7 +24,7 @@ With this option turned on, compressed images will be saved to disk. If you have
 
 #### Learning Rate | Text Encoder Learning Rate | U-Net Learning Rate
 
-As we've discussed, manually setting `LR` is required for non-adaptive optimizers. Because we're using adaptive optimizer, it's fine to set all these `LR` to `1`, as mentioned in the documentation.
+As we've discussed, manually setting `LR` is required for non-adaptive optimizers. Because we're using adaptive optimizer, it's fine to set all these `LR` to `1`, as [mentioned in the documentation](https://pytorch-optimizers.readthedocs.io/en/latest/optimizer/#pytorch_optimizer.DAdaptAdam).
 
 ### LR warmup
 
@@ -66,4 +66,4 @@ Sample prompt should be something that doesn't exist in the training dataset. Yo
 
 ---
 
-> Next - [**Model Training** ‐ Comparison - [Summary]](./Model-Training--‐--Comparison---‐--%5BSummary%5D)
+> Next - [**Model Training** ‐ Comparison - Summary](./Model-Training--‐--Comparison---‐--Summary)

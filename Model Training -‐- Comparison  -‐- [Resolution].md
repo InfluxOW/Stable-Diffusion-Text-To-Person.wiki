@@ -8,13 +8,13 @@ So, we can train our model at different resolutions. The model's resolution affe
 
 Compared values:
 
-- **512x512** - `D`,
+- `512x512` - `D`,
 
-- **768x768** - `B`,
+- `768x768` - `B`,
 
-- **1024x1024**,
+- `1024x1024`,
 
-- **1280x1280**.
+- `1280x1280`.
 
 ---
 
@@ -32,7 +32,7 @@ A `Bucket` is a group of images with the same resolution.
 
 The principle of how they work is well described in the [Kohya GUI documentation](https://github.com/bmaltais/kohya_ss/blob/master/docs/LoRA/options.md#bucket-resolution-steps):
 
-> Each training image will be sorted into separate buckets by *<Bucket Resolution Steps>* (default is `64`) pixels according to their size. This sorting is done for each vertical and horizontal.
+> Each training image will be sorted into separate buckets by *{Bucket Resolution Steps}* (default is `64`) pixels according to their size. This sorting is done for each vertical and horizontal.
 > 
 > If the image size does not fit the specified size of the bucket, the protruding part will be cut off.
 > 
@@ -70,7 +70,7 @@ With `GR = 1.02`, as the resolution increases, `DLR` also slightly increases. Ho
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Resolution/graphs/GR%20%E2%88%9E/Loss%20-%20Step.png?raw=true)
 
-The `loss` decreases with increasing resolution. Since `SD1.5` was originally trained on `512x512` resolution images, and some checkpoints based on it were fine-tuned on `768x768`, the lowest `loss` is achieved for them.
+The `loss` increases with increasing resolution. Since `SD1.5` was originally trained on `512x512` resolution images, and some checkpoints based on it were fine-tuned on `768x768`, the lowest `loss` is achieved for them.
 
 Additionally, resolution is the first among the parameters we've discussed that directly impacts training time and VRAM:
 
@@ -110,7 +110,7 @@ The grids clearly show that the checkpoint has a significant impact on the resul
 
 ---
 
-The question arises: "If we trained the models at a higher resolution, should we generate images at a higher resolution than `768x768`?" Let's try increasing the resolution to `1024x1024`.
+The question arises: *"If we trained the models at a higher resolution, should we generate images at a higher resolution than `768x768`?"* Let's try increasing the resolution to `1024x1024`.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Resolution/graphs/GR%201.02/ER%20-%20Simple%20Prompt%20-%201024x1024.jpg?raw=true)
 

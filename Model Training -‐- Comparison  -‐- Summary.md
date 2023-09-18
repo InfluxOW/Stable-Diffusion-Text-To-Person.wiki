@@ -112,14 +112,14 @@ Sample prompt should be something that doesn't exist in the training dataset. Yo
 
 ##### Checkpoint
 
-[`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) is the best and most versatile option by default.
+[`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) is the best and most versatile option by default if you arent' going to use regularisation images.
 
 ##### Regularisation
 
 Regularisation images actually help and make the result better. But you have to use high quality photos of real things. Not the generated ones. You need `Image Count * Repeats` count of regularisation images. For woman, you can use [my regularisation images](https://disk.yandex.ru/d/w2vNeRiu4teLjA/Unsplash/Original%20Cropped).
 
-You can start with [`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) model and try [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version) model if `RV2.0` model results didn't satisfied you.
+It is better to train a model on both  [`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) and [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version). I highly recommend it because some checkpoints (realism checkpoints mostly) works better with `RV2.0` based models, while some others (graphic checkpoints mostly) works better with `28D28` based models. If you want to cover more checkpoints, you'll require 2 models.
 
 ---
 
-> Next - [**Model Training** ‐ Comparison - [Final]](./Model-Training--‐--Comparison---‐--%5BFinal%5D)
+> Next - [**Model Training** ‐ Comparison - Final](./Model-Training--‐--Comparison---‐--Final)

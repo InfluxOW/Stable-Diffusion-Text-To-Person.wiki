@@ -8,9 +8,9 @@ We will examine how the dataset aspect ratio affects the results.
 
 Compared values:
 
-- cropped images with a `1:1` aspect ratio - `B`,
+- `cropped images with square aspect ratio` - `B`,
 
-- original images with random resolutions and aspect ratios.
+- `original images with random resolutions and aspect ratios`.
 
 ---
 

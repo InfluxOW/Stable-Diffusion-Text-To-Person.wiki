@@ -208,6 +208,10 @@ Regularisation images actually help and make the result better. But you have to 
 
 I trained a lot of models without regularisation images and made a lot of good images using them. But most of the time I had to make 100 images to find 3 good ones. Best case scenario was like 10% of good outputs but average case scenario was 3%. It seems that with regularisation images you can increase this chance to 10-20%.
 
+#### UPDATE
+
+As I found later, some checkpoints (realism checkpoints mostly) works better with `RV2.0` based models, while some others (graphic checkpoints mostly) works better with `28D28` based models. So, I highly recommend you to train both models.
+
 ---
 
 > Next - [**Model Training** ‐ Comparison - [Optimizer]](./Model-Training--‐--Comparison---‐--%5BOptimizer%5D)

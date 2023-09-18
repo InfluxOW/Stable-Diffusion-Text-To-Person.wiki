@@ -35,3 +35,5 @@
 - [Kohya SS Wiki](https://github.com/bmaltais/kohya_ss/wiki)
 
 - [AUTOMATIC 1111 Wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki)
+
+- [PyTorch Optimizers](https://pytorch-optimizers.readthedocs.io/en/latest/optimizer/)

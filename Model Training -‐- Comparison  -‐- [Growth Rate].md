@@ -8,13 +8,13 @@ And we will begin with the parameter that gave me the most difficulty, forcing m
 
 Compared values:
 
-- **1.02** - `B`,
+- `1.02` - `B`,
 
-- **1.06**,
+- `1.06`,
 
-- **1.10**,
+- `1.10`,
 
-- **∞** - `D`.
+- `∞` - `D`.
 
 ---
 

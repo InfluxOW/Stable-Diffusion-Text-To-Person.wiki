@@ -20,9 +20,9 @@ The last optimizer parameter in the comparison.
 
 Compared values:
 
-- **true** - `B`,
+- `true` - `B`,
 
-- **false** - `D`.
+- `false` - `D`.
 
 Similarly to the previous parameter, it's not entirely clear where this one came from. If you look at the [optimizer parameters](https://pytorch-optimizers.readthedocs.io/en/latest/optimizer_api.html#dadaptadam), you won't find either this parameter or the previous one. Strange.
 

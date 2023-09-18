@@ -10,37 +10,37 @@ We can train model on one checkpoint and generate images on another checkpoint. 
 
 Compared values:
 
-- [2.8D STABLE BEST VERSION](https://civitai.com/models/77446/28d-stable-best-version),
+- [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version),
 
-- [AbsoluteReality](https://civitai.com/models/81458/absolutereality),
+- [`AbsoluteReality`](https://civitai.com/models/81458/absolutereality),
 
-- [Chilloutmix](https://civitai.com/models/6424/chilloutmix),
+- [`Chilloutmix`](https://civitai.com/models/6424/chilloutmix),
 
-- [Colorful](https://civitai.com/models/7279/colorful),
+- [`Colorful`](https://civitai.com/models/7279/colorful),
 
-- [CyberRealistic](https://civitai.com/models/15003/cyberrealistic),
+- [`CyberRealistic`](https://civitai.com/models/15003/cyberrealistic),
 
-- [DreamShaper](https://civitai.com/models/4384/dreamshaper),
+- [`DreamShaper`](https://civitai.com/models/4384/dreamshaper),
 
-- [EpicRealism - Pure Evolution V1](https://civitai.com/models/25694?modelVersionId=94744),
+- [`EpicRealism - Pure Evolution V1`](https://civitai.com/models/25694?modelVersionId=94744),
 
-- [EpicRealism - Pure Evolution V5](https://civitai.com/models/25694?modelVersionId=134065),
+- [`EpicRealism - Pure Evolution V5`](https://civitai.com/models/25694?modelVersionId=134065),
 
-- [Photon](https://civitai.com/models/84728/photon),
+- [`Photon`](https://civitai.com/models/84728/photon),
 
-- [RealCartoon3D](https://civitai.com/models/94809?modelVersionId=132741),
+- [`RealCartoon3D`](https://civitai.com/models/94809?modelVersionId=132741),
 
-- [Realistic Vision V2.0](https://civitai.com/models/4201?modelVersionId=29460),
+- [`Realistic Vision V2.0`](https://civitai.com/models/4201?modelVersionId=29460),
 
-- [Realistic Vision V4.0](https://civitai.com/models/4201?modelVersionId=114367),
+- [`Realistic Vision V4.0`](https://civitai.com/models/4201?modelVersionId=114367),
 
-- [Realistic Vision V5.1](https://civitai.com/models/4201?modelVersionId=130072),
+- [`Realistic Vision V5.1`](https://civitai.com/models/4201?modelVersionId=130072),
 
-- [Reliberate](https://civitai.com/models/79754/reliberate),
+- [`Reliberate`](https://civitai.com/models/79754/reliberate),
 
-- [Stable Diffusion 1.5 Pruned Emaonly](https://huggingface.co/runwayml/stable-diffusion-v1-5/blob/main/v1-5-pruned-emaonly.safetensors),
+- [`Stable Diffusion 1.5 Pruned Emaonly`](https://huggingface.co/runwayml/stable-diffusion-v1-5/blob/main/v1-5-pruned-emaonly.safetensors),
 
-- [Stable Diffusion 1.5 Pruned](https://huggingface.co/runwayml/stable-diffusion-v1-5/blob/main/v1-5-pruned.safetensors).
+- [`Stable Diffusion 1.5 Pruned`](https://huggingface.co/runwayml/stable-diffusion-v1-5/blob/main/v1-5-pruned.safetensors).
 
 ---
 

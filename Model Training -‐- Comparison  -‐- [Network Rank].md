@@ -44,19 +44,19 @@ However, the `loss(epoch)` graphs do not show any significant deviations, and in
 
 Also changing `NR` has a slight impact on training time, but it has a much stronger effect on VRAM consumption and the model file size:
 
-- 32 - `7.7 Gb` | `37 Mb`,
+- `32` - `7.7 Gb` | `37 Mb`,
 
-- 64 - `8.0 Gb` | `74 Mb`,
+- `64` - `8.0 Gb` | `74 Mb`,
 
-- 128 - `8.6 Gb` | `148 Mb`
+- `128` - `8.6 Gb` | `148 Mb`
 
-- 192 - `9.5 Gb` | `221 Mb`,
+- `192` - `9.5 Gb` | `221 Mb`,
 
-- 256 - `10.0 Gb` | `295 Mb`,
+- `256` - `10.0 Gb` | `295 Mb`,
 
-- 512 - `12.5 Gb` | `590 Mb`.
+- `512` - `12.5 Gb` | `590 Mb`.
 
-So, when increasing `NR` by 32, VRAM consumption increases by approximately `300 Mb`, and the model file size increases by `37 Mb`.
+So, when increasing `NR` by `32`, VRAM consumption increases by approximately `300 Mb`, and the model file size increases by `37 Mb`.
 
 ---
 

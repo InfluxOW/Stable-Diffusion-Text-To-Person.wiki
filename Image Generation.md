@@ -1,8 +1,8 @@
 ### Installation
 
-So, for generating images, we will need a `GUI` for working with `Stable Diffusion`. I will be using the most popular one - [`AUTOMATIC 1111`](https://github.com/AUTOMATIC1111/stable-diffusion-webui). You can use any other, but keep in mind that they have both similarities and differences, so not all of the methods I will describe here may work in other `GUI`.
+So, for generating images, we will need a `GUI` for working with `Stable Diffusion`. I will use the most popular one - [`AUTOMATIC 1111`](https://github.com/AUTOMATIC1111/stable-diffusion-webui). You can use any other, but keep in mind that they have both similarities and differences, so not all of the methods I will describe here may work in other `GUI`.
 
-The installation and setup of the GUI are beyond the scope of this guide and involve many nuances. You can either install a clean GUI following the instructions provided or use a third-party installer. I can recommend the [A1111 Web UI Installer](https://github.com/EmpireMediaScience/A1111-Web-UI-Installer), which I personally use. However, please note that it may be outdated, and its creators suggest using [Stability Matrix](https://github.com/LykosAI/StabilityMatrix) instead. Nevertheless, it still works and is less overloaded with features compared to the latest one, so it can still be a good choice.
+The installation and setup of the GUI are beyond the scope of this guide and involve many nuances. You can either install a clean GUI following the instructions provided on its page or use a third-party installer. I can recommend the [A1111 Web UI Installer](https://github.com/EmpireMediaScience/A1111-Web-UI-Installer), which I personally use. However, note that it is outdated, and its creators suggest using [Stability Matrix](https://github.com/LykosAI/StabilityMatrix) instead. Nevertheless, it still works and is less overloaded with features compared to the latest one, so it can still be a good choice.
 
 Also, make sure to read about [possible command-line arguments](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings) and pay special attention to [optimizations](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Optimizations). Unfortunately, optimization involves not only launch parameters but also [certain system settings](https://www.reddit.com/r/StableDiffusion/comments/1476xt3/list_of_all_the_ways_to_improve_performance_for/). Among all the launch parameters for optimization, I use `--opt-sdp-no-mem-attention`. Additionally, I had to disable `Hardware Acceleration` in Windows settings. Make sure to update your GPU drivers as well!
 
@@ -40,7 +40,7 @@ After reloading the UI, you will see that two new settings have appeared at the 
 
 ---
 
-`CFG Scale` determines how strictly the neural network will follow your prompt. The higher this value, the less the neural network will deviate from your prompt.
+`CFG Scale` determines how strictly the neural network will follow your prompt. The higher this value, the less the neural network will deviate from your prompt. Optimal range is from 3 to 8. Going beyond this range could produce artifacts and reduce overall quality.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Stable%20Diffusion/CFG%20Scale.jpg?raw=true)
 
@@ -52,7 +52,7 @@ The `Seed` allows you to reproduce the result. If you specify any number greater
 
 The `Width` and `Height` settings determine the resolution of the final image. The maximum resolution at which stable results can be obtained on `SD1.5` checkpoints is `768x768`. Some checkpoints may produce relatively stable results at `1024x1024`, but there will still be more artifacts than usual.
 
-Since obtaining stable results in high resolution immediately is not feasible, upscaling is used to increase the resolution. `Hires. fix` allows us to upscale images during generation, and `Upscaler` is the model used for upscaling. I can also suggest you to read [upscale.wiki](upscale.wiki) to find more upscalers. However, I can recommend some interesting models:
+Since obtaining stable results in high resolution immediately is not feasible, upscaling is used to increase the resolution. `Hires. fix` allows us to upscale images during generation, and `Upscaler` is the model used for upscaling. I can also suggest you to read [upscale.wiki](upscale.wiki) to find more upscalers. However, I can recommend some interesting upscalers:
 
 - [`4x UltraSharp`](https://openmodeldb.info/models/4x-UltraSharp),
 
@@ -82,7 +82,7 @@ You can also generate multiple images at once. `Batch size` determines the numbe
 
 So, to start with, we'll need to install two extensions - [`Dynamic Prompts`](https://github.com/adieyal/sd-dynamic-prompts) and [`Randomizer Keywords`](https://github.com/space-nuko/a1111-stable-diffusion-webui-randomizer-keywords). The first one helps us to randomize prompts, while the second one randomizes everything else. To install them, go to `Extensions` -> `Install from URL`.
 
-Ok, prompt randomization. The extension allows us to add dynamic elements to prompts that will change randomly. Essentially, you list options within curly braces separated by `|`, and during generation, a random option will be selected. For example, `{day|night} city in {summer|winter|autumn|spring}`. Additionally, when listing options like this, you can increase the frequency for specific ones. For instance, the prompt `{9::day|night}` will choose the option `day` in 9 out of 10 cases. The frequency is calculated relative to the total sum of coefficients (if a coefficient is not specified, it defaults to `1`). For example, in the prompt `{3::summer|4::winter|5::autumn|spring}`, the option `summer` will have a frequency of `3 / (3 + 4 + 5 + 1)`.
+Ok, prompt randomization. The extension allows us to add dynamic elements to prompts that will change randomly. Essentially, within curly braces, you list options separated by `|`, and during generation, a random option will be selected. For example, `{day|night} city in {summer|winter|autumn|spring}`. Additionally, when listing options like this, you can increase the frequency for specific ones. For instance, the prompt `{9::day|night}` will choose the option `day` in 9 out of 10 cases. The frequency is calculated relative to the total sum of coefficients (if a coefficient is not specified, it defaults to `1`). For example, in the prompt `{3::summer|4::winter|5::autumn|spring}`, the option `summer` will have a frequency of `3 / (3 + 4 + 5 + 1)`.
 
 Additionally, to avoid cluttering the prompt with long options, you can place all the options in a separate file, where each option starts on a new line. You need to put the file in `stable-diffusion-webui\extensions\sd-dynamic-prompts\wildcards`. For example, you can create a file named `season.txt` with the following content at the specified path.
 
@@ -93,17 +93,17 @@ autumn
 spring
 ```
 
-As a result, instead of `{summer|winter|autumn|spring}`, you can use `__season__`. You can view all your files in the `Wildcards Manager` tab. This way, you can describe many scenes, store them in a separate file, and then use it in your prompts. Generating such queries is something `ChatGPT` handles quite well.
+As a result, instead of `{summer|winter|autumn|spring}`, you can use `__season__`. You can view all your files in the `Wildcards Manager` tab. This way, you can describe many scenes, store them in a separate file, and then use it in your prompts. Generating such queries is something `ChatGPT` handles quite well. You can try [my scenes](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Wildcards/scene.txt) for begining.
 
 Among interesting prompts, I can also mention a [list of names of various artists](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Wildcards/artist.txt), which you can also include in your prompts.
 
-Also, with this extension, you can enable the so-called `Magic Prompt`. Its essence is to add random words to COMPLETE your prompt using a model trained to generate prompts. It's better to leave an incomplete part at the end of your prompt, such as `located in`, and this model will complete the location and add something else. I recommend trying it as well! Sometimes it can be more convenient than specifying a bunch of your own dynamic prompt parts.
+Also, with this extension, you can enable the so-called `Magic Prompt`. Its essence is to add random words to COMPLETE your prompt using a model trained to generate prompts. To make it work you have leave an incomplete part at the end of your prompt, such as `located in`, and this model will complete the location and add something else. I recommend trying it as well! Sometimes it can be more convenient than specifying a bunch of your own dynamic prompt parts.
 
-The second extension allows us to set parameters for generating an image directly in the prompt. Do you understand how these extensions works in combination? :) For example, `<cfg_scale:{3|4|5|6|7}>`. But the most convenient thing is that we can specify the checkpoint directly in the prompt and choose one of the random options!
+The second extension allows us to set parameters for generating an image, directly in the prompt. Do you already understand how these extensions works in combination? :) For example, `<cfg_scale:{3|4|5|6|7}>`. But the most convenient thing is that we can specify the checkpoint directly in the prompt and choose one of the random options!
 
 ---
 
-It's time to revisit the choice of the checkpoint and the `Stable Diffusion checkpoint`. As I mentioned earlier in the comparison, `LoRA` works differently on different checkpoints: sometimes worse, sometimes better. Therefore, I've compiled a list of checkpoints that provide the most stable and high-quality results. I've divided this list into two categories: one for photo and one for graphic. You can view them [**here**](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Checkpoints). **Also, some checkpoints perform better with models based on `RV2.0`, while others work better with models based on `28D28`, so I strongly recommend training both models.**
+It's time to revisit the choice of the checkpoint. As I mentioned earlier in the comparison, `LoRA` works differently on different checkpoints: sometimes worse, sometimes better. Therefore, I've compiled a list of checkpoints that provide the most stable and high-quality results. I've divided this list into two categories: one for photo and one for graphic. You can view them [**here**](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Checkpoints).
 
 You should place the checkpoints themselves in the folder `stable-diffusion-webui\models\Stable-diffusion`. I also highly recommend organizing the checkpoints for photo and graphic into separate subfolders.
 
@@ -129,17 +129,25 @@ As you can see, you shouldn't overdo the weight for this prompt either.
 
 ---
 
-Another interesting thing you can use in both prompts is the so-called `Textual Inversion` models. In essence, these models accumulate knowledge about what should/shouldn't be generated. For example, you can train a model on images of poorly drawn hands and name it `bad-hands`. Then, instead of a negative prompt like `bad hands, extra fingers...`, you can use the name of this model, `bad-hands`, in your prompt. These models should be placed in the `stable-diffusion-webui\embeddings` folder. I recommend using at least these: [`easynegative`](https://civitai.com/models/7808/easynegative), [`bad-hands-5`](https://huggingface.co/yesyeahvh/bad-hands-5/blob/main/bad-hands-5.pt), [`fcNeg-neg`](https://civitai.com/models/81575/amazing-embeddings-fcnegative-fcportrait-suite).
+Another interesting thing you can use in both prompts is the so-called `Textual Inversion` models. In essence, these models accumulate knowledge about what should/shouldn't be generated. For example, you can train a model on images of poorly drawn hands and name it `bad-hands`. Then, instead of a negative prompt like `bad hands, extra fingers...`, you can use the name of this model, `bad-hands`, in your prompt. So, you'll receive results with bad hands much rarely. 
+
+These models should be placed in the `stable-diffusion-webui\embeddings` folder. I recommend using at least these: 
+
+- [`easynegative`](https://civitai.com/models/7808/easynegative),
+
+- [`bad-hands-5`](https://huggingface.co/yesyeahvh/bad-hands-5/blob/main/bad-hands-5.pt),
+
+- [`fcNeg-neg`](https://civitai.com/models/81575/amazing-embeddings-fcnegative-fcportrait-suite).
 
 In the end, with time, you will develop your ideal prompt.
 
 ### X/Y/Z Plot
 
-This is a very convenient feature that allows you to conduct various comparisons. For example, it's useful for selecting the best model epoch, as I did in the comparisons.
+This is a very convenient feature that allows you to make various comparisons. For example, it's useful for selecting the best model epoch, as I did in the comparisons.
 
-To start, set all the generation parameters, including the positive and negative prompts, don't forget to specify LoRA, and words for character activation. Now, let the light magic begin. Let's say we have 10 models that we want to compare. It's crucial that they have names that fit a common template. For example, in the prompt, we use the following LoRA: `<lora:model-000001:0.9>`.
+To start, set all the generation parameters, including the positive and negative prompts, don't forget to specify LoRA, and words for character activation. Now, let the magic begin. Let's say we have 10 models that we want to compare. It's crucial that they have names that fit a common template. For example, in the prompt, we use the following LoRA: `<lora:model-000001:0.9>`.
 
-Open `Script` -> `X/Y/Z Plot`. In the field with the type, choose `Prompt S/R`. `S/R` stands for `Search` and `Replace`. Its essence is that it looks for the first value from the list and in each subsequent step replaces it with the next one. Thus, in the prompt, it will first be `<lora:model-000001:0.9>`, then `<lora:model-000002:0.9>`, and so on. If you want to change something in the prompt, use `Prompt S/R`, and if it's a generation parameter, look for it in the list.
+Open `Script` -> `X/Y/Z Plot`. In the field with the type, choose `Prompt S/R`. `S/R` stands for `Search` and `Replace`. Its essence is that it looks for the first value from the list and in each subsequent step replaces it with the next one. Thus, in the prompt, it will first be `<lora:model-000001:0.9>`, then `<lora:model-000002:0.9>`, and so on. If you want to change something in the prompt, use `Prompt S/R`, and if it's a generation parameter, look for it in the list. You can change 3 parameters at once - 1 parameter for each axe.
 
 Be sure to give it a try!
 
@@ -166,9 +174,9 @@ So, let's assume we trained two models and selected epochs 8, 9, and 10 for each
 
 Therefore, we will select one of the three epochs for one of the two models. For this model, we will choose one of the three weights. We also randomly select a checkpoint. In one out of every ten cases, we increase the height or width of the image to `1024` pixels. We also randomly choose a sampler with the number of steps and `CFG Scale`. In the main part of the prompt, a random scene from the file will be selected, and with a 25% probability, the style of an artist will be applied.
 
-It's very important to set `Batch Size` to a value greater than 1 (I recommend 3, 6, or 9). You should use it because we will constantly switch between checkpoints, and when switching, the checkpoint is loaded into VRAM, which takes time. As a result, if you generate images one by one, changing the checkpoint may take as long as image generation.
+It's very important to set `Batch Size` to a value greater than 1 (I recommend 3, 6, or 9). You should use it because extension will constantly switch between checkpoints, and when switching, the checkpoint is loaded into VRAM, which takes time. As a result, if you generate images one by one, changing the checkpoint may take as long as image generation.
 
-Now all that's left is to right-click on the `Generate` button, select `Generate forever` to enable infinite generation, and wait until you've had enough :) That's it, we've automated the process as best we could.
+Now all that's left is to right-click on the `Generate` button, select `Generate forever` to enable infinite generation, and wait until you've had enough :) Use `Cancel generate forever` button to stop infinite generation. That's it, we've automated the process as best as we could.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Stable%20Diffusion/Interface/Final.png?raw=true)
 

@@ -24,7 +24,7 @@ I should note that this is the number of training steps without taking into acco
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Total%20Steps/graphs/GR%201.02/DLR.png?raw=true)
 
-We can predict that due to the small number of steps and the limited `GR`, the model with 1650 steps will be undertrained.
+We can predict that due to the small number of steps and the limited `GR`, the model with `1650` steps will be undertrained.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Total%20Steps/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
@@ -74,7 +74,7 @@ As predicted, with `GR = 1.02` and `1650` steps, the model remained undertrained
 
 ##### CONCLUSION
 
-So far, the main advantage of `GR = 1.02` is that we can train the model extensively without it overfitting. However, this advantage is somewhat questionable.
+So far, the main advantage of `GR = 1.02` is that we can train the model extensively without it overtraining. However, this advantage is somewhat questionable.
 
 In general, we have two approaches to training:
 

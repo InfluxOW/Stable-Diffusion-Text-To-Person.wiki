@@ -34,7 +34,7 @@ All graphs merge into one of two according to a completely random principle.
 
 ---
 
-To avoid the hassle of looking at a million grids of identical images, I left only two.
+To avoid the hassle of looking at a million grids of identical images, I kept only two.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Number%20of%20CPU%20Threads%20per%20Core/graphs/GR%201.02/ER%20-%20Random%20Prompt.jpg?raw=true)
 

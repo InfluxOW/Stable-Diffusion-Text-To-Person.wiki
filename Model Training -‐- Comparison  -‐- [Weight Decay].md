@@ -4,21 +4,21 @@
 
 Let's continue examining the optimizer parameters.
 
-`Weight Decay` (`WD`) is a regularization technique that helps to prevent model overfitting, ensuring that the model performs well not only on training data but also on unseen data.
+`Weight Decay` (`WD`) is a regularisation technique that helps to prevent model overtraining, ensuring that the model performs well not only on training data but also on unseen data.
 
 <br>
 
 Compared values:
 
-- **0.00** - `D`,
+- `0.00` - `D`,
 
-- **0.01**,
+- `0.01`,
 
-- **0.20**,
+- `0.20`,
 
-- **0.60** - `B`,
+- `0.60` - `B`,
 
-- **1.00**.
+- `1.00`.
 
 **ChatGPT**:
 
@@ -28,15 +28,15 @@ Compared values:
 > 
 > Here, `weight` represents the model's weight for a specific parameter, `gradient` is the gradient of the loss with respect to that weight, `learning_rate` is the step size of the optimization, and `weight_decay` is the regularization strength.
 > 
-> 1. `weight_decay = 0.00`: In this scenario, there is no weight decay applied during the optimization process. The model's weights are updated using only the gradient of the loss with respect to the weights and the learning rate. This could lead to overfitting if the model starts to memorize the training data, especially if the model architecture is complex and the dataset is relatively small. The lack of weight decay means there's no explicit penalty for larger weights, so the model might become overly sensitive to noise in the training data.
+> 1. `weight_decay = 0.00`: In this scenario, there is no weight decay applied during the optimization process. The model's weights are updated using only the gradient of the loss with respect to the weights and the learning rate. This could lead to overtraining if the model starts to memorize the training data, especially if the model architecture is complex and the dataset is relatively small. The lack of weight decay means there's no explicit penalty for larger weights, so the model might become overly sensitive to noise in the training data.
 > 
-> 2. `weight_decay = 0.01`: With a small weight decay value like 0.01, the regularization effect is relatively mild. The optimization process still heavily relies on the gradient of the loss, but a small penalty is applied to the weights to discourage them from becoming too large. This can help prevent some degree of overfitting and improve generalization to unseen data. It strikes a balance between learning from the training data and preventing excessive weight growth.
+> 2. `weight_decay = 0.01`: With a small weight decay value like 0.01, the regularization effect is relatively mild. The optimization process still heavily relies on the gradient of the loss, but a small penalty is applied to the weights to discourage them from becoming too large. This can help prevent some degree of overtraining and improve generalization to unseen data. It strikes a balance between learning from the training data and preventing excessive weight growth.
 > 
-> 3. `weight_decay = 0.20`: Increasing the weight decay to 0.20 introduces a stronger regularization effect. The penalty for larger weights becomes more significant, which can help the model generalize better. This level of weight decay might be appropriate when dealing with a moderately complex model and a medium-sized dataset. It reduces the risk of overfitting by constraining the model's capacity to fit noise in the training data.
+> 3. `weight_decay = 0.20`: Increasing the weight decay to 0.20 introduces a stronger regularization effect. The penalty for larger weights becomes more significant, which can help the model generalize better. This level of weight decay might be appropriate when dealing with a moderately complex model and a medium-sized dataset. It reduces the risk of overtraining by constraining the model's capacity to fit noise in the training data.
 > 
-> 4. `weight_decay = 0.60`: A weight decay value of 0.60 implies a substantial regularization effect. The optimization process places significant emphasis on preventing the model's weights from growing too large. This can be useful when dealing with very complex models and relatively small datasets. However, using such a high weight decay value might also risk underfitting, where the model might struggle to capture important patterns in the data due to the strong regularization.
+> 4. `weight_decay = 0.60`: A weight decay value of 0.60 implies a substantial regularization effect. The optimization process places significant emphasis on preventing the model's weights from growing too large. This can be useful when dealing with very complex models and relatively small datasets. However, using such a high weight decay value might also risk undertraining, where the model might struggle to capture important patterns in the data due to the strong regularization.
 > 
-> 5. `weight_decay = 1.00`: With a weight decay of 1.00, the regularization effect is very strong. This would usually lead to severe underfitting, as the model's weights are heavily penalized, making it difficult for the model to learn from the data effectively. It's unlikely that such a high weight decay value would be useful in practice, as it would likely result in poor model performance on both the training and validation datasets.
+> 5. `weight_decay = 1.00`: With a weight decay of 1.00, the regularization effect is very strong. This would usually lead to severe undertraining, as the model's weights are heavily penalized, making it difficult for the model to learn from the data effectively. It's unlikely that such a high weight decay value would be useful in practice, as it would likely result in poor model performance on both the training and validation datasets.
 
 ---
 

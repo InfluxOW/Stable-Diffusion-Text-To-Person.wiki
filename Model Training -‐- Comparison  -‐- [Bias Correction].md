@@ -6,19 +6,17 @@ The penultimate optimizer parameter in the comparison.
 
 **ChatGPT**:
 
-> When you're training a model, you use an optimizer to adjust its parameters and make it better at its task. This optimizer uses some calculations involving gradients (which show how much the parameters need to change) and moving averages (which help with these calculations).
-> 
-> At the beginning of training, these moving averages might start with some incorrect values, which can lead to a slow start or problems in training. The `bias_correction` setting helps fix this issue by adjusting these moving averages in a special way, making sure they start and progress correctly. It's like making a small correction to the calculations so that the optimizer works more smoothly and trains your model better.
+> Adam bias correction is a technique used in the Adam optimization algorithm to reduce bias in the estimated first and second moments of gradients during early training iterations. It involves scaling the moving averages of gradients and squared gradients by correction terms that depend on the iteration number. This correction helps to provide more accurate and stable updates to model parameters, enhancing optimization performance.
 
 <br>
 
 Compared values:
 
-- **true** - `B`,
+- `true` - `B`,
 
-- **false** - `D`.
+- `false` - `D`.
 
-I have a separate story related to this parameter. I found two guides where almost identical settings were presented for model training, but in one case, the models turned out to be good, while in the other, they quickly overfit and started producing heavily distorted results. By eliminating parameters one by one, I came to the conclusion that this particular parameter had an impact on the results. However...
+I have a separate story related to this parameter. I found two guides where almost identical settings were presented for model training, but in one case, the models turned out to be good, while in the other, they quickly overtrain and started producing heavily distorted results. By eliminating parameters one by one, I came to the conclusion that this particular parameter had an impact on the results. However...
 
 ---
 

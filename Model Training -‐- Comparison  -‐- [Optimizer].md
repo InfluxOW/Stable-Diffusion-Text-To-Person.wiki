@@ -92,4 +92,4 @@ I don't see enough difference to change the optimizer. It's easier to stick with
 
 ---
 
-> Next - [**Model Training** ‐ Comparison - [Other Important and Useful Parameters]](./Model-Training--‐--Comparison---‐--%5BOther-Important-and-Useful-Parameters%5D)
+> Next - [**Model Training** ‐ Comparison - Other Important and Useful Parameters](./Model-Training--‐--Comparison---‐--Other-Important-and-Useful-Parameters)

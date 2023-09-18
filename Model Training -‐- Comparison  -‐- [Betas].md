@@ -14,11 +14,11 @@ Since we've started with optimizer parameters, let's continue exploring them. Th
 
 Compared values:
 
-- **(0.9, 0.99)** - `B`,
+- `(0.9, 0.99)` - `B`,
 
-- **(0.9, 0.999)** - `D`.
+- `(0.9, 0.999)` - `D`.
 
-Thus, we will compare the default value with a value that appears in many guides for some reason and which I blindly adopted in my basic settings.
+Thus, we will compare the default value with a value that appears in many guides for some reason and which I blindly adopted in my base settings.
 
 Additionally, we will see how `GR` affects this parameter. Almost all the further comparisons will be divided into two parts: `GR = 1.02` and `GR = ∞`.
 

@@ -34,11 +34,11 @@ The main concern raised against `BS > 1` is that it degrades the final image qua
 
 The graphs show that with `BS = 11`, the loss is indeed higher compared to the other two cases. Additionally, increasing `BS` directly affects training time and VRAM consumption:
 
-- 1 - `26 min`, `8.2 Gb`;
+- `1` - `26 min`, `8.2 Gb`;
 
-- 3 - `17 min`, `9.2 Gb`;
+- `3` - `17 min`, `9.2 Gb`;
 
-- 11 - `15 min`, `13.3 Gb`.
+- `11` - `15 min`, `13.3 Gb`.
 
 With each increment of `BS` by 1, approximately `0.5 GB` of VRAM is consumed. It's evident that while there is an initial significant speedup in training when increasing `BS`, there comes a point where the speed improvement becomes insignificant, but VRAM usage continues to increase. Therefore, it's crucial to empirically determine the optimal `BS` value, considering these trade-offs.
 
