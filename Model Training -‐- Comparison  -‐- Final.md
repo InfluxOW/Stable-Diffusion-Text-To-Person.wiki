@@ -122,6 +122,14 @@ Ok, now we'll make final comparison:
 
 ---
 
+And I chose the most interesting results on both characters.
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/SD1.5/Final/Billie%20Eilish.jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/SD1.5/Final/Karina%20Istomina.jpg?raw=true)
+
+---
+
 So, for both characters we achieved pretty good results with both intermediate and final settings. It still quite depends on a checkpoint you're using for generation, but anyway. It means that the major and crucial thing that drasticly improves similarity and quality is regularisation. Everything else is minor. You can change almost everything within reasonable limits and smart optimizer will try his best to not allow you to spoil the results. But as you could see it's still possible to achieve good results even without regularisation though it requires a lot more tries.
 
 ---
