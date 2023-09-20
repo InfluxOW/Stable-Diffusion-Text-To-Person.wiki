@@ -4,7 +4,7 @@
 
 - [All the Comparable Models](https://disk.yandex.ru/d/rUzOvcQnFE0d2g)
 
-- [Regularisation Images](https://disk.yandex.ru/d/w2vNeRiu4teLjA)
+- [Regularisation Images](https://github.com/InfluxOW/Stable-Diffusion-Regularisation-Images)
 
 - [Dataset Examples](https://disk.yandex.ru/d/MxxeQtzP_w5cug)
 
