@@ -47,4 +47,8 @@ Due to the huge number of images the guide is divided into many pages. Please, r
 
 ---
 
+* [**Tips & Tricks** ‐ Learning Progression](./Tips-&-Tricks--‐--Learning-Progression)
+
+---
+
 > Next - [**Examples**](./Examples)
