@@ -161,7 +161,7 @@ So, let's assume we trained two models and selected epochs 8, 9, and 10 for each
 
 ```
 <lora:blh_final_{rv20|28d28} ({8|9|10}):{0.9|1.0|1.1}>
-<checkpoint:{__checkpoints/graphic__|__checkpoints/__photo__}>
+<checkpoint:{__checkpoints/graphic__|__checkpoints/photo__}>
 <height:{9::768|1024}>
 <width:{9::768|1024}>
 {<sampler_name:Euler a><steps:50>|3::<sampler_name:DPM++ 2M Karras><steps:25>}
