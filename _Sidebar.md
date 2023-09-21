@@ -34,3 +34,4 @@
 ---
 
 * [**Tips & Tricks** ‐ Learning Progression](./Tips-&-Tricks--‐--Learning-Progression)
+* [**Tips & Tricks** ‐ Stylization](./Tips-&-Tricks--‐--Stylization)
