@@ -39,3 +39,7 @@ To apply it, drag'n'drop your stamp into the `ControlNet` window and select down
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Tips%20%26%20Tricks/Hidden%20Stamp/Examples/6.jpg?raw=true)
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Tips%20%26%20Tricks/Hidden%20Stamp/Examples/7.jpg?raw=true)
+
+---
+
+> Next - [**Tips & Tricks** ‐ LoRA Settings](./Tips-&-Tricks--‐--LoRA-Settings)

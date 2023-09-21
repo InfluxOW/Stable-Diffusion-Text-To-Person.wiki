@@ -36,3 +36,4 @@
 * [**Tips & Tricks** ‐ Learning Progression](./Tips-&-Tricks--‐--Learning-Progression)
 * [**Tips & Tricks** ‐ Stylization](./Tips-&-Tricks--‐--Stylization)
 * [**Tips & Tricks** ‐ Hidden Stamp](./Tips-&-Tricks--‐--Hidden-Stamp)
+* [**Tips & Tricks** ‐ LoRA Settings](./Tips-&-Tricks--‐--LoRA-Settings)

@@ -50,6 +50,7 @@ Due to the huge number of images the guide is divided into many pages. Please, r
 * [**Tips & Tricks** ‐ Learning Progression](./Tips-&-Tricks--‐--Learning-Progression)
 * [**Tips & Tricks** ‐ Stylization](./Tips-&-Tricks--‐--Stylization)
 * [**Tips & Tricks** ‐ Hidden Stamp](./Tips-&-Tricks--‐--Hidden-Stamp)
+* [**Tips & Tricks** ‐ LoRA Settings](./Tips-&-Tricks--‐--LoRA-Settings)
 
 ---
 
