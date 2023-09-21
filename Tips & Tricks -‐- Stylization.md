@@ -117,3 +117,7 @@ You can also choose a random artist using [Dynamic Prompts](https://github.com/a
 <sub>Style - (renaissance painting, oil colors, hand drawn:1.5), Denoising strength - 1.0, Canny Control Weight - 1.0, Tile Control Weight - 0.5</sub>
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Tips%20%26%20Tricks/Stylization/Examples/6.jpg?raw=true)
+
+---
+
+> Next - [**Tips & Tricks** ‐ Hidden Stamp](./Tips-&-Tricks--‐--Hidden-Stamp)
