@@ -29,6 +29,7 @@
 * [**Model Training** ‐ Comparison - Summary](./Model-Training--‐--Comparison---‐--Summary)
 * [**Model Training** ‐ Comparison - Final](./Model-Training--‐--Comparison---‐--Final)
 * [**Image Generation**](./Image-Generation)
+* [**SDXL**](./SDXL)
 * [**Useful Links**](./Useful-Links)
 
 ---

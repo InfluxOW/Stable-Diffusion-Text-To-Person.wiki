@@ -40,7 +40,7 @@ After reloading the UI, you will see that two new settings have appeared at the 
 
 ---
 
-`CFG Scale` determines how strictly the neural network will follow your prompt. The higher this value, the less the neural network will deviate from your prompt. Optimal range is from 3 to 8. Going beyond this range could produce artifacts and reduce overall quality.
+`CFG Scale` determines how strictly the neural network will follow your prompt. The higher this value, the less the neural network will deviate from your prompt. Optimal range is from `3` to `8`. Going beyond this range could produce artifacts and reduce overall quality.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Stable%20Diffusion/CFG%20Scale.jpg?raw=true)
 
@@ -99,7 +99,7 @@ As a result, instead of `{summer|winter|autumn|spring}`, you can use `__season__
 
 Among interesting prompts, I can also mention a [list of names of various artists](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Wildcards/artist.txt), which you can also include in your prompts.
 
-Also, with this extension, you can enable the so-called `Magic Prompt`. Its essence is to add random words to COMPLETE your prompt using a model trained to generate prompts. To make it work you have leave an incomplete part at the end of your prompt, such as `located in`, and this model will complete the location and add something else. I recommend trying it as well! Sometimes it can be more convenient than specifying a bunch of your own dynamic prompt parts.
+Also, with this extension, you can enable the so-called `Magic Prompt`. Its essence is to add random words to **COMPLETE** your prompt using a model trained to generate prompts. To make it work you have leave an incomplete part at the end of your prompt, such as `located in`, and this model will complete the location and add something else. I recommend trying it as well! Sometimes it can be more convenient than specifying a bunch of your own dynamic prompt parts.
 
 The second extension allows us to set parameters for generating an image, directly in the prompt. Do you already understand how these extensions works in combination? :) For example, `[set cfg_scale]{3|4|5|6|7}[/set]`. But the most convenient thing is that we can specify the checkpoint directly in the prompt and choose one of the random options!
 
@@ -159,7 +159,7 @@ Be sure to give it a try!
 
 Don't forget to turn off `X/Y/Z Plot` and let's proceed with automation.
 
-So, let's assume we trained two models and selected epochs 8, 9, and 10 for each. Then, the final prompt might look something like this:
+So, let's assume we trained two models and selected epochs `8`, `9`, and `10` for each. Then, the final prompt might look something like this:
 
 ```
 <lora:blh_final_{rv20|28d28} ({8|9|10}):{0.9|1.0|1.1}>
@@ -176,7 +176,7 @@ So, let's assume we trained two models and selected epochs 8, 9, and 10 for each
 
 Therefore, we will select one of the three epochs for one of the two models. For this model, we will choose one of the three weights. We also randomly select a checkpoint. In one out of every ten cases, we increase the height or width of the image to `1024` pixels. We also randomly choose a sampler with the number of steps and `CFG Scale`. In the main part of the prompt, a random scene from the file will be selected, and with a 25% probability, the style of an artist will be applied.
 
-It's very important to set `Batch Size` to a value greater than 1 (I recommend 3, 6, or 9). You should use it because extension will constantly switch between checkpoints, and when switching, the checkpoint is loaded into VRAM, which takes time. As a result, if you generate images one by one, changing the checkpoint may take as long as image generation.
+It's very important to set `Batch Size` to a value greater than `1` (I recommend `3`, `6`, or `9`). You should use it because extension will constantly switch between checkpoints, and when switching, the checkpoint is loaded into VRAM, which takes time. As a result, if you generate images one by one, changing the checkpoint may take as long as image generation.
 
 Now all that's left is to right-click on the `Generate` button, select `Generate forever` to enable infinite generation, and wait until you've had enough :) Use `Cancel generate forever` button to stop infinite generation. That's it, we've automated the process as best as we could.
 
@@ -184,4 +184,4 @@ Now all that's left is to right-click on the `Generate` button, select `Generate
 
 ---
 
-> Next - [**Useful Links**](./Useful-Links)
+> Next - [**SDXL**](./SDXL)
