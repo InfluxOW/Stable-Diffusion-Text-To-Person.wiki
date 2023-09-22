@@ -98,7 +98,7 @@ But I'm not going to go deep into it because it requires different set up.
 
 #### Generation
 
-At first, add `--no-half-vae` flag to `AUTOMATIC 1111` launch parameters to avoid possible errors.
+Add `--no-half-vae` flag to `AUTOMATIC 1111` launch parameters to avoid possible errors. Don't forget to remove `SD1.5` VAE. Change it to `automatic` or download `SDXL` VAE.
 
 Mostly, generation is no different from `SD1.5`. You have significantly increased resolution range available. There's also no need to add any `Negative Embeddings` in the `Negative Prompt`. It's enough to add a few words to the `Negative Prompt`. For example, `low quality, worst quality, bad anatomy, bad composition, poor, low effort`.
 
