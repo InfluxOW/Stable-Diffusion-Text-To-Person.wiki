@@ -40,7 +40,7 @@ We will conduct the comparison using classical mathematical graphs from Tensorbo
 
 As it turns out, despite the absence of the need to manually set the `LR`, adaptive optimizers still require monitoring the dynamic `LR` (`DLR`). The initial value of `DLR` is set by the optimizer parameter `d0`, which by default is `1e-6`, or `0.000001`, meaning that training in all cases starts with this `DLR` value.
 
-`Step` corresponds to pass through all the training images **one** time.
+`Step` corresponds to pass through `Batch Size` training images one time.
 
 So, this graph will demonstrate how learning strength changes through the model training.
 
