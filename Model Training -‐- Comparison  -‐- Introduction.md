@@ -8,7 +8,7 @@ During the comparison process, we will:
 
 By the base model I mean a model trained on an empirically determined and partially Googled set of parameters. And at the time of starting this guide I didn't understand meaning of some of them. However, the results consistently turned out to be good with this approach.
 
-You can download this config [here](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/config.json). Replace my placeholders before starting training. Repeats per image is `1`.
+You can download this config [here](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/config_SD1.5.json). Replace my placeholders before starting training. Repeats per image is `1`.
 
 ---
 
