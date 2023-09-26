@@ -20,6 +20,8 @@ Here you can open and save a `JSON` configuration file for your model. In the `M
 
 `Class prompt` is a type of the training entity (`man`, `woman`, `cat`). Meanwhile `Instance prompt` is a unique token for the model. Token must be a combination of characters that doesn't make sense in the English language. Otherwise, instead of training the neural network on something new, you'll likely be attempting to overwrite its understanding of the specified word, which will probably lead to unexpected results. I use different combinations of 3-4 letters for each model, but you can also use numbers. Many people use the same combination `ohwx` for every model.
 
+`Instance prompt` and `Class prompt` form a kind of `Trigger prompt`, which is advisable to add to the prompt when generating images using trained `LoRA`.
+
 `Training images` is the path to the folder containing images for training the model. Similarly for `Regularisation images`. `Repeats` is the number of times one image will be repeated during one training epoch. During one training epoch, all the images are repeated `Repeats` times. The mathematics here is straightforward.
 
 ```
