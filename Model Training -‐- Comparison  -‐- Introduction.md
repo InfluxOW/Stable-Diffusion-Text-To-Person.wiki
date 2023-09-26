@@ -30,7 +30,7 @@ We will start by examining the key parameters that either directly influence the
 
 #### ABOUT COMPARISON
 
-In every comparison I will take `N` parameters. Base model's parameter value will be marked as `B`. If parameter has default value it will be marked as `D`. Parameters others than considered one won't be changed and will keep values from base settings.
+In every comparison I will take `N` values of one parameter. Base model's value will be marked as `B`. If parameter has default value it will be marked as `D`. Parameters others than considered one won't be changed and will keep values from base settings.
 
 We will conduct the comparison using classical mathematical graphs from Tensorboard as well as grids of images at a resolution of `768x768` from `Stable Diffusion` GUI itself.
 
