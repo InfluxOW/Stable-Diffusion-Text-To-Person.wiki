@@ -8,17 +8,7 @@ During the comparison process, we will:
 
 By the base model I mean a model trained on an empirically determined and partially Googled set of parameters. And at the time of starting this guide I didn't understand meaning of some of them. However, the results consistently turned out to be good with this approach.
 
-You can download this config [here](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/config_SD1.5.json). Replace my placeholders before starting training. Repeats per image is `1`.
-
----
-
-Considering the complexity of the topic and the interrelatedness of almost all the terms and parameters, let's start by discussing the key ones.
-
-We will train the standard `LoRA` model (also known as `LoRA for Linear Layers`). However, there are other types of these models developed by the project [LyCORIS](https://github.com/KohakuBlueleaf/LyCORIS). Some of them are more suitable for training a specific style rather than a character, while others may address more specific tasks. In my experience and the guides I've read, these alternative models didn't outperform the standard ones in terms of quality. Given that they also require separate configuration, we will skip them to simplify the comparison.
-
-The next important parameter that requires its own configuration and directly impacts the quality of the result is the **optimizer**. The optimizer is responsible for finding the best values for the parameters of the trainable model. In simple terms, optimizers differ in the algorithms they use to search for these best values. There are also two major groups of optimizers: adaptive and non-adaptive. The former dynamically adjust the `learning rate` (`LR`) based on various parameters, while the latter use a constant `LR`. `LR`, in simple terms, controls the model's learning strength. Drawing a parallel with real life, you can spend the whole semester preparing for an exam, studying one topic at a time every day, or you can try to cram all the material in one night. This is very similar to how low and high `LR` work. So, to avoid explicitly setting this critically important parameter manually, we will use the adaptive optimizer `DAdaptAdam`, which has performed well in my experiments and is generally recommended.
-
----
+You can view these settings [here](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/config_SD1.5.json), but you are unlikely to need them, since we will optimize them further.
 
 All the models trained in this guide have the same `Seed` to ensure that the results can be reproduced, but there's one nuance.
 
@@ -26,7 +16,15 @@ I trained two models using these base parameters. You might wonder why two? Init
 
 ---
 
-We will start by examining the key parameters that either directly influence the result or raise questions. In another section I will separately highlight some important parameters that don't need adjustment. You are unlikely to need to adjust the remaining unexamined parameters, but you can read about all of them [here](https://github.com/bmaltais/kohya_ss/blob/master/docs/LoRA/options.md).
+Considering the complexity of the topic and the interrelatedness of almost all the terms and parameters, let's start by discussing the key ones.
+
+We will train the standard `LoRA` model (also known as `LoRA for Linear Layers`). However, there are other types of these models developed by the project [LyCORIS](https://github.com/KohakuBlueleaf/LyCORIS). Some of them are more suitable for training a specific style rather than a character, while others may address more specific tasks. In my experience and the guides I've read, these alternative models didn't outperform the standard ones in terms of quality. Given that they also require separate configuration, we will skip them to simplify the comparison.
+
+The next important parameter that requires its own configuration and directly impacts the quality of the result is the **optimizer**. The optimizer is responsible for finding the best values for the parameters of the trainable model. In simple terms, optimizers differ in the algorithms they use to search for these best values. There are also two major groups of optimizers: adaptive and non-adaptive. The former dynamically adjust the `learning rate` (`LR`) based on various parameters, while the latter use a constant `LR`. `LR`, in simple terms, controls the model's learning strength. Drawing a parallel with real life, with low `LR` you can spend the whole semester preparing for an exam, studying one topic at a time every day, or with high `LR` you can try to cram all the material in one night. In theory, result should be the same. So, to avoid explicitly setting this critically important parameter manually, we will use the adaptive optimizer `DAdaptAdam`, which has performed well in my experiments and is generally recommended.
+
+---
+
+We will start by examining the key parameters that either directly influence the result or raise questions. In another section I will separately highlight some important parameters that don't need adjustment. You are unlikely to need to adjust the remaining unexamined parameters, but you can read about all of them in the [Kohya SS documentation](https://github.com/bmaltais/kohya_ss/blob/master/docs/LoRA/options.md).
 
 #### ABOUT COMPARISON
 
@@ -90,11 +88,11 @@ Images with a `Random Seed` are necessary for a fairer comparison because it's p
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/ER%20-%20Random%20Prompt.jpg?raw=true)
 
-Images with fixed seeds can be downloaded [here](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Images/References). You can import them to Stable Duffusion's `PNG Info` tab to view all the settings to reproduce them by yourself.
+Images with fixed seeds can be downloaded [here](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Images/References). You can import them to `AUTOMATIC 1111` `PNG Info` tab to view all the settings and reproduce results by yourself.
 
 ---
 
-You can download both base models [here](https://disk.yandex.ru/d/rUzOvcQnFE0d2g). Due to cloud space limit I will upload only the models saved at 100% of the training.
+You can download both base models [here](https://disk.yandex.ru/d/rUzOvcQnFE0d2g). Due to cloud space limit I will upload only  fully trained models.
 
 ---
 
