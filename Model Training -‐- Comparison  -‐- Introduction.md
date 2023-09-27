@@ -2,9 +2,9 @@ So, I've spent countless hours training models and generating images. However, u
 
 During the comparison process, we will:
 
-- understand the meaning of each of the discussed parameters, how they affect the results, the training time and the system resource consumption;
+- understand the meaning of each of the discussed parameters, how changing them affect the results, the training time and the system resource consumption;
 
-- see how the base model performs and try to improve its quality by identifying the most optimal and versatile parameters.
+- see how the base model performs and try to improve its quality by identifying the most optimal and versatile parameters values.
 
 By the base model I mean a model trained on an empirically determined and partially Googled set of parameters. And at the time of starting this guide I didn't understand meaning of some of them. However, the results consistently turned out to be good with this approach.
 
@@ -28,7 +28,7 @@ We will start by examining the key parameters that either directly influence the
 
 #### ABOUT COMPARISON
 
-In every comparison I will take `N` values of one parameter. Base model's value will be marked as `B`. If parameter has default value it will be marked as `D`. Parameters others than considered one won't be changed and will keep values from base settings.
+In every comparison I will take `N` values of one parameter. Base model's value will be marked as `B`. If parameter has default value and it involves in comparison it will be marked as `D`. Parameters others than considered one won't be changed and will keep values from base settings.
 
 We will conduct the comparison using classical mathematical graphs from Tensorboard as well as grids of images at a resolution of `768x768` from `Stable Diffusion` GUI itself.
 
