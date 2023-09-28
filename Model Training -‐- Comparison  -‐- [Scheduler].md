@@ -48,6 +48,10 @@ On the other hand, with `GR = ∞`, the graphs differ, but it's strange that wit
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Scheduler/graphs/GR%20%E2%88%9E/ER%20-%20Simple%20Prompt.jpg?raw=true)
 
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Scheduler/graphs/GR%201.02/ER%20-%20Complex%20Prompt.jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Scheduler/graphs/GR%20%E2%88%9E/ER%20-%20Complex%20Prompt.jpg?raw=true)
+
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Scheduler/graphs/GR%201.02/DS%20-%20Simple%20Prompt.jpg?raw=true)
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Scheduler/graphs/GR%20%E2%88%9E/DS%20-%20Simple%20Prompt.jpg?raw=true)

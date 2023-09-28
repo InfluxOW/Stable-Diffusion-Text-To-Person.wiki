@@ -48,6 +48,10 @@ However, the `loss`, on the contrary, is lower, which is strange because previou
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Aspect%20Ratio/graphs/GR%20%E2%88%9E/ER%20-%20Simple%20Prompt.jpg?raw=true)
 
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Aspect%20Ratio/graphs/GR%201.02/ER%20-%20Complex%20Prompt.jpg?raw=true)
+
+![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Aspect%20Ratio/graphs/GR%20%E2%88%9E/ER%20-%20Complex%20Prompt.jpg?raw=true)
+
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Aspect%20Ratio/graphs/GR%201.02/DS%20-%20Simple%20Prompt.jpg?raw=true)
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Aspect%20Ratio/graphs/GR%20%E2%88%9E/DS%20-%20Simple%20Prompt.jpg?raw=true)
