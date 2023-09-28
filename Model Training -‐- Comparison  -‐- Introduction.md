@@ -50,7 +50,7 @@ So, this graph will demonstrate how learning strength changes through the model 
 
 `Epoch` corresponds to pass though all the training images `Repeats` times.
 
-This graph doesn't make sense without a context since loss changing doesn't necessarily have a direct positive or negative impact on the result. So, we will consider it making final comparison conclusion looking at all the graphs and grids.
+So, this graph will demostrate how character similarity changes through the model training. However, this graph doesn't make sense without a context since loss changing doesn't necessarily have a direct positive or negative impact on the result. So, we will consider it making final comparison conclusion looking at all the graphs and grids.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Weight%20Decay/graphs/GR%20%E2%88%9E/Loss.png?raw=true)
 
