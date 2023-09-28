@@ -5,7 +5,7 @@ Many of you might heard of `Stable Diffusion` and its ability to generate variou
 In the end, our task boils down to several subtasks:
 
 - preparing a dataset for training the model;
-- searching for the most optimal and versatile parameters for training, as well as directly training the model;
+- searching for the most optimal and versatile parameters values for training, as well as directly training the model;
 - generating images using the trained model and automating this process.
 
 ### CONTENT
