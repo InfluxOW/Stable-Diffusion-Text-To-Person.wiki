@@ -1,4 +1,4 @@
-For training we will use [Kohya's GUI](https://github.com/bmaltais/kohya_ss), which is a GUI for [Kohya SS](https://github.com/kohya-ss/sd-scripts) scripts. [Installation](https://github.com/bmaltais/kohya_ss#installation) is pretty straightforward, I'm sure you can handle it by yourself!
+For training we will use [Kohya's GUI](https://github.com/bmaltais/kohya_ss), which is a GUI for [Kohya SS](https://github.com/kohya-ss/sd-scripts) scripts. [Installation](https://github.com/bmaltais/kohya_ss#installation) is pretty straightforward, I'm sure you can handle it by yourself! If you have slow GPU, you can also try services like [Google Colab](https://colab.research.google.com/) and [RunPod](https://www.runpod.io/). I'm not an expert in both of them so it'd be better to Google how to use them.
 
 Now let's go through the most basic settings.
 
