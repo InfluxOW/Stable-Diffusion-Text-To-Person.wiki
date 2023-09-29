@@ -72,7 +72,7 @@ Ok, lets open our final settings and adjust parameters step by step.
 
 - Set `Noise Offset` to `0.0357` if you didn't have it set up before.
 
-- Disable sampling if you want to speed up the training a little.
+- Disable sampling if you want to speed up the training a little. Otherwise, in prompt change `--w 768 --h 768` to `--w 1024 --h 1024`.
 
 If you're receiving `Out of VRAM` error, try decreasing `Batch Size` first, then try decreasing `Network Rank`. Close all the OS applications. If training takes too long, decrease epochs a little, could still be fine.
 
