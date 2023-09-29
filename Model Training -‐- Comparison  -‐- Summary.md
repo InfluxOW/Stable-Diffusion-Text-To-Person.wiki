@@ -6,21 +6,21 @@ We've discovered a lot of things. Given this knowledge, lets start with default 
 
 ##### Batch Size
 
-It should be a multiple of number of images in your dataset. Increase it by 1 and analyse training speed and VRAM consumption until you get to the point when increasing doesn't speed up the training. In most cases, there's probably no need to go beyond the range of `2-5`.
+It should be a multiple of number of images in your dataset. Increase it by `1` and analyse training speed and VRAM consumption until you get to the point when increasing doesn't speed up the training. In most cases, there's probably no need to go beyond the range of `2-5`.
 
 ##### Epochs | Total Steps
 
-Optimal total steps count to start with is in range from `3000` to `6000`. `10` epochs is a nice number. So, `300-600` steps in one epoch should be fine. Depending on these parameters, set repeats count.
+Optimal total steps count to start with is in range from `3000` to `6000`. `10` epochs is a nice number. So, `300-600` steps in a single epoch should be fine. Depending on these parameters, set repeats count.
 
 Some Examples:
 
-- `30 images, 10 repeats, 10 epochs - 3000 total steps`,
+- `30` images, `10` repeats, `10` epochs - `3000` total steps,
 
-- `15 images, 20 repeats, 10 epochs - 3000 total steps`,
+- `15` images, `20` repeats, `10` epochs - `3000` total steps,
 
-- `10 images, 30 repeats, 10 epochs - 3000 total steps`,
+- `10` images, `30` repeats, `10` epochs - `3000` total steps,
 
-- `50 images, 10 repeats, 10 epochs - 5000 total steps`.
+- `50` images, `10` repeats, `10` epochs - `5000` total steps.
 
 I think it's better to increase total steps count with dataset growth. If you want to go further and increase total steps even more, then increase epochs count, not the repeats count. Don't make epochs containing a lot of steps.
 
@@ -46,7 +46,7 @@ Turn on.
 
 ##### LR scheduler
 
-`cosine` is the most trusted option. `constant` should be better in theory, but in practice it brings more instability, try it if you weren't satisfied with `cosine` results.
+`cosine` is the most trusted option.
 
 ##### Optimizer
 
@@ -62,7 +62,7 @@ If you have wierd artefacts in your results then try `use_bias_correction=True` 
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/Artefacts.png?raw=true)
 
-It's better to keep everything else at default. So, our arguments will be `decoupe=True weight_decay=0.20 use_bias_correction=True`. You can also add `growth_rate=1.02` if you aren't going to use regularisation images. But there's still a high chance that you'll get same quality results as with default value.
+It's better to keep everything else at default. So, our arguments will be `decoupe=True weight_decay=0.20 use_bias_correction=True`.
 
 ##### Learning rate | Text Encoder learning rate | Unet learning rate
 
@@ -70,11 +70,11 @@ Optimizer suggests us to use `1` for all of them. I won't complain.
 
 ##### LR warmup
 
-We have smart optimizer so we want to keep `Learning Rate` at `1` from the start. Set this parameter to `0`.
+We have a smart optimizer so we want to keep `Learning Rate` at `1` from the start. Set this parameter to `0`.
 
 ##### Resolution
 
-`768,768` is the best choice. If you are running out of VRAM, you can try lower resolutions, but it's definitely worse in terms of quality. You can use `1024,1024` if you have enough VRAM and you are eager to experiments. It might work. It might not.
+`768,768` is the best choice. If you are running out of VRAM, you can try lower resolutions, but it's definitely worse in terms of quality. You can use `1024,1024` if you have enough VRAM and you are eager to experiment. It might work. It might not.
 
 ##### Network Rank
 
@@ -82,7 +82,7 @@ The range of optimal values seems to be between `128` and `256`. Going higher
 
 ##### Network Alpha
 
-You can use any value within the range from `1` to `Network Rank`, but it's easiest to leave it at the default value of `1` and not pay much attention to it.
+Leave the default value of `1`.
 
 ##### Clip Skip
 
@@ -116,9 +116,9 @@ Sample prompt should be something that doesn't exist in the training dataset. Yo
 
 ##### Regularisation
 
-Regularisation images actually help and make the result better. But you have to use high quality photos of real things. Not the generated ones. You need `Image Count * Repeats` count of regularisation images. For man and woman, you can use [my regularisation images](https://github.com/InfluxOW/Stable-Diffusion-Regularisation-Images).
+Regularisation images actually help and make the result better. But you have to use high quality photos of real things. Not the generated ones. You need `Image Count * Repeats` count of regularisation images. For `man` and `woman`, you can use [my regularisation images](https://github.com/InfluxOW/Stable-Diffusion-Regularisation-Images).
 
-It is better to train a model on both  [`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) and [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version). I highly recommend it because some checkpoints (realism checkpoints mostly) works better with `RV2.0` based models, while some others (graphic checkpoints mostly) works better with `28D28` based models. If you want to cover more checkpoints, you'll require 2 models.
+It is better to train a model on both  [`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) and [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version). I highly recommend it because some checkpoints (`realism` checkpoints mostly) works better with `RV2.0` based models, while some others (`graphic` checkpoints mostly) works better with `28D28` based models. If you want to cover more checkpoints, you'll require both models.
 
 ---
 

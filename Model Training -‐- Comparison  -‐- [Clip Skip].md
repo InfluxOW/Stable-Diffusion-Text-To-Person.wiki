@@ -42,7 +42,7 @@ Neither `DLR` nor `loss` are affected.
 
 ---
 
-The grids this time will be a little unusual: we will set `CS` not only when training the model, but also when generating images.
+The grids will be a little unusual this time: we will set `CS` not only when training the model, but also when generating images.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Clip%20Skip/graphs/GR%201.02/ER%20-%20Simple%20Prompt.jpg?raw=true)
 
@@ -74,7 +74,7 @@ The grids this time will be a little unusual: we will set `CS` not only when tra
 
 ##### CONCLUSION
 
-It seems that the difference is not significant, but I prefer to use `CS = 2` both during training and generation.
+It seems that the difference is not significant, but I prefer to use `2` both during training and generation.
 
 ---
 

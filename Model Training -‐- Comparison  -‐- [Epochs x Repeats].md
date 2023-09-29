@@ -72,7 +72,7 @@ While many results may look a little different, the quality appears to be nearly
 
 ##### CONCLUSION
 
-There is one nuance that is influenced by this ratio, which we will discuss a bit later. However, for now, there seems to be **no difference**, and the quality of the results is more influenced by randomness. The only advantage of having more epochs is that, if desired, we can choose from a larger number of models.
+There is one nuance that is influenced by this ratio, which we will discuss a bit later. However, for now, there seems to be **no difference**, and the quality of the results is more influenced by the random. The only advantage of having more epochs is that, if desired, you can choose from a larger number of models.
 
 ---
 

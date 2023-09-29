@@ -2,7 +2,7 @@
 
 ---
 
-`Network Alpha` (`NA`) determines how easily the model memorizes information. However, this value makes sense not on its own but in relation to `NR` - `NA/NR`. In other words, the "memorization strength" of the model is reduced by a factor of `NA/NR` (always between `0` and `1`).
+`Network Alpha` (`NA`) determines how easily the model memorizes information. However, this value makes sense not on its own but in relation to `NR`. In other words, the "memorization strength" of the model is reduced by a factor of `NA/NR`.
 
 <br>
 

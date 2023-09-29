@@ -94,7 +94,7 @@ With `GR = 1.02` `WD` doesn't have any significant impact on the results. With `
 
 ##### CONCLUSION
 
-When `GR` is low, it seems most logical to forget about `WD` and use the **default value**. However, with an unlocked `GR`, based on the graphs, grids, and information from ChatGPT, it appears that you can use any value within the range of **0.01 - 0.60**.
+When `GR` is low, it seems most logical to forget about `WD` and use the **default value**. However, with an unlocked `GR`, based on the graphs, grids, and information from ChatGPT, it appears that you can use any value within the range from `0.01` to `0.60`.
 
 ---
 

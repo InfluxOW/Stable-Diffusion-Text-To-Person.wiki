@@ -16,7 +16,7 @@ Compared values:
 
 - `13200`.
 
-I should note that this is the number of training steps without taking into account the `Batch Size`. So, with `BS = 3`, there will effectively be three times fewer steps because three images will be processed in one step.
+I should note that this is the number of training steps without taking into account the `Batch Size`. So, with `BS = 3`, there will effectively be `3` times fewer steps because `3` images will be processed in a single step.
 
 ---
 
@@ -68,7 +68,7 @@ Due to the different number of epochs and steps, it's challenging to compare the
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Total%20Steps/graphs/GR%20%E2%88%9E/DS%20-%20Random%20Prompt.jpg?raw=true)
 
-As predicted, with `GR = 1.02` and `1650` steps, the model remained undertrained and lacked similarity to the character, while for the same number of steps and `GR = ∞`, the result was much better. However, with `GR = ∞` and `13200` steps, the model ended up overtraining towards the later epochs. This is reflected in a decrease in similarity, clear artifacts, simplification of the background, and, in rare cases, a decrease in the model's "mobility", meaning it responds less effectively to prompts. But around the 70-80% of the training the results should be better in that case.
+As predicted, with `GR = 1.02` and `1650` steps, the model remained undertrained and lacked similarity to the character, while for the same number of steps and `GR = ∞`, the result was much better. From the other side, with `GR = ∞` and `13200` steps, the model ended up overtraining towards the later epochs. This is reflected in a decrease in similarity, clear artifacts, simplification of the background, and, in rare cases, a decrease in the model's "mobility", meaning it less effectively responds to prompts. But the results should be better around `70-80%` of the training in that case.
 
 ---
 

@@ -8,7 +8,7 @@
 
 #### Review
 
-It is also possible to apply slightly adjusted final settings to train the LoRA on the `SDXL` checkpoint. `SDXL` has its own pros and cons.
+It is also possible to apply slightly adjusted final settings to train the model on the `SDXL` checkpoint. `SDXL` has its own pros and cons.
 
 **Pros**:
 
@@ -20,7 +20,7 @@ It is also possible to apply slightly adjusted final settings to train the LoRA 
 
 - Supports portrait, wide, ultrawide resolutions out of the box.
 
-- No need to look for the best checkpoint to train the LoRA on. Base `SDXL` checkpoint already gives great results. From theory, it should be the most compatible with all the other checkpoints.
+- No need to look for the best checkpoint to train the `LoRA` on. Base `SDXL` checkpoint already gives great results. From theory, it should be the most compatible with all the other checkpoints.
 
 - Produces good results much more often.
 
@@ -28,7 +28,7 @@ It is also possible to apply slightly adjusted final settings to train the LoRA 
 
 - Better reacts to prompts, especially stylization ones.
 
-- Has way more interesting stylization LoRAs.
+- Has way more interesting stylization `LoRAs`.
 
 **Cons**:
 
@@ -42,7 +42,7 @@ It is also possible to apply slightly adjusted final settings to train the LoRA 
 
 - `AUTOMATIC 1111` has enormous RAM leaks when you switch between `SDXL` checkpoints.
 
-- Due to checkpoint size, switching between `SDXL` checkpoints may take up to 10 seconds in the best case scenario. I my case it took up to 30 seconds. If you're storing checkpoints on HDD, then multiply this time by 2, at least.
+- Due to checkpoint size, switching between `SDXL` checkpoints may take up to `10` seconds in the best case scenario. I my case it took up to `30` seconds. If you're storing checkpoints on HDD, then multiply this time by `2`, at least.
 
 - Fewer `ControlNet` models available.
 
@@ -62,7 +62,7 @@ Ok, lets open our final settings and adjust parameters step by step.
 
 - In the `SDXL Specific Parameters` enable both checkboxes.
 
-- Divide your `Network Rank` by 2 or even 3. Even `128` is high enough.
+- Divide your `Network Rank` by `2` or even `3`. Even `128` is high enough.
 
 - Add `--network_train_unet_only` to `Additional parameters`, otherwise you'll most likely receive an error.
 
@@ -72,33 +72,33 @@ Ok, lets open our final settings and adjust parameters step by step.
 
 - Set `Noise Offset` to `0.0357` if you didn't have it set up before.
 
-- Disable sampling to speed up training a little.
+- Disable sampling if you want to speed up the training a little.
 
-If you're receiving `out of VRAM error`, try decreasing `Batch Size` first, then try decreasing `Network Rank`. Close all the OS applications. If training takes too long, decrease epochs a little, could still be fine.
+If you're receiving `Out of VRAM` error, try decreasing `Batch Size` first, then try decreasing `Network Rank`. Close all the OS applications. If training takes too long, decrease epochs a little, could still be fine.
 
 Here's VRAM usage distribution with all the specified settings updated:
 
-- `Batch Size = 5, Network Rank = 128` - `15.1 Gb`;
+- `Batch Size = 5`, `Network Rank = 128` - `15.1 Gb`;
 
-- `Batch Size = 1, Network Rank = 128` - `11.2 Gb`;
+- `Batch Size = 1`, `Network Rank = 128` - `11.2 Gb`;
 
-- `Batch Size = 1, Network Rank = 64` - `9.6 Gb`.
+- `Batch Size = 1`, `Network Rank = 64` - `9.6 Gb`.
 
 It's pretty hard to fit into `8 Gb` with these settings. But `Adafactor` optimizer requires less VRAM:
 
-- `Batch Size = 5, Network Rank = 128` - `13.3 Gb`;
+- `Batch Size = 5`, `Network Rank = 128` - `13.3 Gb`;
 
-- `Batch Size = 1, Network Rank = 128` - `9.2 Gb`;
+- `Batch Size = 1`, `Network Rank = 128` - `9.2 Gb`;
 
-- `Batch Size = 1, Network Rank = 64` - `8.6 Gb`.
+- `Batch Size = 1`, `Network Rank = 64` - `8.6 Gb`.
 
 But I'm not going to go deep into it because it requires different set up.
 
-**Anyway, you can find model and settings in the header.**
+**Anyway, you can find model and the settings in the header.**
 
 #### Generation
 
-Add `--no-half-vae` flag to `AUTOMATIC 1111` launch parameters to avoid possible errors. Don't forget to remove `SD1.5` VAE. Change it to `automatic` or download `SDXL` VAE.
+Add `--no-half-vae` flag to `AUTOMATIC 1111` launch parameters to avoid possible errors. Don't forget to remove `SD1.5` VAE. Change it to `Automatic` or download [`SDXL` VAE](https://huggingface.co/stabilityai/sdxl-vae/blob/main/sdxl_vae.safetensors).
 
 Mostly, generation is no different from `SD1.5`. You have significantly increased resolution range available. There's also no need to add any `Negative Embeddings` in the `Negative Prompt`. It's enough to add a few words to the `Negative Prompt`. For example, `low quality, worst quality, bad anatomy, bad composition, poor, low effort`.
 

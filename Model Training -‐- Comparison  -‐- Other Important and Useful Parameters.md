@@ -1,4 +1,4 @@
-You can read about all the parameters [here](https://github.com/bmaltais/kohya_ss/blob/master/docs/LoRA/options.md). I will only explore the most important and useful for me.
+You can read about all the parameters in the [Kohya SS Documentation](https://github.com/bmaltais/kohya_ss/blob/master/docs/LoRA/options.md). I will only explore the most important and useful for me.
 
 #### LoRA Network Weights
 
@@ -16,7 +16,7 @@ Anyway, default extension is `.caption`. If you don't have any `.caption` files 
 
 #### Seed
 
-Setting seed will help you to reproduce the result. Models with the same seed and same other settings will most likely give the same results. But it actually depends on different factors, probability isn't 100%. By default, random seed is generated during every training so you won't get the same results with 100% probability.
+Setting seed will help you to reproduce the result. Models with the same seed and same other settings will most likely give the same results. But it actually depends on different factors, probability isn't `100%`. By default, random seed is generated during every training so you won't get the same results with `100%` probability.
 
 #### Cache Latents to Disk
 
@@ -24,11 +24,11 @@ With this option turned on, compressed images will be saved to disk. If you have
 
 #### Learning Rate | Text Encoder Learning Rate | U-Net Learning Rate
 
-As we've discussed, manually setting `LR` is required for non-adaptive optimizers. Because we're using adaptive optimizer, it's fine to set all these `LR` to `1`, as [mentioned in the documentation](https://pytorch-optimizers.readthedocs.io/en/latest/optimizer/#pytorch_optimizer.DAdaptAdam).
+As we've discussed, manually setting `LR` is required for non-adaptive optimizers. Because we're using adaptive optimizer, it's fine to set all these `LR` to `1`, as [mentioned in the optimizer documentation](https://pytorch-optimizers.readthedocs.io/en/latest/optimizer/#pytorch_optimizer.DAdaptAdam).
 
 ### LR warmup
 
-Despite documentation says this parameter only affects `constant_with_warmup` scheduler, it's not. If you set it to N%, then `Learning Rate` will grow from `0` to `1` during N% of the training. With 10% it will look like this.
+Despite documentation says this parameter only affects `constant_with_warmup` scheduler, it's not. If you set it to `N%`, then `Learning Rate` will grow from `0` to `1` during `N%` of the training. With `10%` it will look like this.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/LR%20Warmup.png?raw=true)
 

@@ -30,7 +30,7 @@ Compared values:
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Number%20of%20CPU%20Threads%20per%20Core/graphs/GR%201.02/Loss.png?raw=true)
 
-All graphs merge into one of two according to a completely random principle.
+All the graphs merge into one of two according to a completely random principle.
 
 ---
 
@@ -46,7 +46,7 @@ Even from the graphs it was clear that the parameter most likely did not affect 
 
 ##### CONCLUSION
 
-The parameter does not affect the result. It is easier to leave **default value**.
+The parameter does not affect the result. It is easier to leave the **default value**.
 
 ---
 

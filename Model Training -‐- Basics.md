@@ -6,7 +6,7 @@ Now let's go through the most basic settings.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Model%20Training/Interface/LoRA%20-%20Training%20-%20Source%20Model.png?raw=true)
 
-Here you can open and save a `JSON` configuration file for your model. In the `Model Quick Pick` select you need to choose the checkpoint you want to train your model on: either one of the provided, which will be automatically downloaded, or `custom` to which you can specify the path. The format in which you save the result does not matter much, but if you are downloading models or checkpoints from unverified sources, it's better to download them in `.safetensors` format, as `.ckpt` files can potentially contain malicious code. The checkboxes are used for training models based on `SD2.0`, `SD2.1`, and `SDXL`.
+Here you can open and save a `JSON` configuration file for your model. In the `Model Quick Pick` select you need to choose the checkpoint you want to train your model on: either one of the provided, which will be automatically downloaded, or `custom` to which you can specify the path. Saved model format does not matter much, but if you are downloading models or checkpoints from unverified sources, it's better to download them in `.safetensors` format, as `.ckpt` files can potentially contain malicious code. The checkboxes are used for training models based on `SD2.0`, `SD2.1`, and `SDXL`.
 
 ##### Folders
 
@@ -30,7 +30,7 @@ Epoch Steps = Image Count * Repeats / Batch Size
 
 Having regularisation images will multiply epoch steps by 2. `Batch Size` is the number of images processed in parallel during one epoch.
 
-`Prepare training data` button will copy training images and regularisation images to the `Destination training directory`. It will also create `log` folder in there. `Copy info to Folders Tab` button will copy the paths to these folders to the `Folders` tab where we initially started. If you now open the `img` folder at the specified path, you will see a subfolder inside it with a name like `<repeats>_<instance prompt> <class prompt>`. In the `reg` folder you will see a subfolder with a name like `<repeats>_<class prompt>`.
+`Prepare training data` button will copy dataset images and regularisation images to the `Destination training directory`. It will also create `log` folder in there. `Copy info to Folders Tab` button will copy the paths to these folders to the `Folders` tab where we initially started. If you now open the `img` folder at the specified path, you will see a subfolder inside it with a name like `<repeats>_<instance prompt> <class prompt>`. In the `reg` folder you will see a subfolder with a name like `<repeats>_<class prompt>`.
 
 ---
 

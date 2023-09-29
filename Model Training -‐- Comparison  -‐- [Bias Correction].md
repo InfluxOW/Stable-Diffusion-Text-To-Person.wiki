@@ -46,7 +46,7 @@ Again, **default value** is a simpler choice.
 
 ### UPDATE
 
-It happened again at later trainings. Maybe bug came back with another update. Or it is triggered by random. Or it is triggered by another parameter. Anyway, if your results looks like this, use `use_bias_correction=True` optimizer argument.
+It happened again at a later trainings. Maybe bug came back with another update. Or it is triggered by random. Or it is triggered by another parameter. Anyway, if your results looks like this, use `use_bias_correction=True` optimizer argument.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/Artefacts.png?raw=true)
 

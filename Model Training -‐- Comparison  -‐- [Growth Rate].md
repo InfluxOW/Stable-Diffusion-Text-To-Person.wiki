@@ -60,7 +60,7 @@ This parameter will be relevant throughout the further comparisons, so making a 
 
 As of now, **default value** with no restriction on `GR` seems like the most logical choice:
 
-- there's no need to monitor another parameter;
+- there's no need to keep an eye on another parameter;
 
 - since training starts earlier and occurs faster, you can use fewer training steps to save time and speed up the entire process.
 

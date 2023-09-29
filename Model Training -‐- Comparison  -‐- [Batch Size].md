@@ -4,7 +4,7 @@
 
 `Batch Size` (`BS`) determines the number of images processed in parallel, thereby reducing the overall training time. This parameter also affects the total number of training steps, reducing them by a factor of `BS`.
 
-As I mentioned before when explaining the concept of `Buckets`, the number of images in a single group should be a multiple of `BS`. If we have only one group, then the number of images in that group should also be a multiple of `BS`. I have 33 in my dataset images, so compared values are:
+As I mentioned before when explaining the concept of `Buckets`, the number of images in a single group should be a multiple of `BS`. If we have only one group, then the number of images in that group should also be a multiple of `BS`. I have `33` images in the dataset, so compared values are:
 
 - `1` - `D`,
 
@@ -40,7 +40,7 @@ The graphs show that with `BS = 11`, the loss is indeed higher compared to the o
 
 - `11` - `15 min`, `13.3 Gb`.
 
-With each increment of `BS` by 1, approximately `0.5 GB` of VRAM is consumed. It's evident that while there is an initial significant speedup in training when increasing `BS`, there comes a point where the speed improvement becomes insignificant, but VRAM usage continues to increase. Therefore, it's crucial to empirically determine the optimal `BS` value, considering these trade-offs.
+With each increment of `BS` by 1, approximately `0.5 GB` of VRAM is consumed. It's evident that while there is an initial significant speedup in the training, when increasing `BS`, there comes a point where the speed improvement becomes insignificant, but VRAM usage continues to increase. Therefore, it's crucial to manually determine the optimal `BS` value, considering these trade-offs.
 
 ---
 

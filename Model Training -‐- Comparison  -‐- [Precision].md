@@ -42,7 +42,7 @@ And the very first graph directly tells us that in the case of `fp16 + full fp16
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Precision/graphs/GR%201.02/Loss.png?raw=true)
 
-Despite this, the `loss` graph of this model is quite beautiful, which is strange. The remaining 4 graphs merged into one lower graph.
+Despite this, the `loss` graph of this model is quite beautiful, which is strange. The remaining `4` graphs merged into one lower graph.
 
 This parameter also affects VRAM and model training time:
 
@@ -56,7 +56,7 @@ This parameter also affects VRAM and model training time:
 
 - `bf16 + full bf16` - `7.3 Gb`, `16 min`.
 
-Also, when choosing `fp32`, the model file size is 2 times larger than in other cases.
+Also, when choosing `fp32`, the model file size is `2` times larger than in other cases.
 
 ---
 
@@ -82,7 +82,7 @@ The results in all the cases are almost identical. As you can see, `fp32` is abs
 
 ##### CONCLUSION
 
-If your GPU supports `bf16` (RTX GPUs), then use it; if not, then `fp16` is no worse. You can turn on `Full bf16 Training` if you have VRAM bottleneck. However, If you have enough VRAM, then it will be safer to leave it turned off, although in this case it had almost no effect on the results.
+If your GPU supports `bf16`, then use it. If not, then `fp16` is no worse. You can turn on `Full bf16 Training` if you have VRAM bottleneck. However, If you have enough VRAM, then it will be safer to leave it turned off, although it had almost no effect on the results in this case.
 
 ---
 

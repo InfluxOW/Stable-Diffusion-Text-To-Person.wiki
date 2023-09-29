@@ -1,6 +1,6 @@
 ### Installation
 
-So, for generating images, we will need a `GUI` for working with `Stable Diffusion`. I will use the most popular one - [`AUTOMATIC 1111`](https://github.com/AUTOMATIC1111/stable-diffusion-webui). You can use any other, but keep in mind that they have both similarities and differences, so not all of the methods I will describe here may work in other `GUI`.
+So, for generating images, we will need a `GUI` for working with `Stable Diffusion`. I will use the most popular one - [`AUTOMATIC 1111`](https://github.com/AUTOMATIC1111/stable-diffusion-webui). You can use any other, but keep in mind that they have both similarities and differences, so not all of the methods and features I will describe here may work in other `GUI`.
 
 The installation and setup of the GUI are beyond the scope of this guide and involve many nuances. Once again, you can use [Google Colab](https://colab.research.google.com/) or [RunPod](https://www.runpod.io/) if your GPU is slow. You can either install a clean GUI following the instructions provided on its page or use a third-party installer. I can recommend the [A1111 Web UI Installer](https://github.com/EmpireMediaScience/A1111-Web-UI-Installer), which I personally use. However, note that it is outdated, and its creators suggest using [Stability Matrix](https://github.com/LykosAI/StabilityMatrix) instead. Nevertheless, it still works and is less overloaded with features compared to the latest one, so it can still be a good choice.
 
@@ -18,7 +18,7 @@ After reloading the UI, you will see that two new settings have appeared at the 
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Stable%20Diffusion/Interface/Header.png?raw=true)
 
-- `Clip Skip` has been discussed in the comparison, so simply set it to 2.
+- `Clip Skip` has been discussed in the comparison, so simply set it to `2`.
 
 - `VAE` is responsible for decoding the final image. You need to download [vae-ft-mse-840000-ema-pruned](https://huggingface.co/stabilityai/sd-vae-ft-mse-original/blob/main/vae-ft-mse-840000-ema-pruned.safetensors) and place it in `stable-diffusion-webui\models\VAE`, then click on the icon to the right of `SD VAE` to update the list and select the downloaded VAE.
 
@@ -84,7 +84,7 @@ So, to start with, we'll need to install two extensions - [`Dynamic Prompts`](ht
 
 After the installation, go to `stable-diffusion-webui\extensions` folder and add underscore before `sd-dynamic-prompts` and `unprompted` folder names. It will solve some extension conflicts arising due to their execution in alphabetical order. Then reload UI completely.
 
-Ok, prompt randomization. The extension allows us to add dynamic elements to prompts that will change randomly. Essentially, within curly braces, you list options separated by `|`, and during generation, a random option will be selected. For example, `{day|night} city in {summer|winter|autumn|spring}`. Additionally, when listing options like this, you can increase the frequency for specific ones. For instance, the prompt `{9::day|night}` will choose the option `day` in 9 out of 10 cases. The frequency is calculated relative to the total sum of coefficients (if a coefficient is not specified, it defaults to `1`). For example, in the prompt `{3::summer|4::winter|5::autumn|spring}`, the option `summer` will have a frequency of `3 / (3 + 4 + 5 + 1)`.
+Ok, prompt randomization. The extension allows us to add dynamic elements to prompts that will change randomly. Essentially, within curly braces, you list options separated by `|`, and during generation, a random option will be selected. For example, `{day|night} city in {summer|winter|autumn|spring}`. Additionally, when listing options like this, you can increase the frequency for specific ones. For instance, the prompt `{9::day|night}` will choose the option `day` in `9` out of `10` cases. The frequency is calculated relative to the total sum of coefficients. If a coefficient is not specified, it defaults to `1`. For example, in the prompt `{3::summer|4::winter|5::autumn|spring}`, the option `summer` will have a frequency of `3 / (3 + 4 + 5 + 1)`.
 
 Additionally, to avoid cluttering the prompt with long options, you can place all the options in a separate file, where each option starts on a new line. You need to put the file in `stable-diffusion-webui\extensions\_sd-dynamic-prompts\wildcards`. For example, you can create a file named `season.txt` with the following content at the specified path.
 
@@ -105,9 +105,9 @@ The second extension allows us to set parameters for generating an image, direct
 
 ---
 
-It's time to revisit the choice of the checkpoint. As I mentioned earlier in the comparison, `LoRA` works differently on different checkpoints: sometimes worse, sometimes better. Therefore, I've compiled a list of checkpoints that provide the most stable and high-quality results. I've divided this list into two categories: one for photo and one for graphic. You can view them [**here**](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Checkpoints).
+It's time to revisit the choice of the checkpoint. As I mentioned earlier in the comparison, `LoRA` works differently on different checkpoints: sometimes worse, sometimes better. Therefore, I've compiled a list of checkpoints that provide the most stable and high-quality results. I've divided this list into two categories: one for `photo` and one for `graphic`. You can view them [**here**](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Checkpoints).
 
-You should place the checkpoints themselves in the folder `stable-diffusion-webui\models\Stable-diffusion`. I also highly recommend organizing the checkpoints for photo and graphic into separate subfolders.
+You should place the checkpoints themselves in the folder `stable-diffusion-webui\models\Stable-diffusion`. I also highly recommend organizing the checkpoints for `photo` and `graphic` into separate subfolders.
 
 Now, we can create wildcard files for them. If you placed the checkpoints in the `photo` and `graphic` folders, you can create a folder named `checkpoints` in `stable-diffusion-webui\extensions\_sd-dynamic-prompts\wildcards` and add two files: `photo.txt` and `graphic.txt`. In each of these files, you need to specify the relative paths to the corresponding checkpoints. For example, `graphic\28DSTABLEBESTVERSION_28dv5.safetensors` or `photo\absolutereality_v181.safetensors`. [**Here**](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Wildcards/checkpoints) you can download the corresponding files for the list of checkpoints I mentioned. 
 
@@ -117,13 +117,13 @@ In the end, we can use a random checkpoint like this: `[set sd_model]{__checkpoi
 
 ---
 
-To apply a trained model, you need to add `<lora:*model filename*:*weight*>` to the prompt (for example, `<lora:final_28d28:0.9>`). The weight determines how strongly the model will influence the result.
+To apply a trained model, you need to add `<lora:*model_filename*:*weight*>` to the prompt (for example, `<lora:final_28d28:0.9>`). The weight determines how strongly the model will influence the result.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Stable%20Diffusion/LoRA%20Weight.jpg?raw=true)
 
 I don't recommend going beyond the range from `0.8` to `1.2`.
 
-Also, you need to add an instance prompt and a class prompt to the prompt (for example, `(blh woman:1.2)`).
+Also, you need to add an `instance prompt` and a `class prompt` to the prompt (for example, `(blh woman:1.2)`).
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Stable%20Diffusion/Trigger%20Weight.jpg?raw=true)
 
@@ -147,9 +147,9 @@ In the end, with time, you will develop your ideal prompt.
 
 This is a very convenient feature that allows you to make various comparisons. For example, it's useful for selecting the best model epoch, as I did in the comparisons.
 
-To start, set all the generation parameters, including the positive and negative prompts, don't forget to specify LoRA, and words for character activation. Now, let the magic begin. Let's say we have 10 models that we want to compare. It's crucial that they have names that fit a common template. For example, in the prompt, we use the following LoRA: `<lora:model-000001:0.9>`.
+To start, set all the generation parameters, including the positive and negative prompts, don't forget to specify `LoRA` and trigger prompt. Now, let the magic begin. Let's say we have `10` models that we want to compare. It's crucial that they have names that fit a common template so you'll have to rename the last model from something like `model` to `model-000010`. For example, in the prompt, we use the following LoRA: `<lora:model-000001:0.9>`.
 
-Open `Script` -> `X/Y/Z Plot`. In the field with the type, choose `Prompt S/R`. `S/R` stands for `Search` and `Replace`. Its essence is that it looks for the first value from the list and in each subsequent step replaces it with the next one. Thus, in the prompt, it will first be `<lora:model-000001:0.9>`, then `<lora:model-000002:0.9>`, and so on. If you want to change something in the prompt, use `Prompt S/R`, and if it's a generation parameter, look for it in the list. You can change 3 parameters at once - 1 parameter for each axe.
+Open `Script` -> `X/Y/Z Plot`. In the field with the type, choose `Prompt S/R`. `S/R` stands for `Search` and `Replace`. Its essence is that it looks for the first value from the list and in each subsequent step replaces it with the next one. Thus, in the prompt, it will first be `<lora:model-000001:0.9>`, then `<lora:model-000002:0.9>`, and so on. If you want to change something in the prompt, use `Prompt S/R`, and if it's a generation parameter, look for it in the list. You can change `3` parameters at once - `1` parameter for each axe.
 
 Be sure to give it a try!
 
@@ -174,7 +174,7 @@ So, let's assume we trained two models and selected epochs `8`, `9`, and `10` fo
 (masterpiece:1.3), portrait, closeup, __scene__, (by __artist__:{3::0|1.5})
 ```
 
-Therefore, we will select one of the three epochs for one of the two models. For this model, we will choose one of the three weights. We also randomly select a checkpoint. In one out of every ten cases, we increase the height or width of the image to `1024` pixels. We also randomly choose a sampler with the number of steps and `CFG Scale`. In the main part of the prompt, a random scene from the file will be selected, and with a 25% probability, the style of an artist will be applied.
+Therefore, we will select one of the three epochs for one of the two models. For this model, we will choose one of the three weights. We also randomly select a checkpoint. In one out of every ten cases, we increase the height or width of the image to `1024` pixels. We also randomly choose a sampler with the number of steps and `CFG Scale`. In the main part of the prompt, a random scene from the file will be selected, and with a `25%` probability, the style of an artist will be applied.
 
 It's very important to set `Batch Size` to a value greater than `1` (I recommend `3`, `6`, or `9`). You should use it because extension will constantly switch between checkpoints, and when switching, the checkpoint is loaded into VRAM, which takes time. As a result, if you generate images one by one, changing the checkpoint may take as long as image generation.
 

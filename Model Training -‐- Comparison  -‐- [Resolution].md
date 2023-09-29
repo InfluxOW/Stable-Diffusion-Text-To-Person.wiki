@@ -2,7 +2,7 @@
 
 ---
 
-So, we can train our model at different resolutions. The model's resolution affects the minimum resolution of images we should use for training.
+So, we can train the model at different resolutions. Model resolution affects the minimum resolution of the training images.
 
 <br>
 
@@ -42,15 +42,15 @@ The principle of how they work is well described in the [Kohya GUI documentation
 
 Regardless of the chosen resolution, all larger images are downscaled to it, while smaller images are either upscaled to it (if the corresponding setting is enabled) or, when cropped, fall into the group of images with lower resolution according to the step size.
 
-Now, let's break it down with our example. All images in the dataset are initially cropped to a `1:1` aspect ratio, and the `Batch Size` is set to `3`. The minimum image resolution in the dataset is `862x862`. Essentially, this is the maximum model resolution we can choose to ensure all images fall into one group. So, when we select `512x512` and `768x768` resolutions, the number of epochs remains unchanged because all images fit into one corresponding larger group. However, when we choose a resolution larger than the resolution of the smallest image in the dataset, such as `1024x1024` and `1280x1280` in our case, all the images with resolutions smaller than the selected one start to split into groups. In general, the more of these groups there are, the worse the training becomes.
+Now, let's break it down with our example. All images in the dataset are initially cropped to a `1:1` aspect ratio, and the `Batch Size` is set to `3`. The minimum image resolution in the dataset is `862x862`. Essentially, this is the maximum model resolution we can choose to ensure all images fall into one group. So, when we select `512x512` and `768x768` resolutions, the number of epochs remains unchanged because all the images fit into one corresponding group with larger resolution. However, when we choose a resolution larger than the resolution of the smallest image in the dataset, such as `1024x1024` and `1280x1280` in our case, all the images with resolutions smaller than the selected one start to split into groups. In general, the more of these groups there are, the worse the training becomes.
 
-And this is how `Batch Size` affects:
+And this is how `Batch Size` is involved:
 
 > Note that we always load images from the same bucket for each batch, so having too few images in a bucket will unintentionally reduce the number of batches.
 
 > Since all the images read at the same time for each batch must be the same size, if the sizes of the training images are different, the number of images that are processed simultaneously may be less than the specified number of batches.
 
-So, if the number of images in a group is not a multiple of `Batch Size`, then `Batch Size` is somehow reduced. This reduction leads to a decrease in the number of epochs, even though the total number of steps remains the same. Large number of image groups introduces instability into the training process. More details on `Batch Size` as well as the `Aspect Ratio` of images in the dataset will be discussed a bit further.
+So, if the number of images in a group is not a multiple of `Batch Size`, then `Batch Size` is somehow reduced. This reduction leads to a decrease in the number of epochs, even though the total number of steps remains the same. Large number of image groups introduces instability into the training process. More details on `Batch Size` as well as the `Aspect Ratio` of the training images will be discussed a bit further.
 
 ---
 
@@ -70,7 +70,7 @@ With `GR = 1.02`, as the resolution increases, `DLR` also slightly increases. Ho
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Resolution/graphs/GR%20%E2%88%9E/Loss%20-%20Step.png?raw=true)
 
-The `loss` increases with increasing resolution. Since `SD1.5` was originally trained on `512x512` resolution images, and some checkpoints based on it were fine-tuned on `768x768`, the lowest `loss` is achieved for them.
+The `loss` increases with increasing the resolution. Since `SD1.5` was originally trained on `512x512` resolution images, and some checkpoints based on it were fine-tuned on `768x768`, the lowest `loss` is achieved for them.
 
 Additionally, resolution is the first among the parameters we've discussed that directly impacts training time and VRAM:
 
@@ -110,7 +110,7 @@ The grids clearly show that the checkpoint has a significant impact on the resul
 
 ---
 
-The question arises: *"If we trained the models at a higher resolution, should we generate images at a higher resolution than `768x768`?"* Let's try increasing the resolution to `1024x1024`.
+The question arises: *"If we've trained the model at a higher resolution, should we generate the images at a higher resolution as well?"* Let's try increasing the resolution to `1024x1024`.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Resolution/graphs/GR%201.02/ER%20-%20Simple%20Prompt%20-%201024x1024.jpg?raw=true)
 
@@ -143,6 +143,8 @@ Here's a summary:
 3. `1024x1024` may improve results on some checkpoints while increasing the chance of deformations but not too high. You can train models at this resolution in addition to `768x768`, but it's unlikely to replace it.
 
 4. `1280x1280` significantly increases the deformation rate without substantial improvements in results. Given the vastly increased training time and VRAM consumption, there's no practical reason to train models at this resolution.
+
+I think it is better to leave high resolution to the `SDXL`.
 
 ---
 

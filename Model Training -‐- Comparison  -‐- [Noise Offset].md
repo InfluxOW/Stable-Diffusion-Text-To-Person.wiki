@@ -34,7 +34,7 @@ It's indeed strange that the `DLR` slightly decreases with increasing `NO` for `
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Noise%20Offset/graphs/GR%20%E2%88%9E/Loss.png?raw=true)
 
-And the `loss` increases in all cases except for `0.05`, which is often recommended to use. However, for `GR = ∞` and `NO = 0.15`, something very creepy seems to happen.
+And the `loss` increases in all the cases except for `0.05`, which is often recommended to use. However, for `GR = ∞` and `NO = 0.15`, something very creepy seems to happen.
 
 ---
 
@@ -72,7 +72,7 @@ Actually, the image periodically becomes more vivid and contrasted. However, in 
 
 ##### CONCLUSION
 
-I would say it's safer to use the default value of `0.00`, but for the sake of experimentation, you can try `0.05`. It's also worth mentioning that `SDXL` model has been trained with `0.0357` noise offset and it could be good choice too. Beyond that, various issues start to arise.
+I would say it's safer to use the default value of `0.00`, but for the sake of experimentation, you can try `0.05`. It's also worth mentioning that `SDXL` model has been trained with `0.0357` and it could be good choice too. Beyond that, various issues start to arise.
 
 ---
 

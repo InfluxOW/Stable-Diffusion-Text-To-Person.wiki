@@ -72,11 +72,11 @@ As for these grids, it's clear that the assumption was correct - `Scheduler` doe
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Scheduler/graphs/GR%20%E2%88%9E/DS%20-%20Random%20Prompt.jpg?raw=true)
 
-The results with the `cosine` and `polynomial` are similar across all cases, and subjectively, they appear to be better than `constant`. It's possible that this outcome could be due to a random chance, or perhaps the intermediate epochs might yield better results than the final ones.
+The results with the `cosine` and `polynomial` are similar across all cases, and subjectively, they appear to be better than `constant`.
 
 ##### CONCLUSION
 
-Given the similarity between `cosine` and `polynomial` schedulers, it's easier to stick with the standard `cosine` scheduler. In theory, `constant` scheduler should significantly speed up training as it doesn't slow down over time, but the results may be less stable, and you might need to select the best epoch, whereas with the other two schedulers, the final epoch usually provides high quality results almost always.
+Given the similarity between `cosine` and `polynomial` schedulers, it's easier to stick with the standard `cosine` scheduler. In theory, `constant` scheduler should significantly speed up training as it doesn't slow down over time, but the results may become worse. Also, using `constant`, we're making our smart adaptive optimizer a silly non-adaptive optimizer.
 
 ---
 

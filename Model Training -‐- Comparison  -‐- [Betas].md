@@ -2,7 +2,7 @@
 
 ---
 
-Since we've started with optimizer parameters, let's continue exploring them. This parameter is a tuple of two coefficients. Since I'm not well-versed in this topic, I'll provide a description from different sources sometimes.
+As we've started with optimizer parameters, let's continue exploring them. This parameter is a tuple of two coefficients. Since I'm not well-versed in this topic, I'll provide a description from different sources sometimes.
 
 **ChatGPT**:
 
