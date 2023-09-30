@@ -80,13 +80,13 @@ You can also generate multiple images at once. `Batch size` determines the numbe
 
 ### Prompt Preparation
 
-So, to start with, we'll need to install two extensions - [`Dynamic Prompts`](https://github.com/adieyal/sd-dynamic-prompts) and [`Unprompted`](https://github.com/ThereforeGames/unprompted). The first one helps us to randomize prompts, while the second one randomizes everything else. To install them, go to `Extensions` -> `Install from URL`. Both these extensions can handle a lot of things!
+So, to start with, we'll need to install a few extensions. The first one is [`Dynamic Prompts`](https://github.com/adieyal/sd-dynamic-prompts). If will help us to randomize prompts.
 
-After the installation, go to `stable-diffusion-webui\extensions` folder and add underscore before `sd-dynamic-prompts` and `unprompted` folder names. It will solve some extension conflicts arising due to their execution in alphabetical order. Then reload UI completely.
+To install the extension, go to `Extensions` -> `Install from URL`. Reload UI after the installation.
 
 Ok, prompt randomization. The extension allows us to add dynamic elements to prompts that will change randomly. Essentially, within curly braces, you list options separated by `|`, and during generation, a random option will be selected. For example, `{day|night} city in {summer|winter|autumn|spring}`. Additionally, when listing options like this, you can increase the frequency for specific ones. For instance, the prompt `{9::day|night}` will choose the option `day` in `9` out of `10` cases. The frequency is calculated relative to the total sum of coefficients. If a coefficient is not specified, it defaults to `1`. For example, in the prompt `{3::summer|4::winter|5::autumn|spring}`, the option `summer` will have a frequency of `3 / (3 + 4 + 5 + 1)`.
 
-Additionally, to avoid cluttering the prompt with long options, you can place all the options in a separate file, where each option starts on a new line. You need to put the file in `stable-diffusion-webui\extensions\_sd-dynamic-prompts\wildcards`. For example, you can create a file named `season.txt` with the following content at the specified path.
+Additionally, to avoid cluttering the prompt with long options, you can place all the options in a separate file, where each option starts on a new line. You need to put the file in `stable-diffusion-webui\extensions\sd-dynamic-prompts\wildcards`. For example, you can create a file named `season.txt` with the following content at the specified path.
 
 ```
 summer
@@ -101,7 +101,19 @@ Among interesting prompts, I can also mention a [list of names of various artist
 
 Also, with this extension, you can enable the so-called `Magic Prompt`. Its essence is to add random words to **COMPLETE** your prompt using a model trained to generate prompts. To make it work you have leave an incomplete part at the end of your prompt, such as `located in`, and this model will complete the location and add something else. I recommend trying it as well! Sometimes it can be more convenient than specifying a bunch of your own dynamic prompt parts.
 
-The second extension allows us to set parameters for generating an image, directly in the prompt. Do you already understand how these extensions works in combination? :) For example, `[set cfg_scale]{3|4|5|6|7}[/set]`. But the most convenient thing is that we can specify the checkpoint directly in the prompt and choose one of the random options!
+---
+
+The second extension is [`Randomizer Keywords`](https://github.com/space-nuko/a1111-stable-diffusion-webui-randomizer-keywords). It will help us to set generation parameters directly in the prompt. This extension is a little unknown and abandoned, but it's still working. Partially. While you can find better supported and less unknown  extension - [`Unprompted`](https://github.com/ThereforeGames/unprompted), I still think that the first one is much better. `Unprompted` is overwhelmed with a lot of features most of the people will never use while some core features are too bugged. And its syntax sucks ass.
+
+However, `Randomizer Keywords` has a few small issues.
+
+1. It doesn't support setting `width` and `height` in the prompt. Actually, it is supported, but it just doesn't work currently. It has been working a month or two ago.
+
+2. If you're generating several images in a single batch, each of them will have their own settings in the prompt. But only settings from the first image will actually be applied to the whole batch. If you try to reproduce one of these images, you'll see different settings in the prompt and in the image metadata. Metadata settings are the correct one.
+
+Both these issues are not critical so they shouldn't be a major problem. Just keep in mind.
+
+Anyway, do you already understand how both our extensions works in combination? :) For example, `<cfg_scale:{3|4|5|6|7}>`. But the most convenient thing is that we can specify the checkpoint directly in the prompt and choose one of the random options!
 
 ---
 
@@ -109,11 +121,11 @@ It's time to revisit the choice of the checkpoint. As I mentioned earlier in the
 
 You should place the checkpoints themselves in the folder `stable-diffusion-webui\models\Stable-diffusion`. I also highly recommend organizing the checkpoints for `photo` and `graphic` into separate subfolders.
 
-Now, we can create wildcard files for them. If you placed the checkpoints in the `photo` and `graphic` folders, you can create a folder named `checkpoints` in `stable-diffusion-webui\extensions\_sd-dynamic-prompts\wildcards` and add two files: `photo.txt` and `graphic.txt`. In each of these files, you need to specify the relative paths to the corresponding checkpoints. For example, `graphic\28DSTABLEBESTVERSION_28dv5.safetensors` or `photo\absolutereality_v181.safetensors`. [**Here**](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Wildcards/checkpoints) you can download the corresponding files for the list of checkpoints I mentioned. 
+Now, we can create wildcard files for them. If you placed the checkpoints in the `photo` and `graphic` folders, you can create a folder named `checkpoints` in `stable-diffusion-webui\extensions\sd-dynamic-prompts\wildcards` and add two files: `photo.txt` and `graphic.txt`. In each of these files, you need to specify the relative paths to the corresponding checkpoints. For example, `graphic\28DSTABLEBESTVERSION_28dv5.safetensors` or `photo\absolutereality_v181.safetensors`. [**Here**](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Wildcards/checkpoints) you can download the corresponding files for the list of checkpoints I mentioned. 
 
 The lists of links and templates will be periodically updated.
 
-In the end, we can use a random checkpoint like this: `[set sd_model]{__checkpoints/photo__|__checkpoints/graphic__}[/set]`. Once again, you can assign weights if you want to get photo more often than graphic or vice versa.
+In the end, we can use a random checkpoint like this: `<checkpoint:{__checkpoints/photo__|__checkpoints/graphic__}>`. Once again, you can assign weights if you want to get photo more often than graphic or vice versa.
 
 ---
 
@@ -159,22 +171,22 @@ Be sure to give it a try!
 
 Don't forget to turn off `X/Y/Z Plot` and let's proceed with automation.
 
-So, let's assume we trained two models and selected epochs `8`, `9`, and `10` for each. Then, the final prompt might look something like this:
+So, let's assume we trained models on both checkpoints and selected epochs `8`, `9`, and `10` for each. Then, the final prompt might look something like this:
 
 ```
 <lora:blh_final_{rv20|28d28} ({8|9|10}):{0.9|1.0|1.1}>
-[set sd_model]{__checkpoints/graphic__|__checkpoints/photo__}[/set]
-[set height]{9::768|1024}[/set]
-[set width]{9::768|1024}[/set]
-{[set sampler_name]Euler a[/set][set steps]50[/set]|2::[set sampler_name]DPM++ 2M Karras[/set][set steps]25[/set]}
-[set cfg_scale]{3|4|5|6|7}[/set]
+<checkpoint:{__checkpoints/graphic__|__checkpoints/photo__}>
+<height:{9::768|1024}>
+<width:{9::768|1024}>
+{<sampler_name:Euler a><steps:50>|3::<sampler_name:DPM++ 2M Karras><steps:25>}
+<cfg_scale:{3|4|5|6|7}>
 
 (blh woman:1.2)
 
 (masterpiece:1.3), portrait, closeup, __scene__, (by __artist__:{3::0|1.5})
 ```
 
-Therefore, we will select one of the three epochs for one of the two models. For this model, we will choose one of the three weights. We also randomly select a checkpoint. In one out of every ten cases, we increase the height or width of the image to `1024` pixels. We also randomly choose a sampler with the number of steps and `CFG Scale`. In the main part of the prompt, a random scene from the file will be selected, and with a `25%` probability, the style of an artist will be applied.
+Therefore, we will select one of the three epochs for one of the two models. For this model, we will choose one of the three weights. We also randomly select a checkpoint. In one out of every ten cases, we increase the height or width of the image to `1024` pixels. As I said, it's not working at the moment, but one day... We also randomly choose a sampler with the number of steps and `CFG Scale`. In the main part of the prompt, a random scene from the file will be selected, and with a `25%` probability, the style of an artist will be applied.
 
 It's very important to set `Batch Size` to a value greater than `1` (I recommend `3`, `6`, or `9`). You should use it because extension will constantly switch between checkpoints, and when switching, the checkpoint is loaded into VRAM, which takes time. As a result, if you generate images one by one, changing the checkpoint may take as long as image generation.
 
