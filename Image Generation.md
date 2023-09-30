@@ -184,4 +184,4 @@ Now all that's left is to right-click on the `Generate` button, select `Generate
 
 ---
 
-> Next - [**SDXL**](./SDXL)
+> Next - [**Useful Links**](./Useful-Links)
