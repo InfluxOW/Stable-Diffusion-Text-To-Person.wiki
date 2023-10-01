@@ -129,7 +129,7 @@ In the end, we can use a random checkpoint like this: `<checkpoint:{__checkpoint
 
 ---
 
-To apply a trained model, you need to add `<lora:*model_filename*:*weight*>` to the prompt (for example, `<lora:final_28d28:0.9>`). The weight determines how strongly the model will influence the result.
+To apply a trained model, you need to place it in the `stable-diffusion-webui\models\Lora` and add `<lora:*model_filename*:*weight*>` to the prompt (for example, `<lora:final_28d28:0.9>`). The weight determines how strongly the model will influence the result.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Stable%20Diffusion/LoRA%20Weight.jpg?raw=true)
 
