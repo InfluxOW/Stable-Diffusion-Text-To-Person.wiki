@@ -18,6 +18,17 @@ Due to the huge number of images the guide is divided into many pages. Please, r
 * [**Model Training** ‐ Introduction](./Model-Training--‐--Introduction)
 * [**Model Training** ‐ Basics](./Model-Training--‐--Basics)
 * [**Model Training** ‐ Comparison - Introduction](./Model-Training--‐--Comparison---‐--Introduction)
+
+---
+
+> Short Way
+
+* [**Model Training** ‐ Comparison - Brief](./Model-Training--‐--Comparison---‐--Brief)
+
+---
+
+> Long Way
+
 * [**Model Training** ‐ Comparison - [Growth Rate]](./Model-Training--‐--Comparison---‐--%5BGrowth-Rate%5D)
 * [**Model Training** ‐ Comparison - [Betas]](./Model-Training--‐--Comparison---‐--%5BBetas%5D)
 * [**Model Training** ‐ Comparison - [Weight Decay]](./Model-Training--‐--Comparison---‐--%5BWeight-Decay%5D)
@@ -41,6 +52,9 @@ Due to the huge number of images the guide is divided into many pages. Please, r
 * [**Model Training** ‐ Comparison - [Optimizer]](./Model-Training--‐--Comparison---‐--%5BOptimizer%5D)
 * [**Model Training** ‐ Comparison - Other Important and Useful Parameters](./Model-Training--‐--Comparison---‐--Other-Important-and-Useful-Parameters)
 * [**Model Training** ‐ Comparison - Summary](./Model-Training--‐--Comparison---‐--Summary)
+
+---
+
 * [**Model Training** ‐ Comparison - Final](./Model-Training--‐--Comparison---‐--Final)
 * [**Image Generation**](./Image-Generation)
 * [**Useful Links**](./Useful-Links)
