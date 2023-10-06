@@ -208,6 +208,8 @@ Regularisation images actually help and make the result better. But you have to 
 
 I trained a lot of models without regularisation images and made a lot of good images using them. But most of the time I had to make `100` images to find `3` good ones. Best case scenario was like `10%` of good outputs but average case scenario was `3%`. It seems that with regularisation images you can increase this chance to `10-20%`.
 
+**#UPD**: during additional experiments with different datasets, I repeatedly had situations where a model on `2.8D STABLE BEST VERSION` was incompatible with almost all checkpoints, while a model on `Realistic Vision 2.0` was compatible with almost all checkpoints. However, there were still exceptions. In general, I advise you to start with the model on `Realistic Vision 2.0` and then look at the situation from there.
+
 ---
 
 > Next - [**Model Training** ‐ Comparison - [Optimizer]](./Model-Training--‐--Comparison---‐--%5BOptimizer%5D)

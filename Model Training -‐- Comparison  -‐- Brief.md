@@ -38,6 +38,8 @@ So, make sure to use regularization images! And make sure to use real photos as 
 
 As for the checkpoint, I recommend training models on each of them. In this way, with these two models, you can generate images on almost all existing checkpoints. Models trained on `Realistic Vision 2.0` are more compatible with checkpoints that also generate realism, while models trained on `2.8D STABLE BEST VERSION` are better suited for graphic checkpoints. However, some are compatible with both types, and some are compatible in the opposite way. In general, there's no clear logic here, so train on each of them!
 
+**#UPD**: during additional experiments with different datasets, I repeatedly had situations where a model on `2.8D STABLE BEST VERSION` was incompatible with almost all checkpoints, while a model on `Realistic Vision 2.0` was compatible with almost all checkpoints. However, there were still exceptions. In general, I advise you to start with the model on `Realistic Vision 2.0` and then look at the situation from there.
+
 ##### LoRA Network Weights
 
 If your model ended up undertrained or if training was interrupted for some reason, you can specify a model that will serve as the starting point for the current training here. I'd like to emphasize that training a model for `10` epochs and training it for `5` epochs and then continuing for another `5` epochs is almost never the same thing.
