@@ -109,7 +109,7 @@ However, `Randomizer Keywords` has a few small issues.
 
 1. It doesn't support setting `width` and `height` in the prompt. Actually, it is supported, but it just doesn't work currently. It has been working a month or two ago.
 
-2. If you're generating several images in a single batch, each of them will have their own settings in the prompt. But only settings from the first image will actually be applied to the whole batch. If you try to reproduce one of these images, you'll see different settings in the prompt and in the image metadata. Metadata settings are the correct one.
+2. If you're generating several images in a single batch, each of them will have their own settings in the prompt. But only settings from the first image will actually be applied to the whole batch. If you try to reproduce one of these images, you'll see different settings in the prompt and in the image metadata. And both settings may be wrong, so you may have tough times trying to reproduce the image.
 
 Both these issues are not critical so they shouldn't be a major problem. Just keep in mind.
 
