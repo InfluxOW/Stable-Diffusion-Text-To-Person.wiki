@@ -99,7 +99,7 @@ As a result, instead of `{summer|winter|autumn|spring}`, you can use `__season__
 
 Among interesting prompts, I can also mention a [list of names of various artists](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Wildcards/artist.txt), which you can also include in your prompts.
 
-Also, with this extension, you can enable the so-called `Magic Prompt`. Its essence is to add random words to **COMPLETE** your prompt using a model trained to generate prompts. To make it work you have leave an incomplete part at the end of your prompt, such as `located in`, and this model will complete the location and add something else. I recommend trying it as well! Sometimes it can be more convenient than specifying a bunch of your own dynamic prompt parts.
+Also, with this extension, you can enable the so-called `Magic Prompt`. Its essence is to add random words to **COMPLETE** your prompt using a model trained to generate prompts. To make it work you have leave an incomplete part at the end of your prompt, such as `in the `, and this model will complete the location or add something else. I recommend trying it as well! Sometimes it can be more convenient than specifying a bunch of your own dynamic prompt parts.
 
 ---
 
