@@ -12,12 +12,11 @@ In the end, our task boils down to several subtasks:
 
 Due to the huge number of images the guide is divided into many pages. Please, read it in the specified order.
 
-* [**Introduction**](./Home)
 * [**Examples**](./Examples)
 * [**Dataset Preparation**](./Dataset-Preparation)
 * [**Model Training** ‐ Introduction](./Model-Training--‐--Introduction)
 * [**Model Training** ‐ Basics](./Model-Training--‐--Basics)
-* [**Model Training** ‐ Comparison - Introduction](./Model-Training--‐--Comparison---‐--Introduction)
+* [**Model Training** ‐ Comparison - Introduction](./Model-Training--‐--Comparison--‐--Introduction)
 
 ---
 

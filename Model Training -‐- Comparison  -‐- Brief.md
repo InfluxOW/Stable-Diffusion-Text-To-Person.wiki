@@ -12,7 +12,7 @@ Still, what is it, and how does it work? Honestly, I couldn't find a reasonably 
 
 Previously, it was believed that it's better to use regularization images generated from the same checkpoint that is used for the model training. Often, these images are terribly distorted and unattractive. [Just take a look at this ugliness](https://github.com/tobecwb/stable-diffusion-Regularization-Images/tree/main/sd1.5/woman). However, recently there has been a growing idea that it's better to use real photos, called `Ground Truth` images in that case. As an experimenter, I gathered photos with a free license from [Unsplash](https://unsplash.com/) and used them as regularization images alongside images from various checkpoints, including `SDXL`. In fact, the model with real photos from `Unsplash` subjectively outperformed the comparison. I recommend it!
 
-As for the checkpoint... You might think that it's best to train the model and generate images on the same checkpoint. Unfortunately, this is almost never the case. You might also think that using the base checkpoint - `SD1.5` - for training is the best option. While this works quite well for `SDXL`, the results with `SD1.5` are too ambiguous. Even though you get the juiciest colors and the highest compatibility with all other checkpoints, the resemblance to the trained person is only superficial. The result looks like we trained a bad twin. I'll even show you!
+As for the checkpoint... You might think that it's best to train the model and generate images on the same checkpoint. Unfortunately, this is almost never the case. You might also think that using the base checkpoint - `SD1.5` - for training is the best option. While this works quite well for `SDXL`, the results with `SD1.5` are too ambiguous. Even though you get the juiciest colors and the highest compatibility with all other checkpoints, the resemblance to the character is only superficial. The result looks like we made a bad twin. I'll even show you!
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Model%20Training/Checkpoint%20Diff.jpg?raw=true)
 
@@ -42,7 +42,7 @@ As for the checkpoint, I recommend training models on each of them. In this way,
 
 ##### LoRA Network Weights
 
-If your model ended up undertrained or if training was interrupted for some reason, you can specify a model that will serve as the starting point for the current training here. I'd like to emphasize that training a model for `10` epochs and training it for `5` epochs and then continuing for another `5` epochs is almost never the same thing.
+If your model ended up undertrained or if training was interrupted for some reason, you can specify a model that will serve as a starting point for the current training. By the way, training a model for `10` epochs and training for `5` epochs and then continuing for another `5` epochs is almost never the same thing.
 
 ##### Batch Size
 
@@ -58,23 +58,23 @@ Here's how changing it affects training time and VRAM consumption:
 
 Increasing it by `1` typically increases VRAM consumption by approximately `0.5 Gb`. However, there's no point in increasing it to the maximum unless you reach the VRAM limit. There comes a point where training time no longer decreases, but VRAM consumption keeps increasing. If you have a lot of VRAM, this point may be reached relatively early.
 
-There are opinions that using a value greater than `1` can lead to relatively worse results. In certain cases, this may be true, but in our case, the smart optimizer adjusts `DLR` in such a way that the model consistently learns successfully, resulting in minimal differences in the quality of results.
+There are opinions that using a value greater than `1` can lead to relatively worse results. In certain cases, this may be true, but in our case, the smart optimizer adjusts `DLR` in such a way that the model consistently learns successfully, leading to minimal differences in the results quality.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Batch%20Size/graphs/GR%20%E2%88%9E/DLR.png?raw=true)
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Batch%20Size/graphs/GR%20%E2%88%9E/Loss.png?raw=true)
 
-In summary, it's advisable to start with a value of `1` and gradually increase it, determining the point at which the speed of training improvement diminishes. Most likely, this value will fall within the range of `2` to `5`. I am using `3`.
+In summary, it's advisable to start with a value of `1` and gradually increase it, determining the point at which the speed of the training diminishes. Most likely, this value will fall within the range from `2` to `5`. I am using `3`.
 
 ##### Save Every N Epochs | Save Every N Steps
 
-By default, only the fully trained model is saved. However, with these parameters, you can save the model every `N` epochs or steps. This is convenient because you can then choose the best model from several ones. If the model overfits, you can revert to an older one. I recommend saving the model every `10%` of training.
+By default, only the fully trained model is saved. However, with these parameters, you can save the model every `N` epochs or steps. This is convenient because then you can choose the best model from several ones. If the model overtrains, you can revert to an older one. I recommend saving the model every `10%` of training.
 
 ##### Epoch | Total Steps | Repeats
 
 The number of epochs, total number of steps, and the number of repeats are all considered together.
 
-Let me remind you of the formula.
+Let me remind you the formula.
 
 $Total\ Steps = Epoch\ Count * Image\ Count * Repeats$
 
@@ -82,7 +82,7 @@ Additionally, there's formally the `Batch Size` and the presence of regularizati
 
 Let's start with something straightforward: the total number of steps. In general, a model can learn in as few as `1500` steps, but I believe it's better to be safe than sorry. Therefore, I strongly recommend setting a minimum target of at least `3000` steps for a dataset with less than `30` images. In any case, neither an undertrained model nor an overtrained one is an unsolvable issue. You can continue training an undertrained model, and for an overtrained one, you can revert to older epochs.
 
-Let's pretend we've settled on one number for now. Now, let's backtrack a bit. As I mentioned before, it's essential to use regularization images. However, the required number of them is determined by the formula $Image\ Count * Repeats$. The more regularization images, the better, but in reasonable quantities. I gathered `330` of these images, so that's our imaginary limit. So, if we have `33` images in our dataset, it means we need `10` repeats of each image to cover all the regularization images. In the end, you'll need approximately `10` epochs to accumulate the required number of total steps. `10` is a nice and convenient number overall.
+Let's pretend we've settled on one number for now. Now, let's backtrack a bit. As I mentioned before, it's essential to use regularization images. However, the required number of them is determined by the formula $Image\ Count * Repeats$. The more regularization images, the better, but in reasonable quantities. I gathered `330` of these images, so that's our imaginary limit. So, if we have `33` images in our dataset, it means we need `10` repeats of each image to cover all the regularization images. In the end, we'll need approximately `10` epochs to accumulate the required number of total steps. `10` is a nice and convenient number overall.
 
 I'll provide more examples:
 
@@ -104,7 +104,7 @@ By default, the file extension for these keyword files is `.caption`. If you don
 
 ##### Mixed Precision | Save Precision
 
-These two parameters are responsible for the floating-point number format used. You can choose different types for both model training and model saving.
+These two parameters are responsible for the used floating-point number format. You can choose different types for both model training and model saving.
 
 Floating-point numbers consist of three parts: sign, exponent, and mantissa. Depending on the number format, a different number of bits is allocated for the exponent and mantissa:
 
@@ -114,17 +114,17 @@ Floating-point numbers consist of three parts: sign, exponent, and mantissa. Dep
 
 - `bf16` - `8E`, `7M`.
 
-When selecting the `bf16` or `fp16` format, model training is conducted with a mixture of `32`-bit and `16`-bit data. However, you can train the model exclusively with `16`-bit data by enabling the `Full fp16 Training` or `Full bf16 Training` setting, depending on the chosen format.
+When selecting the `bf16` or `fp16` format, model is trained with a mixture of `32`-bit and `16`-bit data. However, you can train the model exclusively with `16`-bit data by enabling the `Full fp16 Training` or `Full bf16 Training` setting, depending on the chosen format.
 
-Based on the results, there's absolutely no sense in using `fp32` as it significantly slows down training time, increases VRAM consumption, and doesn't seem to improve results in any noticeable way. Regarding the remaining two options, `bf16` is not supported on all graphics cards. If your graphics card supports it and there are no errors during training, I recommend using it. If not, use `fp16` as the difference is almost negligible. In the case of `bf16`, you can enable `Full bf16 Training` to slightly reduce VRAM consumption, but if you have enough VRAM, it's safer to skip this. Interestingly, a similar setting for `fp16` doesn't seem to work, completely disabling model training.
+Based on the results, there's absolutely no sense in using `fp32` as it significantly slows down training time, increases VRAM consumption, and doesn't seem to improve results in any noticeable way. Regarding the remaining two options, `bf16` is not supported on all graphics cards. If your graphics card supports it and there are no errors during training, I recommend using it. If not, use `fp16` as the difference is almost negligible. In the case of `bf16`, you can enable `Full bf16 Training` to slightly reduce VRAM consumption, but it's safer to skip this having enough VRAM. Interestingly, a similar setting for `fp16` doesn't seem to work, completely disabling model training.
 
 ##### Seed
 
-The seed allows you to capture certain random processes during training, but not all of them. If no training settings have changed and the seed remains the same, retraining will give you a copy of the previously trained model. However, in some cases, it may not. If you don't specify the seed or specify a different one than before, the model will definitely be different. In general, it's essential to use the same seed if you plan to compare multiple models. If not, you can either specify it or not.
+The seed allows you to capture certain random processes during training, but not all of them. If no training settings have changed and the seed remains the same, retraining will give you a copy of the previously trained model. However, in some cases, it may not. If you don't specify the seed or specify a different one than before, the model will definitely be different. In general, it's essential to use the same seed if you are going to compare multiple models. If not, you can either specify it or not.
 
 ##### Cache Latents to Disk
 
-Before training begins, all images involved in training, including regularization images, go through a preparation stage, which takes some time. To save time on preparation in subsequent trainings using the same images, you can cache them on your disk. I recommend doing this.
+Before training begins, all the training images, including regularization images, go through a preparation stage, which takes some time. To save time on preparation in subsequent trainings using the same images, you can cache them on your disk. I recommend doing this.
 
 ##### LR Scheduler
 
@@ -148,15 +148,15 @@ Although we have already discussed this choice, I still made a small comparison 
 
 Here we can specify additional optimizer parameters. You can check possible parameters, for example, [in the optimizer documentation](https://pytorch-optimizers.readthedocs.io/en/latest/optimizer/).
 
-Firstly, there's the parameter `decouple=True`. Without it, the model simply doesn't learn.
+Firstly, there's the parameter `decouple=True`. Without it, the model simply doesn't train.
 
-Secondly, there's the parameter `use_bias_correction=True`. Without it, the model can learn but may produce artifacts like this.
+Secondly, there's the parameter `use_bias_correction=True`. Without it, the model can train but may produce artifacts like this.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Examples/Artefacts.png?raw=true)
 
 Why they are named differently in the documentation is completely unclear ¯\_(ツ)_/¯.
 
-You can also specify the parameter `weight_decay`, which theoretically should help to avoid model overfitting but has a relatively weak impact in practice. Nonetheless, a value in the range of `0.01` to `0.60` doesn't hurt, and I'll be using an intermediate value of `0.20`.
+We can also specify the parameter `weight_decay`, which theoretically should help to avoid model overtraining but has a relatively weak impact in practice. Nonetheless, a value in the range of `0.01` to `0.60` doesn't hurt, and I'll use an intermediate value of `0.20`.
 
 Thus, we get a value `decouple=True use_bias_correction=True weight_decay=0.20`.
 
@@ -174,7 +174,7 @@ We have a smart optimizer that handles everything related to `LR` on its own, so
 
 ##### Max Resolution
 
-This parameter determines the resolution of images on which the model will be trained. It is highly desirable that all the dataset images have a higher resolution than specified here.
+This is a maximum resolution of images the model will be trained on. It is highly desirable that all the dataset images have a higher resolution than specified here.
 
 Here are the resolutions I compared and how they affect training time and VRAM consumption:
 
@@ -186,13 +186,13 @@ Here are the resolutions I compared and how they affect training time and VRAM c
 
 - `1280x1280` - `39 min`, `13.1 Gb`.
 
-Initially, `SD1.5` was trained on `512x512` resolution images. Many checkpoints based on it were trained on `768x768` resolution images. So these two resolutions provide the most stable results when training models. However, `768x768` resolution significantly improves the quality and resemblance to the character compared to `512x512`, so I recommend lowering the resolution only as a last resort. Resolutions higher than `768x768` do not provide a stable and corresponding increase in quality. While `1024x1024` might be a backup option when you want to experiment, it occasionally causes artifacts. When using `1280x1280` resolution, the model loses resemblance to the character and generates artifacts in addition. Also, increasing the resolution during training doesn't necessarily mean you can generate images in resolution higher than `768x768`. It depends on your luck.
+Initially, `SD1.5` was trained on `512x512` resolution images. Many checkpoints based on it were trained on `768x768` resolution images. So, these two resolutions provide the most stable results when training models. However, `768x768` resolution significantly improves the quality and resemblance to the character compared to `512x512`, so I recommend lowering the resolution only as a last resort. Resolutions higher than `768x768` do not provide a stable and corresponding increase in quality. While `1024x1024` might be a backup option when you want to experiment, it occasionally causes artifacts. When using `1280x1280` resolution, the model loses resemblance to the character and generates artifacts in addition. Also, increasing the resolution during training doesn't necessarily mean you can generate images in resolution higher than `768x768`. It depends on your luck.
 
 In general, I do not recommend going significantly beyond `768x768`. Reserve higher resolutions for `SDXL`.
 
 ##### Network Rank
 
-This parameter determines how much information the model can memorize. Its change does not significantly affect training time but has a significant impact on VRAM consumption and the model file size:
+This parameter determines how much information the model can memorize. Its change does not significantly affect training time, but has a significant impact on VRAM consumption and the model file size:
 
 - `32` - `7.7 Gb`, `37 Mb`,
 
@@ -258,7 +258,7 @@ Here we can set optimization algorithms.
 
 [xFormers](https://github.com/facebookresearch/xformers) is a library developed by the Meta AI team. It speeds up training and reduces memory usage by implementing [memory-efficient attention](https://arxiv.org/abs/2112.05682) and [Flash Attention](https://arxiv.org/abs/2205.14135). `SDPA` is [`Scaled Dot Product Attention`](https://pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html) optimization. It's native PyTorch implementation of the same algorithms.
 
-Here's how these optimizations impacts my RTX 4080 PC during training with 7 Gb model [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version):
+Here's how these optimizations impacts my RTX 4080 PC during training with `7 Gb` model [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version):
 
 - `xFormers` + `Gradient Checkpointing` - `15 min`, `8.3 Gb`;
 
@@ -300,7 +300,7 @@ Here's how these issues look directly in the results.
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Comparison/Noise%20Offset/graphs/GR%20%E2%88%9E/DS%20-%20Random%20Prompt.jpg?raw=true)
 
-In general, adding a bit of noise does make the colors slightly brighter and more interesting. But it seems like it's not the most critical problem during training. `SDXL` was trained with a value of `0.0357`, which seems like a reasonable compromise, so I suggest using it, even though it wasn't directly compared.
+In general, adding a bit of noise does make the colors slightly brighter and more interesting. But it seems like it's not the most critical problem during training. `SDXL` has been trained with a value of `0.0357`, which seems like a reasonable compromise, so I suggest using it, even though it wasn't directly compared.
 
 ##### Samples
 

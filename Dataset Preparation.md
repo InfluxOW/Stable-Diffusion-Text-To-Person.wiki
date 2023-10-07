@@ -28,7 +28,7 @@ And let's also take a look at our today's main character the ideal model of whic
 
 ---
 
-<sub>Billie Eilish| [More](https://disk.yandex.ru/d/MxxeQtzP_w5cug/Billie%20Eilish)</sub>
+<sub>Billie Eilish | [More](https://disk.yandex.ru/d/MxxeQtzP_w5cug/Billie%20Eilish)</sub>
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Datasets/Billie%20Eilish.jpg?raw=true)
 

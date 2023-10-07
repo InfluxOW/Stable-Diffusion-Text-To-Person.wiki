@@ -3,7 +3,7 @@
 * [**Dataset Preparation**](./Dataset-Preparation)
 * [**Model Training** ‐ Introduction](./Model-Training--‐--Introduction)
 * [**Model Training** ‐ Basics](./Model-Training--‐--Basics)
-* [**Model Training** ‐ Comparison - Introduction](./Model-Training--‐--Comparison---‐--Introduction)
+* [**Model Training** ‐ Comparison - Introduction](./Model-Training--‐--Comparison--‐--Introduction)
 
 ---
 
