@@ -99,4 +99,5 @@ You can download both base models [here](https://disk.yandex.ru/d/rUzOvcQnFE0d2g
 > **Next**
 > 
 > Short Way - [**Model Training** ‐ Comparison - Brief](./Model-Training--‐--Comparison---‐--Brief)
+> 
 > Long Way - [**Model Training** ‐ Comparison - [Growth Rate]](./Model-Training--‐--Comparison---‐--%5BGrowth-Rate%5D)
