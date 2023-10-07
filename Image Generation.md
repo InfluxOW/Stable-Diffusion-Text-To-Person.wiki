@@ -103,17 +103,9 @@ Also, with this extension, you can enable the so-called `Magic Prompt`. Its esse
 
 ---
 
-The second extension is [`Randomizer Keywords`](https://github.com/space-nuko/a1111-stable-diffusion-webui-randomizer-keywords). It will help us to set generation parameters directly in the prompt. This extension is a little unknown and abandoned, but it's still working. Partially. While you can find better supported and less unknown  extension - [`Unprompted`](https://github.com/ThereforeGames/unprompted), I still think that the first one is much better. `Unprompted` is overwhelmed with a lot of features most of the people will never use while some core features are too bugged. And its syntax sucks ass.
+The second extension is [`Randomizer Keywords`](https://github.com/InfluxOW/a1111-stable-diffusion-webui-randomizer-keywords). It will help us to set generation parameters directly in the prompt. Do you already understand how both our extensions works in combination? :) For example, `<cfg_scale:{3|4|5|6|7}>`. But the most convenient thing is that we can specify the checkpoint directly in the prompt and choose one of the random options!
 
-However, `Randomizer Keywords` has a few small issues.
-
-1. It doesn't support setting `width` and `height` in the prompt. Actually, it is supported, but it just doesn't work currently. It has been working a month or two ago.
-
-2. If you're generating several images in a single batch, each of them will have their own settings in the prompt. But only settings from the first image will actually be applied to the whole batch. If you try to reproduce one of these images, you'll see different settings in the prompt and in the image metadata. And both settings may be wrong, so you may have tough times trying to reproduce the image.
-
-Both these issues are not critical so they shouldn't be a major problem. Just keep in mind.
-
-Anyway, do you already understand how both our extensions works in combination? :) For example, `<cfg_scale:{3|4|5|6|7}>`. But the most convenient thing is that we can specify the checkpoint directly in the prompt and choose one of the random options!
+This extension is a little unknown and abandoned. So, I forked it and fixed some annoying problems as best as I could. While you can find better supported and less unknown  extension - [`Unprompted`](https://github.com/ThereforeGames/unprompted), I still think that the first one is much better. `Unprompted` is overwhelmed with a lot of features most of the people will never use while some core features are too bugged. And its syntax sucks ass. All these factors led to the fact that it was easier to fix the first extension, which was dumb as a doornail in a good sense, than to deal with the second spaghetti monster.
 
 ---
 
@@ -186,7 +178,7 @@ So, let's assume we trained models on both checkpoints and selected epochs `8`, 
 (masterpiece:1.3), portrait, closeup, __scene__, (by __artist__:{3::0|1.5})
 ```
 
-Therefore, we will select one of the three epochs for one of the two models. For this model, we will choose one of the three weights. We also randomly select a checkpoint. In one out of every ten cases, we increase the height or width of the image to `1024` pixels. As I said, it's not working at the moment, but one day... We also randomly choose a sampler with the number of steps and `CFG Scale`. In the main part of the prompt, a random scene from the file will be selected, and with a `25%` probability, the style of an artist will be applied.
+Therefore, we will select one of the three epochs for one of the two models. For this model, we will choose one of the three weights. We also randomly select a checkpoint. In one out of every ten cases, we increase the height or width of the image to `1024` pixels. We also randomly choose a sampler with the number of steps and `CFG Scale`. In the main part of the prompt, a random scene from the file will be selected, and with a `25%` probability, the style of an artist will be applied.
 
 It's very important to set `Batch Size` to a value greater than `1` (I recommend `3`, `6`, or `9`). You should use it because extension will constantly switch between checkpoints, and when switching, the checkpoint is loaded into VRAM, which takes time. As a result, if you generate images one by one, changing the checkpoint may take as long as image generation.
 
