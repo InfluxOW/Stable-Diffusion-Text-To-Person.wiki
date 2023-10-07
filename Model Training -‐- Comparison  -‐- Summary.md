@@ -120,6 +120,8 @@ Regularisation images actually help and make the result better. But you have to 
 
 It is better to train a model on both  [`Realistic Vision 2.0`](https://civitai.com/models/4201?modelVersionId=29460) and [`2.8D STABLE BEST VERSION`](https://civitai.com/models/77446/28d-stable-best-version). I highly recommend it because some checkpoints (`realism` checkpoints mostly) works better with `RV2.0` based models, while some others (`graphic` checkpoints mostly) works better with `28D28` based models. If you want to cover more checkpoints, you'll require both models.
 
+**#UPD**: during additional experiments with different datasets, I repeatedly had situations where a model on `2.8D STABLE BEST VERSION` was incompatible with almost all checkpoints, while a model on `Realistic Vision 2.0` was compatible with almost all checkpoints. However, there were still exceptions. In general, I advise you to start with the model on `Realistic Vision 2.0` and then look at the situation from there.
+
 ---
 
 > Next - [**Model Training** ‐ Comparison - Final](./Model-Training--‐--Comparison---‐--Final)
