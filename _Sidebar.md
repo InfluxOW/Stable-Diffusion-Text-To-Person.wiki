@@ -36,8 +36,6 @@
 * [**Model Training** ‐ Comparison - [Checkpoint]](./Model-Training--‐--Comparison---‐--%5BCheckpoint%5D)
 * [**Model Training** ‐ Comparison - [Regularisation]](./Model-Training--‐--Comparison---‐--%5BRegularisation%5D)
 * [**Model Training** ‐ Comparison - [Optimizer]](./Model-Training--‐--Comparison---‐--%5BOptimizer%5D)
-* [**Model Training** ‐ Comparison - Other Important and Useful Parameters](./Model-Training--‐--Comparison---‐--Other-Important-and-Useful-Parameters)
-* [**Model Training** ‐ Comparison - Summary](./Model-Training--‐--Comparison---‐--Summary)
 
 ---
 

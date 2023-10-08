@@ -68,33 +68,36 @@ In summary, it's advisable to start with a value of `1` and gradually increase i
 
 ##### Save Every N Epochs | Save Every N Steps
 
-By default, only the fully trained model is saved. However, with these parameters, you can save the model every `N` epochs or steps. This is convenient because then you can choose the best model from several ones. If the model overtrains, you can revert to an older one. I recommend saving the model every `10%` of training.
+By default, only the fully trained model is saved. However, with these parameters, you can save the model every `N` epochs or steps. This is convenient because then you can choose the best model from several ones. If the model overtrains, you can revert to an older one. I recommend saving the model at least every `10%` of training.
 
 ##### Epoch | Total Steps | Repeats
 
 The number of epochs, total number of steps, and the number of repeats are all considered together.
 
-Let me remind you the formula.
+Let me remind you some formulas.
 
-$Total\ Steps = Epoch\ Count * Image\ Count * Repeats$
+$Epoch\ Steps = Image\ Count * Repeats$
 
-Additionally, there's formally the `Batch Size` and the presence of regularization images to consider, but we're interested in the pure number of steps.
+$Total\ Steps =  Epoch\ Count * Epoch\ Steps$
 
-Let's start with something straightforward: the total number of steps. In general, a model can learn in as few as `1500` steps, but I believe it's better to be safe than sorry. Therefore, I strongly recommend setting a minimum target of at least `3000` steps for a dataset with less than `30` images. In any case, neither an undertrained model nor an overtrained one is an unsolvable issue. You can continue training an undertrained model, and for an overtrained one, you can revert to older epochs.
+Also, in the formula, there's formally `Batch Size`, but it doesn't change the total number of steps; it simply groups multiple steps into one. So, it's not necessary to consider it in further calculations.
 
-Let's pretend we've settled on one number for now. Now, let's backtrack a bit. As I mentioned before, it's essential to use regularization images. However, the required number of them is determined by the formula $Image\ Count * Repeats$. The more regularization images, the better, but in reasonable quantities. I gathered `330` of these images, so that's our imaginary limit. So, if we have `33` images in our dataset, it means we need `10` repeats of each image to cover all the regularization images. In the end, we'll need approximately `10` epochs to accumulate the required number of total steps. `10` is a nice and convenient number overall.
+However, you need to take into account the presence of regularization images, which, as I mentioned earlier, should definitely be used! The required number of regularization images is equal to `Epoch Steps`. When using regularization images, each dataset image is effectively studied `Repeats` times during one epoch (let's call these `training steps`). Along with each training step, one regularization image is studied (let's call these `regularization steps`). This means that the number of steps in an epoch and, consequently, the total number of steps, double, which will affect further calculations. So, you need a significant number of training steps to ensure an adequate use of regularization images. The more, the better, within reasonable limits.
 
-I'll provide more examples:
+I have collected `330` of these images, so this is our imaginary limit for training steps. In total, we get `660` steps in an epoch, which is objectively a lot, but with the use of regularization, it's still a compromise. In other words, we have determined one unknown - use such an amount of `Repeats` to cover as many of the `330` regularization images as possible in one epoch, i.e., `Repeats = math.floor(330 / Image Count)`.
 
-- `10` images in the dataset, `30` repeats, `10` epochs - `3000` steps;
+So, essentially, we have one variable - the number of epochs. Determining the ideal number of epochs is quite problematic, so I always recommend setting it with a margin and more than seems enough.
 
-- `15` images in the dataset, `20` repeats, `10` epochs - `3000` steps;
+Here are some rough examples:
 
-- `30` images in the dataset, `10` repeats, `10` epochs - `3000` steps;
+- `10` images in the dataset, `33` studies, `6` epochs - `3960` steps;
+- `15` images in the dataset, `22` studies, `8` epochs - `5280` steps;
+- `30` images in the dataset, `11` studies, `10` epochs - `6600` steps;
+- `50` images in the dataset, `6` studies, `14` epochs - `8400` steps.
 
-- `50` images in the dataset, `10` repeats, `10` epochs - `5000` steps.
+In general, the idea is that as the dataset grows, you need to increase the total number of steps. It turns out that the number of training steps is effectively constant. By changing the number of dataset images, we change `Repeats` for each of them. As a result, with a large enough dataset, each image may be repeated an insufficient number of times, which can either help prevent overtraining or harm by making the model undertrained. With a small dataset, each image can be repeated too many times, which can lead to the model learning quickly or overtraining, where these images become baked into the model, causing it to reproduce only them.
 
-In general, in my opinion, as the dataset grows, it's better to slightly increase the total number of steps. You can increase the total number of steps in any case, but keep in mind that it's better to do this by increasing the number of epochs rather than repeats. Otherwise, if you have too many steps in one epoch, epoch `N` may be undertrained, and epoch `N+1` may be overtrained. From `300` to `600` steps per epoch are generally sufficient. However, it's essential to ensure that there are not more steps than the number of regularization images, in our case `330`. If you have `1000` regularization images but only `100` steps per epoch, only `100` of these images will be used, and not all of them, but different ones each epoch. As for what happens when there are more steps per epoch than regularization images, you can check for yourself, but it's unlikely to yield good results!
+There is always a significant risk that the model will be undertrained or overtrained. However, this effect can manifest very randomly. In any case, neither an undertrained model nor an overtrained model is an issue. An undertrained model can be further trained, and in an overtrained model, you can choose earlier epochs. I would even say that in any model, you should select the best epochs, and I will explain how to do this in the image generation section.
 
 ##### Caption Extension
 
@@ -306,7 +309,7 @@ In general, adding a bit of noise does make the colors slightly brighter and mor
 
 During training, you can create sample images using the trained model and the checkpoint it's currently training on. This can help you monitor the training process and detect any issues (such as model overtraining), allowing you to stop training if necessary. Generating samples slightly slows down training because it takes some time to generate images, but overall, it's not a significant slowdown.
 
-You can generate samples, as well as save models, every `N` epochs or steps. I recommend generating samples every `10%` of training.
+You can generate samples, as well as save models, every `N` epochs or steps. I recommend generating samples at least every `10%` of training.
 
 For generating samples, your prompt should include a context that is not present in the dataset. For example, here's a prompt I use: `masterpiece, best quality, (<instance prompt> <class prompt>:1.2), green t-shirt, beach, ocean, upper body, looking at viewer --n low quality, worst quality, bad anatomy, bad composition, poor, low effort --w 768 --h 768 --l 3.5 --s 50 --d 1`. Don't forget to replace the placeholders.
 
