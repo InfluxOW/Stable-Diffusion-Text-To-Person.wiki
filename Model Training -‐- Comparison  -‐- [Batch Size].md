@@ -4,7 +4,7 @@
 
 `Batch Size` (`BS`) determines the number of images processed in parallel, thereby reducing the overall training time. This parameter also affects the total number of training steps, reducing them by a factor of `BS`.
 
-As I mentioned before when explaining the concept of `Buckets`, the number of images in a single group should be a multiple of `BS`. If we have only one group, then the number of images in that group should also be a multiple of `BS`. I have `33` images in the dataset, so compared values are:
+As I mentioned before when explaining the concept of `Buckets`, the number of images in a single group should be a multiple of `BS` (or a multiple of its `Repeats` if it's greater than `1`). If we have only one group, then the number of images in that group should also be a multiple of `BS` or `Repeats`. I have `33` images in the dataset and `Repeats` is `1`, so compared values are:
 
 - `1` - `D`,
 
@@ -78,7 +78,7 @@ So, personally, once again, I cannot choose a clear winner in terms of quality; 
 
 ##### CONCLUSION
 
-Our smart optimizer handles all the issues, so it makes sense to choose based on training speed and VRAM consumption. Also, keep in mind that the number of images in your dataset/image group should ideally be a multiple of your `BS`. In most cases, there's probably no need to go beyond the range of `2-5`.
+Our smart optimizer handles all the issues, so it makes sense to choose based on training speed and VRAM consumption. Also, keep in mind that the number of images in your dataset/image group should ideally be a multiple of your `BS` or `Repeats`. In most cases, there's probably no need to go beyond the range of `2-5`.
 
 ---
 

@@ -46,7 +46,7 @@ If your model ended up undertrained or if training was interrupted for some reas
 
 ##### Batch Size
 
-This parameter determines the number of images learned simultaneously, consequently reducing the total number of training steps by a factor of the `Batch Size` and shortening the overall training time. It is desirable for it to be a multiple of the number of images in the dataset.
+This parameter determines the number of images learned simultaneously, consequently reducing the total number of training steps by a factor of the `Batch Size` and shortening the overall training time. It is desirable for it to be a multiple of the number of the dataset images or a multiple of `Repeats`.
 
 Here's how changing it affects training time and VRAM consumption:
 
@@ -285,7 +285,7 @@ It was difficult to choose the best value visually, so I suggest relying on [Koh
 
 `Bucket` is a group of images with similar resolution. If you are training a model at a resolution of `512x512` and `Bucket Resolution Steps` is set to `64`, these buckets will be `512`, `448`, `384`, and so on pixels. Buckets are separate for vertical and horizontal resolutions. However, an image with dimensions of `500` pixels will be placed in the `448` bucket, with the extra `52` pixels being cropped. If you turn off this setting, the image will be upscaled to `512` pixels. If you have to choose the lesser of two evils, it's better to upscale than to crop. But it's even better to collect images in your dataset at a resolution higher than what you intend to use for training.
 
-Working with these buckets can be quite challenging. That's why it's generally better to crop all images to `1:1` aspect ratio, choose `Batch Size` that is a multiple of the number of the dataset images, and gather high-resolution images in your dataset.
+Working with these buckets can be quite challenging. That's why it's generally better to crop all images to `1:1` aspect ratio, choose `Batch Size` that is a multiple of the number of the dataset images or a multiple of `Repeats`, and gather high-resolution images in your dataset.
 
 ##### Noise Offset
 
