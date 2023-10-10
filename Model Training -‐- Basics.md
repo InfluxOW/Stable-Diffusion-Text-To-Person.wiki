@@ -18,17 +18,9 @@ Here you can open and save a `JSON` configuration file for your model. In the `M
 
 ![](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/blob/master/Images/Model%20Training/Interface/LoRa%20-%20Training%20-%20Dataset%20Preparation.png?raw=true)
 
-`Class Prompt` is a type of the training entity (`man`, `woman`, `cat`). Meanwhile `Instance Prompt` is a unique token for the model. Token must be a combination of characters that doesn't make sense in the English language. Otherwise, instead of training the neural network on something new, you'll likely be attempting to overwrite its understanding of the specified word, which will probably lead to unexpected results. I use different combinations of 3-4 letters for each model, but you can also use numbers. Many people use the same combination `ohwx` for every model.
+`Class Prompt` is a type of the training entity (`man`, `woman`, `cat`). Meanwhile `Instance Prompt` is a unique token for the model. Token must be a combination of characters that doesn't make sense in the English language. Otherwise, instead of training the neural network on something new, you'll likely be attempting to overwrite its understanding of the specified word, which will probably lead to unexpected results. I use different combinations of 3-4 letters for each model, but you can also use numbers. Many people use the same combination `ohwx` for every model. `Instance Prompt` and `Class Prompt` form a kind of `Trigger Prompt`, which is advisable to add to the prompt when generating images using trained `LoRA`.
 
-`Instance Prompt` and `Class Prompt` form a kind of `Trigger Prompt`, which is advisable to add to the prompt when generating images using trained `LoRA`.
-
-`Training Images` is the path to the folder containing images for training the model. Similarly for `Regularisation Images`. `Repeats` is the number of times one image will be repeated during one training epoch. During one training epoch, all the images are repeated `Repeats` times. The mathematics here is straightforward.
-
-```
-Epoch Steps = Image Count * Repeats / Batch Size
-```
-
-Having regularisation images will multiply epoch steps by 2. `Batch Size` is the number of images processed in parallel during one epoch.
+`Training Images` is the path to the folder containing images for training the model. `Repeats` is the number of times each of these images is studied during one epoch of training. Therefore, an epoch consists of studying each image `Repeats` times. However, if you specify the path to a folder with regularization images, the meaning of which we will discuss later, they will also be studied during the epochs.
 
 `Prepare Training Data` button will copy dataset images and regularisation images to the `Destination Training Directory`. It will also create `log` folder in there. `Copy Info to Folders Tab` button will copy the paths to these folders to the `Folders` tab where we initially started. If you now open the `img` folder at the specified path, you will see a subfolder inside it with a name like `<repeats>_<instance prompt> <class prompt>`. In the `reg` folder you will see a subfolder with a name like `<repeats>_<class prompt>`.
 

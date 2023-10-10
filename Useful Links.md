@@ -1,14 +1,14 @@
-### Guide-Related Downloads
+### From the Guide - To Look
 
 - [All the Comparisons with Graphs, Grids, Logs and Configs](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Comparison)
-
-- [All the Comparable Models](https://disk.yandex.ru/d/rUzOvcQnFE0d2g)
-
-- [Regularisation Images](https://github.com/InfluxOW/Stable-Diffusion-Regularisation-Images)
 
 - [Dataset Examples](https://disk.yandex.ru/d/MxxeQtzP_w5cug)
 
 - [Result Examples](https://disk.yandex.ru/d/a_W0B3sBXIfIpw)
+
+### From the Guide - To Download
+
+- [Regularisation Images](https://github.com/InfluxOW/Stable-Diffusion-Regularisation-Images)
 
 - [Best Checkpoints](https://github.com/InfluxOW/Stable-Diffusion-Text-To-Person/tree/master/Checkpoints)
 
