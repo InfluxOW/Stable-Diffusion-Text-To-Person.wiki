@@ -90,10 +90,10 @@ So, essentially, we have one variable - the number of epochs. Determining the id
 
 Here are some rough examples:
 
-- `10` images in the dataset, `33` studies, `6` epochs - `3960` steps;
-- `15` images in the dataset, `22` studies, `8` epochs - `5280` steps;
-- `30` images in the dataset, `11` studies, `10` epochs - `6600` steps;
-- `50` images in the dataset, `6` studies, `14` epochs - `8400` steps.
+- `10` images in the dataset, `33` repeats, `6` epochs - `3960` steps;
+- `15` images in the dataset, `22` repeats, `8` epochs - `5280` steps;
+- `30` images in the dataset, `11` repeats, `10` epochs - `6600` steps;
+- `50` images in the dataset, `6` repeats, `14` epochs - `8400` steps.
 
 In general, the idea is that as the dataset grows, you need to increase the total number of steps. It turns out that the number of training steps is effectively constant. By changing the number of dataset images, we change `Repeats` for each of them. As a result, with a large enough dataset, each image may be repeated an insufficient number of times, which can either help prevent overtraining or harm by making the model undertrained. With a small dataset, each image can be repeated too many times, which can lead to the model learning quickly or overtraining, where these images become baked into the model, causing it to reproduce only them.
 
